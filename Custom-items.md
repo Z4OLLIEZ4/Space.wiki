@@ -7,4 +7,4 @@ There are various custom items within space that can be used to ensure your surv
 * [Vision controller](https://github.com/Z4OLLIEZ4/Space/wiki/Vision-Controller)
 * [Oxygen generator](https://github.com/Z4OLLIEZ4/Space/wiki/Oxygen-generator)
 * [Advanced oxygen generator](https://github.com/Z4OLLIEZ4/Space/wiki/Advanced-oxygen-generator)
-* Photonic barrier
+* [Photonic barrier](Photonic-barrier)
