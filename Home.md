@@ -1,4 +1,4 @@
-### Index
+# Index
 This is the main wiki page for Space. Navigate to the various categories using the hyperlinks below.
 ### Features
 * [Rockets](https://github.com/Z4OLLIEZ4/Space/wiki/Rockets)
