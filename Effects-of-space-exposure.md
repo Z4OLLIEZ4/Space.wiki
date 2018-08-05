@@ -6,3 +6,5 @@ When you are not wearing your space suit and leave the comfort of your home, the
 Surviving without armour, although it seems difficult, is very easy! This can be done in multiple ways:
 * Using an oxygen generator or advanced oxygen generator.
 * Being inside a room with dimensions smaller than 20x20x20
+### Video example of exposure
+Please click [here](https://vimeo.com/263213793).
