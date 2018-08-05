@@ -1,5 +1,5 @@
 # Artificial Gravity Generator
-The artificial gravity generator can generate pockets of gravity in the space or orbit worlds to allow for easier navigation. This can be easily crafted with the following resources
+The artificial gravity generator can generate pockets of gravity in the space or orbit worlds to allow for easier navigation. This can be easily crafted with the following resources:
 * 1x iron block
 * 4x diamond
 * 4x redstone block
