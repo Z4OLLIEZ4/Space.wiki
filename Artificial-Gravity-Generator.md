@@ -3,9 +3,9 @@ The artificial gravity generator can generate pockets of gravity in the space or
 * 1x iron block
 * 4x diamond
 * 4x redstone block
-# Usage
+### Usage
 To use an artificial gravity generator, place it within a chunk and 10 blocks below and above it will now be supplied with gravity until it is broken.
-# Crafting
+### Crafting
 ![Image unavailable](https://i.imgur.com/zwPmaaw.png)
 # Radius example
 ![Image unavailable](https://i.imgur.com/1be4wSf.png)
