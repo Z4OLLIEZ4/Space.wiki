@@ -4,3 +4,4 @@
 * [Exposure Effects](Effects-of-space-exposure)
 * [Gravity](Gravity)
 * [Rockets](Rockets)
+* [Resource pack](Resource-pack)
