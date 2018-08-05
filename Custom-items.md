@@ -1,7 +1,7 @@
 # Custom items
 There are various custom items within space that can be used to ensure your survival or provide a tactical advantage against mobs or other players.
 ### Items
-* Artificial gravity generator
+* [Artificial gravity generator](https://github.com/Z4OLLIEZ4/Space/wiki/Artificial-Gravity-Generator)
 * Fuel cell
 * Jetpack controller
 * Vision controller
