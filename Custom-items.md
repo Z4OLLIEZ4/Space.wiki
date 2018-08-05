@@ -5,6 +5,6 @@ There are various custom items within space that can be used to ensure your surv
 * [Fuel cell](https://github.com/Z4OLLIEZ4/Space/wiki/Fuel-cell)
 * [Jetpack controller](https://github.com/Z4OLLIEZ4/Space/wiki/Jetpack-controller)
 * [Vision controller](https://github.com/Z4OLLIEZ4/Space/wiki/Vision-Controller)
-* Oxygen generator
+* [Oxygen generator](https://github.com/Z4OLLIEZ4/Space/wiki/Oxygen-generator)
 * Advanced oxygen generator
 * Photonic barrier
