@@ -1,7 +1,7 @@
 ### Index
 This is the main wiki page for Space. Navigate to the various categories using the hyperlinks below.
 ### Features
-* Rockets
+* [Rockets](https://github.com/Z4OLLIEZ4/Space/wiki/Rockets)
 * Effects of space exposure
 * Different gravity levels
 * Airlocks
