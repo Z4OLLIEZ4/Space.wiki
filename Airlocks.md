@@ -13,3 +13,5 @@ Two high airlock:
 * 1x any block (Optional) (For customisation)
 ### Video example of setup and usage:
 Please click [here](https://vimeo.com/264643398).
+### Important note
+The blocks projected by an airlock can not be destroyed to prevent duplication.
