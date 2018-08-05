@@ -3,7 +3,7 @@ There are various custom items within space that can be used to ensure your surv
 ### Items
 * [Artificial gravity generator](https://github.com/Z4OLLIEZ4/Space/wiki/Artificial-Gravity-Generator)
 * [Fuel cell](https://github.com/Z4OLLIEZ4/Space/wiki/Fuel-cell)
-* Jetpack controller
+* [Jetpack controller](https://github.com/Z4OLLIEZ4/Space/wiki/Jetpack-controller)
 * Vision controller
 * Oxygen generator
 * Advanced oxygen generator
