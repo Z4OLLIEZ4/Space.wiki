@@ -7,5 +7,5 @@ The artificial gravity generator can generate pockets of gravity in the space or
 To use an artificial gravity generator, place it within a chunk and 10 blocks below and above it will now be supplied with gravity until it is broken.
 ### Crafting
 ![Image unavailable](https://i.imgur.com/zwPmaaw.png)
-# Radius example
+### Radius example
 ![Image unavailable](https://i.imgur.com/1be4wSf.png)
