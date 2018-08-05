@@ -1,5 +1,5 @@
 * [Home](https://github.com/Z4OLLIEZ4/Space/wiki)
-* Multiblock structures
+* [Multiblock structures](Multiblock-structures)
   * [Airlocks](Airlocks)
   * [Rockets](Rockets)
 * [Custom items](Custom-items)
