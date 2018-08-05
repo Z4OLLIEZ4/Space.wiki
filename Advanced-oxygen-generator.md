@@ -1,5 +1,5 @@
 # Advanced oxygen generator
-The advanced oxygen generator is the enhanced version of the oxygen generator and has double the radius, meaning it can generate pockets of oxygen in the space or orbit worlds to allow breathing in too big or unsealed rooms. This can be easily crafted with the following resources:
+The advanced oxygen generator is the enhanced version of the oxygen generator and has double the radius, and has the same function; it can generate pockets of oxygen in the space or orbit worlds to allow breathing in too big or unsealed rooms. This can be easily crafted with the following resources:
 * 4x obsidian
 * 4x iron bar
 * 1x oak leaves
