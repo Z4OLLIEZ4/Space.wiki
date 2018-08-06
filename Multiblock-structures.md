@@ -4,3 +4,4 @@ The multiblock structures category includes various machines that help you with 
 * [Airlocks](Airlocks)
 * [Rockets](Rockets)
 * [Repulsion barrier](Repulsion-Barrier)
+* [Modular workbench](Modular-workbench)
