@@ -5,3 +5,4 @@ The multiblock structures category includes various machines that help you with 
 * [Rockets](Rockets)
 * [Repulsion barrier](Repulsion-Barrier)
 * [Modular workbench](Modular-workbench)
+* [Suit fabricator](Suit-fabricator)
