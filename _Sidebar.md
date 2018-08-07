@@ -3,5 +3,6 @@
 * [Custom items](Custom-items)
 * [Exposure Effects](Effects-of-space-exposure)
 * [Gravity](Gravity)
+* [Custom mobs](Custom-mobs)
 * [Rockets](Rockets)
 * [Resource pack](Resource-pack)
