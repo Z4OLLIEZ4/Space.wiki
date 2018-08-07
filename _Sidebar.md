@@ -1,4 +1,5 @@
 * [Home](https://github.com/Z4OLLIEZ4/Space/wiki)
+* [Commands](Commands)
 * [Multiblock structures](Multiblock-structures)
 * [Custom items](Custom-items)
 * [Exposure Effects](Effects-of-space-exposure)
