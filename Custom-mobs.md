@@ -3,5 +3,5 @@ There are various custom mobs within space that can increase the difficulty. The
 
 ### Mobs
 * [Enhanced creepers](Enhanced-creepers)
-* Dead astronauts
+* [Dead astronauts](Dead-astronaut)
 * Armour-piercing skeletons
