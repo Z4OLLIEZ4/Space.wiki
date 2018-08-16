@@ -6,3 +6,4 @@ The multiblock structures category includes various machines that help you with 
 * [Repulsion barrier](Repulsion-Barrier)
 * [Modular workbench](Modular-workbench)
 * [Suit fabricator](Suit-fabricator)
+* [Sword editor] (Sword-editor)
