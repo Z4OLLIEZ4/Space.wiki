@@ -4,7 +4,6 @@ A fuel cell is a basic form of fuel for the space suit jetpack which can be boug
 * 1x redstone dust
 * 1x torch
 ### Basic information
-* One cell is used per thrust
-* Inefficient and costworthy method of fuel
+* Can be charged using the (charging station)[Charging-station]
 ### Crafting
 ![Image unavailable](https://i.imgur.com/KvdpUEc.png)
