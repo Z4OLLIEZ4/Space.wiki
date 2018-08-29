@@ -3,9 +3,9 @@ The matter transmutator is the most essential structure for Space as it allows y
 
 ### Requirements
 
-1x obsidian block
-1x dispenser (Facing up)
-1x cobblestone wall
+* 1x obsidian block
+* 1x dispenser (Facing up)
+* 1x cobblestone wall
 
 ### Video example of setup and usage:
 Coming soon
