@@ -7,6 +7,9 @@ The matter transmutator is the most essential structure for Space as it allows y
 * 1x dispenser (Facing up)
 * 1x cobblestone wall
 
+### Structure
+![Image unavailable](https://i.imgur.com/R1Qd34M.png)
+
 ### Video example of setup and usage:
 Coming soon
 
