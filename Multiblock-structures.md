@@ -7,4 +7,5 @@ The multiblock structures category includes various machines that help you with 
 * [Modular workbench](Modular-workbench)
 * [Suit fabricator](Suit-fabricator)
 * [Sword editor](Sword-editor)
-* [Charging Station](https://github.com/Z4OLLIEZ4/Space/wiki/Charging-station)
+* [Charging Station](Charging-station)
+* [Matter transmutator](Matter-Transmutator)
