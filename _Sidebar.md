@@ -5,5 +5,5 @@
 * [Exposure Effects](Effects-of-space-exposure)
 * [Gravity](Gravity)
 * [Custom mobs](Custom-mobs)
-* [Rockets](Rockets)
+* [World Generator](Lunar-Generator)
 * [Resource pack](Resource-pack)
