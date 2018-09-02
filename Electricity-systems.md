@@ -1,5 +1,5 @@
 # Electricity Systems
-An electricity system is required to power generators (Such as the oxygen generator, advanced oxygen generator and gravity generator). An energy system requires the following:
+An electricity system is required to power generators (Such as the [oxygen generator](Oxygen-generator), [advanced oxygen generator](Advanced-oxygen-generator) and [artificial gravity generator](Artificial-Gravity-Generator)). An energy system requires the following:
 * At least one solar panel
 * At least two wires
 * At least one generator (Of any kind)
