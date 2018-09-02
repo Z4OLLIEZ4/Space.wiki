@@ -3,6 +3,7 @@ This is the main wiki page for Space. Navigate to the various categories using t
 ### Features
 * [Commands](Commands)
 * [Rockets](Rockets)
+* [Energy and electricity](Electricity-systems)
 * [Effects of space exposure](Effects-of-space-exposure)
 * [Different gravity levels](Gravity)
 * [Multiblock structures](Multiblock-structures)
