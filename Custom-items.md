@@ -9,3 +9,4 @@ There are various custom items within space that can be used to ensure your surv
 * [Advanced oxygen generator](Advanced-oxygen-generator)
 * [Photonic barrier](Photonic-barrier)
 * [Adamantium Sword](Adamantium-Sword)
+* [Battery](Battery)
