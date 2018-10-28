@@ -1,0 +1,9 @@
+# Installation
+### Installing Space is extremely simple, even though at first it may not look like it. You need to follow the following steps
+## Step 1:
+* Make sure you have a world generated as defined in the config. By default the space world is named "Space" and can be generated using any world generator.
+* Space has a custom generator. If you're using Multiverse, you can use the generator by following the steps [here](Lunar-Generator)
+## Step 2:
+* To use space stations, you will need a world for them to exist in. By default this is called "Orbit" and needs to be a void world
+## Step 3:
+* Enjoy, you're done!
