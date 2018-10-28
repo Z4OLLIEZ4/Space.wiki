@@ -11,3 +11,4 @@ This is the main wiki page for Space. Navigate to the various categories using t
 * [Custom mobs](Custom-mobs)
 * [World generator](Lunar-Generator)
 * [Resource pack](Resource-pack)
+* [Installation](Installation)
