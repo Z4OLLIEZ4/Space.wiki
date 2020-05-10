@@ -14,3 +14,7 @@ There are various custom items within space that can be used to ensure your surv
 * [Oxygen tank](Oxygen-tank)
 * [Oxygen mask](Oxygen-mask)
 * [Emergency kit](emergency-kit)
+* [Wrench](Wrench)
+* [Blast resistance core](Blast-resistance-core)
+* [Fire sword and bow](Fire-Set)
+* [Ender sword and bow](Ender-Set)
