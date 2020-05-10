@@ -20,3 +20,9 @@
 * Teleports you to another players space station without asking for their permission; recommended to only give to staff members.
 * Usage: /Stationtp (username)
 * Permissions: Space.Station.Teleport
+### /Space admin
+* Opens up an administrator GUI to spawn in items, create and manage attributes of space worlds, setup the plugin and reload the plugin configuration
+* Due to the extreme power of this GUI, it requires OP to use.
+### /Space setup
+* Creates the worlds loaded in space that are not currently loaded
+* Extremely volatile and if your server has low system resources may result in a crash due to a large amount of files in worlds
