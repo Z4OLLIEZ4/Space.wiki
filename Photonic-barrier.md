@@ -1,13 +1,15 @@
 # Photonic barrier
-The photonic barrier is a temporary glass barrier generated instantly when the item is placed. It generates a small, pressurised, protective sphere which does no block damage as it only lasts for 15 seconds before deleting itself. This can be easily crafted with the following resources:
+The photonic barrier is a temporary glass barrier generated instantly when the item is placed. It generates a small, pressurised, protective sphere which does no block damage as it only lasts for 15 seconds before deleting itself (configurable in the config.yml). This, like all other space items, is crafted in the [matter transmutator](Matter-transmutator). It requires the following items
+
 * 4x white stained glass
 * 2x eye of ender
-* 2x iron block
+* 2x wire
 * 1x emerald
+
 ### Usage
 The usage is simple, place it!
 ### Crafting
-![Image unavailable](https://i.imgur.com/8vlKXVu.png)
+![Image unavailable](https://i.imgur.com/pzKB7t7.png)
 ### Video example
 Please click [here](https://vimeo.com/276941189).
 ### Notes
