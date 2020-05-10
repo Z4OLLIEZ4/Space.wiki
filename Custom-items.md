@@ -11,3 +11,4 @@ There are various custom items within space that can be used to ensure your surv
 * [Battery](Battery)
 * [Solar panel](Solar-Panel)
 * [Oxygen collector](Oxygen-collector)
+* [Oxygen tank(Oxygen-tank)
