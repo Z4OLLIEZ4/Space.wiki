@@ -5,5 +5,5 @@
 * [Exposure Effects](Effects-of-space-exposure)
 * [Gravity](Gravity)
 * [Custom mobs](Custom-mobs)
-* [Energy and electricity](Electricity-systems)
+* [Energy and electricity](Energy-and-electricity)
 * [Resource pack](Resource-pack)
