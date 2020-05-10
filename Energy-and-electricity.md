@@ -1,13 +1,13 @@
 # Energy and electricity
 Most Space machines require energy to operate. Space contains an electrical system linking together solar panels, wires and machines.
 ## Components
-Machines that output power:
+### Machines that output power:
 * Solar Panel
-Machines that require power:
+### Machines that require power:
 * Oxygen Collector
 * Artificial Gravity Generator
 * Oxygen Bubble Distributor
-Other:
+### Other:
 * Wire
 * Pipe
 
