@@ -6,7 +6,6 @@ There are various custom items within space that can be used to ensure your surv
 * [Jetpack controller](Jetpack-controller)
 * [Vision controller](Vision-Controller)
 * [Oxygen generator](Oxygen-generator)
-* [Advanced oxygen generator](Advanced-oxygen-generator)
 * [Photonic barrier](Photonic-barrier)
 * [Adamantium Sword](Adamantium-Sword)
 * [Battery](Battery)
