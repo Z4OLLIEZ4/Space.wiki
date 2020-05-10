@@ -13,3 +13,4 @@ There are various custom items within space that can be used to ensure your surv
 * [Oxygen collector](Oxygen-collector)
 * [Oxygen tank](Oxygen-tank)
 * [Oxygen mask](Oxygen-mask)
+* [Emergency-kit] (emergency-kit)
