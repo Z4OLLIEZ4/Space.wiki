@@ -9,3 +9,4 @@ There are various custom items within space that can be used to ensure your surv
 * [Photonic barrier](Photonic-barrier)
 * [Adamantium Sword](Adamantium-Sword)
 * [Battery](Battery)
+* [Solar panel](Solar-Panel)
