@@ -10,3 +10,4 @@ There are various custom items within space that can be used to ensure your surv
 * [Adamantium Sword](Adamantium-Sword)
 * [Battery](Battery)
 * [Solar panel](Solar-Panel)
+* [Oxygen collector](Oxygen-collector)
