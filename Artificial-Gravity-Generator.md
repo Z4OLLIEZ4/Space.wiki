@@ -1,11 +1,13 @@
 # Artificial Gravity Generator
-The artificial gravity generator can generate pockets of gravity in the space or orbit worlds to allow for easier navigation. This can be easily crafted with the following resources:
-* 1x iron block
-* 4x diamond
-* 4x redstone block
+![Image unavailable](https://i.imgur.com/fGXxYMe.png)
+The artificial gravity generator can generate pockets of gravity in the space or orbit worlds to allow for easier navigation. It has a radius of 8 blocks. This can be easily crafted within the [matter transmutator](matter-transmutator) and requires the following resources:
+* 1x palladium ingot
+* 4x aluminium alloy ingot
+* 2x wire
+* 2x surge proof wire
 ### Usage
-To use an artificial gravity generator, place it within a chunk and 10 blocks below and above it will now be supplied with gravity until it is broken.
+To use an artificial gravity generator, supply it with [energy](energy-and-electricity) and it will restore normal earth gravity around an 8 block radius
 ### Crafting
 ![Image unavailable](https://i.imgur.com/zwPmaaw.png)
 ### Radius example
-![Image unavailable](https://i.imgur.com/1be4wSf.png)
+![Image unavailable](https://i.imgur.com/18avrkN.png)
