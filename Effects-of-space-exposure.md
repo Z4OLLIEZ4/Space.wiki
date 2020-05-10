@@ -7,6 +7,7 @@ To survive in space, you can have a few different combinations of equipment:
 * Being inside a room with dimensions smaller than 20x20x20
 * Using an oxygen generator which has more energy and oxygen than 10 within it
 * Having an oxygen tank in your inventory and wearing an oxygen mask
+* Wearing a full set of Voyager armour crafted in the [suit fabricator](Suit-fabricator)
 
 ### Video example of exposure
 Please click [here](https://vimeo.com/263213793).
