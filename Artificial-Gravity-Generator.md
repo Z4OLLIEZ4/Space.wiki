@@ -8,6 +8,6 @@ The artificial gravity generator can generate pockets of gravity in the space or
 ### Usage
 To use an artificial gravity generator, supply it with [energy](energy-and-electricity) and it will restore normal earth gravity around an 8 block radius
 ### Crafting
-![Image unavailable](https://i.imgur.com/zwPmaaw.png)
+![Image unavailable](https://i.imgur.com/KLAJRoP.png)
 ### Radius example
 ![Image unavailable](https://i.imgur.com/18avrkN.png)
