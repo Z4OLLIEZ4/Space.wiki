@@ -5,7 +5,7 @@ The emergency kit is a one-time use item that instantly equips the user with the
 * Stone sword
 * Stone pickaxe
 * A full set of voyager 1 armour
-# Crafting
+## Crafting
 The emergency kit is crafted in the [matter transmutator](matter-transmutator) and requires:
 * 4x aluminium alloy ingot
 * 4x wire
