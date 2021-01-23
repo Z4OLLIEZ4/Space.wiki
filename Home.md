@@ -6,6 +6,7 @@ Updated:
 * [Space API](API)
 * [Installation](Installation)
 * [Resource pack](Resource-pack)
+* [Custom mobs](Custom-mobs)
 
 ### Features
 * [Commands](Commands)
@@ -15,4 +16,3 @@ Updated:
 * [Different gravity levels](Gravity)
 * [Multiblock structures](Multiblock-structures)
 * [Custom items](Custom-items)
-* [Custom mobs](Custom-mobs)
