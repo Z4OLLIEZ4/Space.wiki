@@ -25,4 +25,5 @@
 * Due to the extreme power of this GUI, it requires OP to use.
 ### /Space setup
 * Creates the worlds loaded in space that are not currently loaded
-* Extremely volatile and if your server has low system resources may result in a crash due to a large amount of files in worlds
+* Low system resources may result in a crash due to a large number of files in worlds
+* For installation please go to the [installation](installation) page
