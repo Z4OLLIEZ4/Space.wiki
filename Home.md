@@ -4,6 +4,7 @@ I am currently rewriting the wiki. Below are the updated sections.
 Updated:
 ### Features
 * [Space API](API)
+* [Installation](Installation)
 
 ### Features
 * [Commands](Commands)
@@ -15,4 +16,3 @@ Updated:
 * [Custom items](Custom-items)
 * [Custom mobs](Custom-mobs)
 * [Resource pack](Resource-pack)
-* [Installation](Installation)
