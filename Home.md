@@ -1,7 +1,7 @@
 # Index
 This is the main wiki page for Space. Navigate to the various categories using the hyperlinks below.
 I am currently rewriting the wiki. Below are the updated sections.
-Updated:
+* Updated:
 ### Features
 * [Space API](API)
 * [Installation](Installation)
