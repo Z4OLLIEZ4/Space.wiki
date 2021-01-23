@@ -5,6 +5,7 @@ Updated:
 ### Features
 * [Space API](API)
 * [Installation](Installation)
+* [Resource pack](Resource-pack)
 
 ### Features
 * [Commands](Commands)
@@ -15,4 +16,3 @@ Updated:
 * [Multiblock structures](Multiblock-structures)
 * [Custom items](Custom-items)
 * [Custom mobs](Custom-mobs)
-* [Resource pack](Resource-pack)
