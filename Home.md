@@ -4,7 +4,6 @@ I am currently rewriting the wiki. Below are the updated sections.
 Updated:
 ### Features
 * [Space API](API)
-Mostly outdated:
 
 ### Features
 * [Commands](Commands)
