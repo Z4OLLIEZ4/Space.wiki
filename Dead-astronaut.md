@@ -1,5 +1,5 @@
 # Dead astronaut
-* The dead astronaut is the living corpse of a previously deceased astronaut. Enhanced with the strength, speed and technology of the Voyager 5 armour, they are lethal and a force to be reckoned with. Over time, they become weaker as their suit energy depletes until they are normal zombies with Voyager 5 armour. The only way to check to see if it is still strong is the speed at which it runs at.
+* The dead astronaut is the revived corpse of a previously deceased astronaut. Enhanced with the strength, speed and technology of the Voyager 5 armour, they are much more lethal than their overworld counterparts and truly a force to be reckoned with. Over time, they become weaker, however, they're always a big threat when nearby.
 * This can be enabled / disabled per planet in the config.yml under the worlds section or in the space admin panel (/space admin)
 
 ### Video example
