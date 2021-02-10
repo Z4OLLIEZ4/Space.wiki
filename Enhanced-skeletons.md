@@ -1,5 +1,4 @@
 # Enhanced skeletons
-The arrows of skeletons are enhanced in space and orbit. Without air resistance, arrows can travel at a much faster velocity, piercing your suit and applying much more damage on hit. Avoid skeletons at all costs.
-
+Without the air resistance that earth has to offer, skeleton arrows move much faster and are not affected by gravity. This means that they do much greater damage even when wearing protective armour and you should typically keep a careful eye out for them, or avoid them entirely.
 ### Video example
 Please click [here](https://vimeo.com/283716578).
