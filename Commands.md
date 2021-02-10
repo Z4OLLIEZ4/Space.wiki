@@ -1,35 +1,54 @@
 # Commands
+---
+Space is mostly GUI based, however, there are a few commands with their own respective permissions for both players and staff to use. 
 ### /Space
-* Opens the Space GUI to list recipes, help, players currently online in space and enable the space texture pack easily.
-* Usage: /Space
+* Opens the primary Space GUI to list recipes, help, players currently online in space and enable the space texture pack easily.
+* Usage: "/space"
 * Permission: None
 ### /Space rules
 * Lists the rules for space, definable in the config.yml. Supports colour codes.
-* Usage: /Space rules
+* Usage: "/space rules"
 * Permission: None
 ### /Astronauts
-* Lists the people currently in space and orbit. Clicking the resulting message will teleport you to the player if you have the permissions to run "/tp (Player)" - This will automatically use your servers teleport system
-* Usage: /Astronauts
+* Opens a GUI listing all of the players currently in space. Also accessible through the "/Space" GUI.
+* Usage: "/astronauts" OR "/space astronauts"
 * Permission: Space.View
 ### /Station
 * On first use, creates a space station for the cost defined in the prices.yml file. (By default $500000).
 * On every other use, will teleport you to your space station completely free.
-* Usage: /Station
+* Accessible through the use of a [rocket](Rockets)
+* Usage: "/station"
 * Permission: Space.Station.Create
+### /Station reset (player)
+* Deletes the space station of the specified player
+* Usage: "/station reset (player)" (Without brackets)
+* Permission: Space.Station.Reset
+### /Station delete
+* Deletes your space station (If you own one)
+* Usage: "/station delete"
+* Permission: Space.Station.Create AND Space.Station.Delete (As you'll need to be able to make a station in order to delete one)
 ### /Stationtp
 * Teleports you to another players space station without asking for their permission; recommended to only give to staff members.
 * Usage: /Stationtp (username)
 * Permissions: Space.Station.Teleport
 ### /Space admin
-* Opens up an administrator GUI to spawn in items, create and manage attributes of space worlds, setup the plugin and reload the plugin configuration
-* Due to the extreme power of this GUI, it requires OP to use.
+* Opens the admin panel to space where you can view the cheat GUI, reload the config.yml, run the setup utility or edit the attributes of currently running Space planets without requiring a restart
+* Usage: "/space admin"
+* Permission: space.admin
 ### /Space setup
-* Creates the worlds loaded in space that are not currently loaded
+* Creates the worlds loaded in space that are not currently created as regular worlds
 * Low system resources may result in a crash due to a large number of files in worlds
-* For installation please see [installation](installation)
+* Before using this, it is highly recommended to read the [installation instructions](installation)
+* Permission: As this may crash the server, it requires OP
 ### /Space cheat
 * Opens up a cheat GUI to spawn space items in without crafting them (Admin only)
+* Usage: "/space cheat"
 * Permissions: space.admin or OP
-### / Space admin
-* Opens the admin panel to space where you can view the cheat GUI, reload the config.yml, run the setup utility or edit the attributes of currently running Space planets live
-* Permissions: OP only as it has the potential to break space if used incorrectly 
+### /Space rocket
+* Opens up the rocket GUI to switch planets without actually using a rocket
+* Usage: "/space rocket"
+* Permission: space.rocket
+### /Space info (player)
+* Opens up the info panel on a player, showing what upgrades they've currently got unlocked for their space suit, along with their currently worn armour (if any)
+* Usage: "/space info (player)" (Without brackets)
+* Permission: space.viewinfo
