@@ -1,5 +1,5 @@
 # Installation
-Space can be set up in two ways. While it is recommended to use method 1, servers with low ram may fail to complete this process and so it could be necessary to follow method 2. If neither of these methods work, support will be provided in the support discord.
+Space can be set up in two ways. While it is recommended to use method 1, servers with low ram may fail to complete this process and so it could be necessary to follow method 2. If neither of these methods work, support will be provided in the [support discord](https://discord.com/invite/XR8bbm6).
 ## Method 1:
 1. Firstly, make sure you have all of the required dependencies as listed on the plugin page:
 ```
@@ -25,3 +25,8 @@ So.. method 1 crashed your server due to lack of memory? Thankfully installing S
 /mv create Orbit normal -g Space
 ```
 4. You can now enjoy your time with Space
+
+## Still having issues...?
+1. Check for any errors in console.
+2. Join the [discord support server](https://discord.com/invite/XR8bbm6)
+3. Open a ticket by navigating to #commands and typing "-ticket"
