@@ -13,6 +13,7 @@ Welcome to the official Space wiki page. Navigate to where you need using the ca
 
 ## Tutorials and features
 * [Get started on your adventure across the cosmos](Starting-guide)
+* [Creating and using command signs](command-signs)
 * [Custom mobs](Custom-mobs)
 * [Effects of space exposure](Effects-of-space-exposure)
 * [Custom items](Custom-items)
