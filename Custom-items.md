@@ -1,20 +1,25 @@
 # Custom items
-There are various custom items within space that can be used to ensure your survival or provide a tactical advantage against mobs or other players.
-### Items
-* [Artificial gravity generator](Artificial-Gravity-Generator)
-* [Fuel cell](Fuel-cell)
+Space has over 50 custom items so keeping track of them all may be a little difficult unless you've been playing for a while. To help you get to grips with the key components and items in space, they've been split up into the following, easy to navigate categories below:
+### Tools and weapons
+* [Adamantium Sword](Adamantium-Sword)
+* [Fire sword and bow](Fire-Set)
+* [Ender sword and bow](Ender-Set)
+### Resources 
+### Controllers
 * [Jetpack controller](Jetpack-controller)
 * [Vision controller](Vision-Controller)
+### Crafting components
+### Machines
+* [Artificial gravity generator](Artificial-Gravity-Generator)
 * [Oxygen bubble distributor](Oxygen-bubble-distributor)
-* [Photonic barrier](Photonic-barrier)
-* [Adamantium Sword](Adamantium-Sword)
-* [Battery](Battery)
 * [Solar panel](Solar-Panel)
 * [Oxygen collector](Oxygen-collector)
+* [Wrench](Wrench)
+### Miscellaneous
+* [Fuel cell](Fuel-cell)
+* [Photonic barrier](Photonic-barrier)
+* [Battery](Battery)
 * [Oxygen tank](Oxygen-tank)
 * [Oxygen mask](Oxygen-mask)
 * [Emergency kit](emergency-kit)
-* [Wrench](Wrench)
 * [Blast resistance core](Blast-resistance-core)
-* [Fire sword and bow](Fire-Set)
-* [Ender sword and bow](Ender-Set)
