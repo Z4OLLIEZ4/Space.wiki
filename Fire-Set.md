@@ -7,7 +7,7 @@ The fire sword and bow are made using fire essence, a magical compound that empo
 * 1x bow
 * 2x fire essence
 * 4x aluminium alloy ingot
-## Sword* 
+## Sword
 * 1x flint and steel
 * 1x iron sword
 * 1x glowstone dust
