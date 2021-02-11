@@ -9,7 +9,7 @@ The adamantium Sword is an advanced sword which can be edited in the sword edito
 * 2x reinforced palladium ingot 
 
 ### Crafting
-![Image unavailable](https://i.imgur.com/A5cLrs8.png)
+![Image unavailable](https://i.imgur.com/hjU9l5L.png)
 
 ### Video tutorial
 Please click [here](https://vimeo.com/285317332).
