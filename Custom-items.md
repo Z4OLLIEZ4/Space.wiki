@@ -43,6 +43,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Solar Panel](Solar-Panel)
 * [Oxygen Collector](Oxygen-collector)
 * [Wrench](Wrench)
+* [Tesseract](Tesseract)
 ### Miscellaneous
 * [Fuel Cell](Fuel-cell)
 * [Photonic Barrier](Photonic-barrier)
