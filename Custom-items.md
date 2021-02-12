@@ -34,7 +34,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Sword Editor](Sword-Editor)
 * [Charging Station](Charging-Station)
 * [Modular Workbench](Modular-Workbench)
-* [Rocket](Rockets) -- OUTDATED
+* [Rocket](Rockets)
 * [Suit Fabricator](Suit-Fabricator) -- OUTDATED
 * [Atomiser](Atomiser) 
 * [Airlock Door](Airlock-Door)
