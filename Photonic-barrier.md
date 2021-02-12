@@ -1,11 +1,11 @@
 # Photonic barrier
 ![Image not found](https://i.imgur.com/WqqobxS.png)
-The photonic barrier is a temporary glass barrier generated instantly when the item is placed. It generates a small, pressurised, protective sphere which does no block damage as it only lasts for 15 seconds before deleting itself (configurable in the config.yml). This, like all other space items, is crafted in the [matter transmutator](Matter-transmutator). It requires the following items
+The photonic barrier is a temporary glass barrier generated instantly when the item is placed. It generates a small, pressurised, protective sphere which does no block damage as it only lasts for 15 seconds before deleting itself (configurable in the config.yml). During the time it takes for the barrier to pop, the player can not place another. The photonic barrier is critical for survival against the lack of oxygen in Space, as if your space suit breaks or you run out of oxygen, it'll give you a short amount of time to make a plan to survive. This requires the following items to craft:
 
-* 4x white stained glass
-* 2x eye of ender
-* 2x wire
 * 1x emerald
+* 2x eye of ender
+* 2x [wire](wire)
+* 4x white stained glass
 
 ### Usage
 The usage is simple, place it!
