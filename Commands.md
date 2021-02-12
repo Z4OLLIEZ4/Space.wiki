@@ -45,7 +45,7 @@ Space is mostly GUI based, however, there are a few commands with their own resp
 * Usage: "/space cheat"
 * Permissions: space.admin or OP
 ### /Space rocket
-* Opens up the rocket GUI to switch planets without actually using a rocket
+* Opens up the [rocket](Rockets) GUI to switch planets without actually using a rocket
 * Usage: "/space rocket"
 * Permission: space.rocket
 ### /Space info (player)
