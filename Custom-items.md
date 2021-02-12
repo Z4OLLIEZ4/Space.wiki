@@ -44,7 +44,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Oxygen Collector](Oxygen-collector)
 * [Wrench](Wrench)
 * [Tesseract](Tesseract)
-### Miscellaneous ---- STILL TO BE UPDATED
+### Miscellaneous
 * [Fuel Cell](Fuel-cell)
 * [Photonic Barrier](Photonic-barrier)
 * [Ender Essence](Ender-Essence)
