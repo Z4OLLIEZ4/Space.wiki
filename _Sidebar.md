@@ -2,6 +2,7 @@
 * [Setup](Installation)
 * [Commands](Commands)
 * [Items](Custom-items)
+* [Exposure effects](Effects-of-space-exposure)
 * [Gravity](Gravity)
 * [Mobs](Custom-mobs)
 * [Energy and electricity](Energy-and-electricity)
