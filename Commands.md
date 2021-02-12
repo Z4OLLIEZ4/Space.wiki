@@ -14,7 +14,7 @@ Space is mostly GUI based, however, there are a few commands with their own resp
 * Usage: "/astronauts" OR "/space astronauts"
 * Permission: Space.View
 ### /Station
-* On first use, creates a space station for the cost defined in the prices.yml file. (By default $500000).
+* On first use, creates a [space station](space-stations) for the cost defined in the prices.yml file. (By default $500000).
 * On every other use, will teleport you to your space station completely free.
 * Accessible through the use of a [rocket](Rockets)
 * Usage: "/station"
