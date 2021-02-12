@@ -6,6 +6,6 @@
 * [Exposure effects](Effects-of-space-exposure)
 * [Gravity](Gravity)
 * [Mobs](Custom-mobs)
-* [Energy and electricity](Energy-and-electricity) -
+* [Energy and electricity](Energy-and-electricity)
 * [Resource pack](Resource-pack)
 * [API](API)
