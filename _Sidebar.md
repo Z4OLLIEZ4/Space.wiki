@@ -1,7 +1,8 @@
 * [Home](https://github.com/Z4OLLIEZ4/Space/wiki)
 * [Setup](Installation)
 * [Commands](Commands)
-* [Items](Custom-items) -
+* [Items](Custom-items)
+* [Space stations](Space-stations)
 * [Exposure effects](Effects-of-space-exposure)
 * [Gravity](Gravity) -
 * [Mobs](Custom-mobs)
