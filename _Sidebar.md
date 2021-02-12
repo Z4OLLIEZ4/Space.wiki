@@ -1,6 +1,6 @@
 * [Home](https://github.com/Z4OLLIEZ4/Space/wiki)
+* [Setup](Installation)
 * [Commands](Commands)
-* [Multiblock structures](Multiblock-structures)
 * [Custom items](Custom-items)
 * [Exposure Effects](Effects-of-space-exposure)
 * [Gravity](Gravity)
