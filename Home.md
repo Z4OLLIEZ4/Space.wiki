@@ -20,9 +20,3 @@ Welcome to the official Space wiki page. Navigate to where you need using the ca
 
 ## Developers
 Space has an API which your plugins can hook into allowing them to gather a few pieces of information and manipulate the plugin itself with which you can view [here](API).
-
-### Features (Wiki not up to date or very informative yet on these sections)
-* [Rockets](Rockets)
-* [Energy and electricity](Energy-and-electricity)
-* [Different gravity levels](Gravity)
-* [Multiblock structures](Multiblock-structures)
