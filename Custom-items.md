@@ -30,14 +30,14 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Circuit Board](Circuit-Board)
 * [Advanced Circuit Board](Advanced-Circuit-Board)
 * [Copper Can](Copper-Can)
-### Machines ---- STILL TO BE UPDATED
+### Machines
 * [Sword Editor](Sword-Editor)
-* [Charging Station](Charging-Station)
-* [Modular Workbench](Modular-Workbench)
-* [Rocket](Rockets)
-* [Suit Fabricator](Suit-Fabricator)
-* [Atomiser](Atomiser)
-* [Airlock Door](Airlock-Door)
+* [Charging Station](Charging-Station) -- OUTDATED
+* [Modular Workbench](Modular-Workbench) -- OUTDATED
+* [Rocket](Rockets) -- OUTDATED
+* [Suit Fabricator](Suit-Fabricator) -- OUTDATED
+* [Atomiser](Atomiser) 
+* [Airlock Door](Airlock-Door)  -- OUTDATED
 * [Artificial Gravity Generator](Artificial-Gravity-Generator)
 * [Oxygen Bubble Distributor](Oxygen-bubble-distributor)
 * [Solar Panel](Solar-Panel)
