@@ -1,14 +1,19 @@
 # Modular workbench
-The modular workbench is an advanced version of the normal workbench. This was designed to easily purchase modules for your space suit. Supplied directly from NASA, the benefits only apply in the space and orbit worlds while wearing a full space suit.
+![Image unavailable](https://i.imgur.com/jJiBRo4.png)
 
-### Requirements
+The modular workbench is an advanced version of the normal workbench. This was designed to easily purchase modules for your space suit to change how they function. Supplied directly from NASA, the benefits only apply in the space and orbit worlds while wearing a full space suit.
+
+Please note, you can only edit armour if you are currently wearing the piece you'd like to edit.
+
+### Crafting
 * 1x workbench
-* 1x obsidian
-* 1x diamond block
-### Video example of setup and usage:
-Please click [here](https://vimeo.com/283539481).
-### Structure
-![Image unavailable](https://i.imgur.com/c32GHkZ.png)
+* 1x [wire](wire)
+* 2x redstone torch
+* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
+
+### GUI
+
+![Image unavailable](https://i.imgur.com/AwsbPwC.png)
 
 ***
 
