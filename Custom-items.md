@@ -37,7 +37,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Rocket](Rockets) -- OUTDATED
 * [Suit Fabricator](Suit-Fabricator) -- OUTDATED
 * [Atomiser](Atomiser) 
-* [Airlock Door](Airlock-Door)  -- OUTDATED
+* [Airlock Door](Airlock-Door)
 * [Artificial Gravity Generator](Artificial-Gravity-Generator)
 * [Oxygen Bubble Distributor](Oxygen-bubble-distributor)
 * [Solar Panel](Solar-Panel)
