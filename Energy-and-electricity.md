@@ -1,25 +1,35 @@
 # Energy and electricity
-Most Space machines require energy to operate. Space contains an electrical system linking together solar panels, wires and machines.
+Most Space machines require energy to operate. Space contains an electrical system linking together solar panels, wires and machines alike.
 ## Components
 ### Machines that output power:
-* Solar Panel
+* [Solar Panel](Solar-panel)
 ### Machines that require power:
-* Oxygen Collector
-* Artificial Gravity Generator
-* Oxygen Bubble Distributor
+* [Oxygen Collector](Oxygen-collector)
+* [Artificial Gravity Generator](artificial-gravity-generatro)
+* [Oxygen Bubble Distributor](oxygen-bubble-distributor)
 ### Other:
-* Wire
-* Pipe
+* [Wire](Wire)
+* [Pipe](pipe)
 
 ## Usage
-To use electricity in space is a simple process: place down an energy source from the components, then place at least two wires to link this to a machine that requires power. This will (at day time) convert and store solar energy within the machine.
+To break down energy into a few simple steps:
+1. Place down a power source ([solar panel](solar-panel))
+2. Place down the machine you'd like to power
+3. Link together the machine and the power source using [wires](wire)
+
 * Here is an example of how this works:
 ![Image of a simple circuit](https://i.imgur.com/BI3Jr8Z.png)
 
-Some machines, such as the oxygen collector take in this energy and output oxygen when surrounded by leaves. This can be piped to machines that require oxygen such as the oxygen bubble distributor to both create, transport and use oxygen.
+Some machines, such as the [oxygen collector](oxygen-collector) take in this energy and output oxygen when surrounded by leaves. This is stored within the machine and completely useless unless it is transferred to a machine such as the [oxygen bubble distributor](oxygen-bubble-distributor). Thankfully, this is a simple process due to [pipes](pipe)
+
+A similar process goes for transferring oxygen
+1. Place down a machine that outputs oxygen ([oxygen collector](oxygen-collector))
+2. Place down a machine that accepts oxygen ([oxygen bubble distributor](oxygen-bubble-distributor))
+3. Link together the two machines using [pipes](pipe)
+
 * Here is an example of how pipes work:
 ![Image of a simple pipe system](https://i.imgur.com/BMVGZcv.png)
 
 ## Additional information
-* Wires and pipes work across infinite distances
-* A wrench, when clicked on a pipe or a wire will tell you the total amount of oxygen or energy within the system.
+* [Wires](wire) and [pipes](pipe) work across infinite distances instantly
+* A [wrench](wrench) is extremely useful in energy and electricity systems. It can break machines and retain their stored oxygen and energy, or when right-clicked on a pipe or a wire will tell you the total amount of oxygen or energy within the system.
