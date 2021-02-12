@@ -1,10 +1,10 @@
 * [Home](https://github.com/Z4OLLIEZ4/Space/wiki)
 * [Setup](Installation)
 * [Commands](Commands)
-* [Items](Custom-items)
+* [Items](Custom-items) -
 * [Exposure effects](Effects-of-space-exposure)
-* [Gravity](Gravity)
+* [Gravity](Gravity) -
 * [Mobs](Custom-mobs)
-* [Energy and electricity](Energy-and-electricity)
+* [Energy and electricity](Energy-and-electricity) -
 * [Resource pack](Resource-pack)
 * [API](API)
