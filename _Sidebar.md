@@ -4,7 +4,7 @@
 * [Items](Custom-items)
 * [Space stations](Space-stations)
 * [Exposure effects](Effects-of-space-exposure)
-* [Gravity](Gravity) -
+* [Gravity](Gravity)
 * [Mobs](Custom-mobs)
 * [Energy and electricity](Energy-and-electricity) -
 * [Resource pack](Resource-pack)
