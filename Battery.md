@@ -1,4 +1,7 @@
 # Battery
-A battery cannot be charged currently. A battery is used by placing a chest below a generator, then putting the battery in. This will power the generator if an [electricity system](Energy-and-electricity) is not providing enough energy.
-### Example video
-Please click [here](https://vimeo.com/288051332).
+At this time, the battery has no purpose
+
+To craft a battery, you'll need the following items:
+* 1x [wire](wire)
+* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
+* 4x [copper ingot](copper-ingot)
