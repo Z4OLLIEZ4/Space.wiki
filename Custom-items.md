@@ -32,7 +32,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Copper Can](Copper-Can)
 ### Machines
 * [Sword Editor](Sword-Editor)
-* [Charging Station](Charging-Station) -- OUTDATED
+* [Charging Station](Charging-Station)
 * [Modular Workbench](Modular-Workbench) -- OUTDATED
 * [Rocket](Rockets) -- OUTDATED
 * [Suit Fabricator](Suit-Fabricator) -- OUTDATED
