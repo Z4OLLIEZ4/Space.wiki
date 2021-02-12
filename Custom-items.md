@@ -30,7 +30,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Circuit Board](Circuit-Board)
 * [Advanced Circuit Board](Advanced-Circuit-Board)
 * [Copper Can](Copper-Can)
-### Machines
+### Machines ---- STILL TO BE UPDATED
 * [Sword Editor](Sword-Editor)
 * [Charging Station](Charging-Station)
 * [Modular Workbench](Modular-Workbench)
@@ -44,7 +44,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Oxygen Collector](Oxygen-collector)
 * [Wrench](Wrench)
 * [Tesseract](Tesseract)
-### Miscellaneous
+### Miscellaneous ---- STILL TO BE UPDATED
 * [Fuel Cell](Fuel-cell)
 * [Photonic Barrier](Photonic-barrier)
 * [Ender Essence](Ender-Essence)
