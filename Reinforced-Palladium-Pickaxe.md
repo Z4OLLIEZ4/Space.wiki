@@ -6,5 +6,5 @@ The reinforced palladium pickaxe is a much faster, but slightly less durable ver
 It has a custom enchantment, namely "Magnetic II", which means that when the pickaxe is held, crouching will temporarily attract items within a 8 block radius for 3 seconds. This has no cooldown and can be used infinite times.
 
 It requires the following resources to craft:
-* 2x aluminium rod
-* 3x reinforced palladium ingot
+* 2x [aluminium rod]
+* 3x [reinforced palladium ingot](reinforced-palladium-ingot)
