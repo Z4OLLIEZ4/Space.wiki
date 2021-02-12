@@ -30,6 +30,9 @@ A similar process goes for transferring oxygen
 * Here is an example of how pipes work:
 ![Image of a simple pipe system](https://i.imgur.com/BMVGZcv.png)
 
+There is a more visual tutorial to help learn energy and electricity on the [getting started tutorial](Starting-guide)
+
 ## Additional information
 * [Wires](wire) and [pipes](pipe) work across infinite distances instantly
 * A [wrench](wrench) is extremely useful in energy and electricity systems. It can break machines and retain their stored oxygen and energy, or when right-clicked on a pipe or a wire will tell you the total amount of oxygen or energy within the system.
+* Experiencing server lag? Turn up the "Machine-Tick-Speed" in the config.yml
