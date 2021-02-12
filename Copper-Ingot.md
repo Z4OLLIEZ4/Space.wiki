@@ -1,6 +1,6 @@
 # Copper Ingot
-![Image unavailable ](https://i.imgur.com/Oq7ZL4V.png)
+![Image unavailable ](https://i.imgur.com/FBunmKn.png)
 
 Purely a crafting component. The resources required to craft it are:
-* 1x [aluminium alloy ingot](aluminium-alloy-ingot)
-* 2x gold ingot
+* 1x iron ingot
+* 2x [aluminium alloy ingot](aluminium-alloy-ingot)
