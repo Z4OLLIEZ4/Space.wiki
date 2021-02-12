@@ -7,9 +7,9 @@ The lightsaber is toggled by right-clicking whilst holding it
 ## Crafting
 The lightsaber requires the following items to craft:
 * 1x diamond sword
-* 1x energized wire
-* 1x reinforced aluminium alloy ingot
+* 1x [energized wire](energized-wire)
+* 1x [reinforced aluminium alloy ingot](reinforced-aluminium-alloy-ingot)
 * 2x diamond
-* 4x aluminium alloy ingot
+* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
 
 ![Image unavailable ](https://i.imgur.com/tZtGQlz.png)
