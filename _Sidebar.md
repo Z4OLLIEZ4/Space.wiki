@@ -2,6 +2,7 @@
 * [Setup](Installation)
 * [Commands](Commands)
 * [Items](Custom-items)
+* [Enchantments](Custom-enchantments)
 * [Space stations](Space-stations)
 * [Exposure effects](Effects-of-space-exposure)
 * [Gravity](Gravity)
