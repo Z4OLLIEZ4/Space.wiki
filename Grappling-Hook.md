@@ -10,5 +10,5 @@ To craft the grappling hook you'll need:
 * 1x iron ingot
 * 1x [aluminium rod](aluminium-rod)
 * 1x [wire](wire)
-* 2x [copper](copper)
+* 2x [copper](copper-ingot)
 * 2x [aluminium alloy ingot](aluminium-alloy-ingot)
