@@ -1,5 +1,5 @@
 # Grappling hook
-![https://i.imgur.com/TZyvyiB.gif](https://i.imgur.com/TZyvyiB.gif)
+![Image unavailable](https://i.imgur.com/wlhPNp2.gif)
 
 A grappling hook is a useful tool for traversal in both microgravity and normal space worlds. It works by right-clicking to shoot, and then when the hook lands, you right-click to be pulled towards the hook. The further away you are, the faster you'll travel.
 
