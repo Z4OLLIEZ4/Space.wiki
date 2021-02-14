@@ -14,6 +14,7 @@ Welcome to the official Space wiki page. Navigate to where you need using the ca
 ## Tutorials and features
 * [Get started on your adventure across the cosmos](Starting-guide)
 * [Custom items](Custom-items)
+* [Custom enchantments](Custom-enchantments)
 * [Space stations](Space-stations)
 * [Creating and using command signs](command-signs)
 * [Custom mobs](Custom-mobs)
