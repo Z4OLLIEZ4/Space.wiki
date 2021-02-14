@@ -27,9 +27,9 @@ Space is mostly GUI based, however, there are a few commands with their own resp
 * Deletes your space station (If you own one)
 * Usage: "/station delete"
 * Permission: Space.Station.Create AND Space.Station.Delete (As you'll need to be able to make a station in order to delete one)
-### /Stationtp
+### /Station tp
 * Teleports you to another players space station without asking for their permission; recommended to only give to staff members.
-* Usage: /Stationtp (username)
+* Usage: /Station tp (username)
 * Permissions: Space.Station.Teleport
 ### /Space admin
 * Opens the admin panel to space where you can view the cheat GUI, reload the config.yml, run the setup utility or edit the attributes of currently running Space planets without requiring a restart
