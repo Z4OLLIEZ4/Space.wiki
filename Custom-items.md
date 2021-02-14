@@ -10,6 +10,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Reinforced Aluminium Alloy Pickaxe](Reinforced-Aluminium-Alloy-Pickaxe)
 * [Palladium Pickaxe](Palladium-Pickaxe)
 * [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe)
+* [Grappling Hook](Grappling-Hook)
 ### Resources 
 * [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * [Reinforced Aluminium Alloy Ingot](Reinforced-Aluminium-Alloy-Ingot)
@@ -59,3 +60,8 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Blast Resistance Core](Blast-resistance-core)
 * [Pipe](Pipe)
 * [Aluminium Rod](Aluminium-Rod)
+
+### Food
+* [Baguette](Baguette)
+* [Spam](Spam)
+* [Tinned Beef](Tinned-Beef)
