@@ -29,13 +29,14 @@ Please note, you can only edit armour if you are currently wearing the piece you
 ***
 
 * Chestplate
-  * Jetpack - Turns fuel cells into thrust to navigate the vaccum of space (Can be used for free if the jetboots module is purchased)
+  * Jetpack - Turns fuel cells into thrust to navigate the vacuum of space (Can be used for free if the jetboots module is purchased)
   * Grenades - Turns snowballs into a deadly thermite (No explosive damage, particles, does damage and negative particle effects are applied to the hit player)
+  * Fireproof - When wearing a space suit chestplate, the player will be entirely immune to fire and lava damage of all kinds.
 
 ***
 
 * Leggings
-  * Fast walking - Allows you to walk faster; permenant speed 2.
+  * Fast walking - Allows you to walk faster; permanent speed 2.
 
 ***
 
