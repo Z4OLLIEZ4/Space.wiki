@@ -5,7 +5,7 @@ Most Space machines require energy to operate. Space contains an electrical syst
 * [Solar Panel](Solar-panel)
 ### Machines that require power:
 * [Oxygen Collector](Oxygen-collector)
-* [Artificial Gravity Generator](artificial-gravity-generatro)
+* [Artificial Gravity Generator](artificial-gravity-generator)
 * [Oxygen Bubble Distributor](oxygen-bubble-distributor)
 ### Other:
 * [Wire](Wire)
