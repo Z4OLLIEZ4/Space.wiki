@@ -60,6 +60,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Blast Resistance Core](Blast-resistance-core)
 * [Pipe](Pipe)
 * [Aluminium Rod](Aluminium-Rod)
+* [Trash can](Trashcan)
 
 ### Food
 * [Baguette](Baguette)
