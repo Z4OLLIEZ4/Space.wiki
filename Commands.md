@@ -44,6 +44,10 @@ Space is mostly GUI based, however, there are a few commands with their own resp
 * Opens up a cheat GUI to spawn space items in without crafting them (Admin only)
 * Usage: "/space cheat"
 * Permissions: space.admin or OP
+### /Space give (player) (item)
+* Gives the player specified the item provided (Admin only)
+* Usage: "/space give (player) (item)"
+* Permissions: space.admin or OP
 ### /Space rocket
 * Opens up the [rocket](Rockets) GUI to switch planets without actually using a rocket
 * Usage: "/space rocket"
