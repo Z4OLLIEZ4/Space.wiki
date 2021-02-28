@@ -22,7 +22,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Vision controller](Vision-Controller)
 * [CO2 Scrubber](CO2-Scrubber)
 * [Oxygen Tank Visualiser](Oxygen-Tank-Visualiser)
-* [Tank Refiller](Tank-Refiller)
+* [Oxygen Refiller](Oxygen-Refiller)
 ### Crafting components
 * [Capacitor](Capacitor)
 * [Wire](Wire)
@@ -48,6 +48,8 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Tesseract](Tesseract)
 * [Repulsion and propulsion barrier](repulsion-and-propulsion-barrier)
 * [Elevators](Elevators)
+* [Coal Generator](Coal-Generator) - PAGE NOT MADE YET
+* [Tank Refiller](Tank-Refiller) - PAGE NOT MADE YET
 ### Miscellaneous
 * [Fuel Cell](Fuel-cell)
 * [Photonic Barrier](Photonic-barrier)
