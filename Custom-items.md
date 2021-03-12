@@ -51,7 +51,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Repulsion and propulsion barrier](repulsion-and-propulsion-barrier)
 * [Elevators](Elevators)
 * [Coal Generator](Coal-Generator)
-* [Tank Refiller](Tank-Refiller) - PAGE NOT MADE YET
+* [Tank Refiller](Tank-Refiller)
 * [Nuclear Reactor](Nuclear-Reactor)
 ### Miscellaneous
 * [Fuel Cell](Fuel-cell)
