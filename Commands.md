@@ -35,6 +35,10 @@ Space is mostly GUI based, however, there are a few commands with their own resp
 * Opens the admin panel to space where you can view the cheat GUI, reload the config.yml, run the setup utility or edit the attributes of currently running Space planets without requiring a restart
 * Usage: "/space admin"
 * Permission: space.admin
+### /Space backup
+* Creates a dated copy of all of the .yml files included in space and puts them in a new .zip file under the /space/backups folder. Useful if making changes or worried about the influence of an update.
+* Usage: "/space backup"
+* Permission: space.admin
 ### /Space setup
 * Creates the worlds loaded in space that are not currently created as regular worlds
 * Low system resources may result in a crash due to a large number of files in worlds
