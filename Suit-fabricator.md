@@ -10,7 +10,7 @@ The suit fabricator is a 3D printer designed to formulate armour easily at the p
 
 ### Usage
 To use the suit fabricator:
-1. Craft and place she fabricator like a regular block
+1. Craft and place the fabricator like a regular block
 2. Right-click the suit fabricator to open the fabrication GUI
 3. Select the series of armour you'd like to make
 4. Start from the lowest tier of the armour set you choose - space suits are progressive, you can not just buy the best one straight away
