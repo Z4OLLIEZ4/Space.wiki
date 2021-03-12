@@ -17,6 +17,8 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Palladium Ingot](Palladium-Ingot)
 * [Reinforced Palladium Ingot](Reinforced-Palladium-Ingot)
 * [Copper Ingot](Copper-Ingot)
+* [Rubber](Rubber) - PAGE NOT MADE YET
+* [Uranium Dust](Uranium-Dust) - PAGE NOT MADE YET
 ### Controllers
 * [Jetpack controller](Jetpack-controller)
 * [Vision controller](Vision-Controller)
@@ -48,8 +50,9 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Tesseract](Tesseract)
 * [Repulsion and propulsion barrier](repulsion-and-propulsion-barrier)
 * [Elevators](Elevators)
-* [Coal Generator](Coal-Generator) - PAGE NOT MADE YET
+* [Coal Generator](Coal-Generator)
 * [Tank Refiller](Tank-Refiller) - PAGE NOT MADE YET
+* [Nuclear Reactor](Nuclear-Reactor) - PAGE NOT MADE YET
 ### Miscellaneous
 * [Fuel Cell](Fuel-cell)
 * [Photonic Barrier](Photonic-barrier)
@@ -65,7 +68,9 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Pipe](Pipe)
 * [Aluminium Rod](Aluminium-Rod)
 * [Trash can](Trashcan)
-
+* [Coolant Cell](Coolant-Cell) - PAGE NOT MADE YET
+* [Radioactive Arrow](Radioactive-Arrow) - PAGE NOT MADE YET
+* [Hazmat armor](Hazmat-Armor) - PAGE NOT MADE YET
 ### Food
 * [Baguette](Baguette)
 * [Spam](Spam)
