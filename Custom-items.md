@@ -70,7 +70,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Trash can](Trashcan)
 * [Coolant Cell](Coolant-Cell)
 * [Radioactive Arrow](Radioactive-Arrow)
-* [Hazmat armor](Hazmat-Armor) - PAGE NOT MADE YET
+* [Hazmat armor](Hazmat-Armor)
 ### Food
 * [Baguette](Baguette)
 * [Spam](Spam)
