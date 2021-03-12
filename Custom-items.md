@@ -69,7 +69,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Aluminium Rod](Aluminium-Rod)
 * [Trash can](Trashcan)
 * [Coolant Cell](Coolant-Cell)
-* [Radioactive Arrow](Radioactive-Arrow) - PAGE NOT MADE YET
+* [Radioactive Arrow](Radioactive-Arrow)
 * [Hazmat armor](Hazmat-Armor) - PAGE NOT MADE YET
 ### Food
 * [Baguette](Baguette)
