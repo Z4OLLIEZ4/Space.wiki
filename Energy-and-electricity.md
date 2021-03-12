@@ -3,17 +3,20 @@ Most Space machines require energy to operate. Space contains an electrical syst
 ## Components
 ### Machines that output power:
 * [Solar Panel](Solar-panel)
+* [Coal Generator](Coal-Generator)
+* [Nuclear Reactor](Nuclear-Reactor)
 ### Machines that require power:
 * [Oxygen Collector](Oxygen-collector)
 * [Artificial Gravity Generator](artificial-gravity-generator)
 * [Oxygen Bubble Distributor](oxygen-bubble-distributor)
+* [Tank Refiller](Tank-Refiller)
 ### Other:
 * [Wire](Wire)
 * [Pipe](pipe)
 
 ## Usage
 To break down energy into a few simple steps:
-1. Place down a power source ([solar panel](solar-panel))
+1. Place down a machine that outputs power
 2. Place down the machine you'd like to power
 3. Link together the machine and the power source using [wires](wire)
 
