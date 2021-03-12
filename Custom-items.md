@@ -52,7 +52,7 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Elevators](Elevators)
 * [Coal Generator](Coal-Generator)
 * [Tank Refiller](Tank-Refiller) - PAGE NOT MADE YET
-* [Nuclear Reactor](Nuclear-Reactor) - PAGE NOT MADE YET
+* [Nuclear Reactor](Nuclear-Reactor)
 ### Miscellaneous
 * [Fuel Cell](Fuel-cell)
 * [Photonic Barrier](Photonic-barrier)
