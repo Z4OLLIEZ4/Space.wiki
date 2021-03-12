@@ -17,8 +17,8 @@ Space has over 50 custom items so keeping track of them all may be a little diff
 * [Palladium Ingot](Palladium-Ingot)
 * [Reinforced Palladium Ingot](Reinforced-Palladium-Ingot)
 * [Copper Ingot](Copper-Ingot)
-* [Rubber](Rubber) - PAGE NOT MADE YET
-* [Uranium Dust](Uranium-Dust) - PAGE NOT MADE YET
+* [Rubber](Rubber)
+* [Uranium Dust](Uranium-Dust)
 ### Controllers
 * [Jetpack controller](Jetpack-controller)
 * [Vision controller](Vision-Controller)
