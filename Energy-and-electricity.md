@@ -39,3 +39,6 @@ There is a more visual tutorial to help learn energy and electricity on the [get
 * [Wires](wire) and [pipes](pipe) work across infinite distances instantly
 * A [wrench](wrench) is extremely useful in energy and electricity systems. It can break machines and retain their stored oxygen and energy, or when right-clicked on a pipe or a wire will tell you the total amount of oxygen or energy within the system.
 * Experiencing server lag? Turn up the "Machine-Tick-Speed" in the config.yml
+
+## YouTube tutorial
+[Click here to be redirected](https://youtu.be/CvFLJJf2b2c)
