@@ -1,7 +1,7 @@
 # **Space**
-![Image unavailable.](https://i.imgur.com/7IlFkNs.png)
-
+![Image unavailable.](https://i.imgur.com/7IlFkNs.png)<br>
 Welcome to the official Space wiki page. Navigate to where you need using the categories and hyperlinks below.
+
 ## Important Links
 * [Discord support server](https://discord.com/invite/XR8bbm6)
 * [Spigot page](https://www.spigotmc.org/resources/space.59572/)
