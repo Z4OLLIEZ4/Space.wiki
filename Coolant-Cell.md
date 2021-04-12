@@ -1,8 +1,9 @@
-# Coolant Cell
-![Image unavailable ](https://i.imgur.com/ORC2W1l.png)
+![Image unavailable](https://i.imgur.com/ORC2W1l.png)
 
-Coolant cells can be used to power the [nuclear reactor](Nuclear-Reactor) when used in tandem with [uranium dust](Uranium-Dust).
+A Coolant Cell is an item that can be used to power the [Nuclear Reactor](Nuclear-Reactor) when used in tandem with [Uranium Dust](Uranium-Dust).
 
-The resources required to craft it are:
-* 4x packed ice
-* 1x [compressed tank](compressed-tank)
+### Crafting
+
+Coolant Cells can be crafted using the following items:
+* 4x Packed Ice
+* 1x [Compressed Tank](compressed-tank)
