@@ -10,7 +10,7 @@ To survive in space, you can have a few different combinations of equipment:
 * Being inside a room with dimensions smaller than 20x20x20
 * Using an [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor) connected to an [Energy System](Energy-Systems).
 * Having an [Oxygen Tank](Oxygen-Tank) in your inventory and wearing an [Oxygen Mask](Oxygen-Mask).
-* Wearing a full set of Voyager or Rogue armour crafted in the [suit fabricator](Suit-Fabricator).
+* Wearing a full set of Voyager or Rogue armour crafted in the [Suit Fabricator](Suit-Fabricator).
 * Using a full set of armour enchanted with [Airtight](Airtight).
 
 ### Video Example of Exposure
