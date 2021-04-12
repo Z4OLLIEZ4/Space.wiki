@@ -15,10 +15,10 @@ Welcome to the official Space wiki page. Navigate to where you need using the ca
 * [Get started on your adventure across the cosmos](Starting-guide)
 * [Custom items](Custom-items)
 * [Custom enchantments](Custom-enchantments)
-* [Space stations](Space-stations)
+* [Space Stations](Space-Stations)
 * [Creating and using command signs](command-signs)
 * [Custom mobs](Custom-mobs)
 * [Effects of space exposure](Effects-of-space-exposure)
 
 ## Developers
-Space has an API which your plugins can hook into allowing them to gather a few pieces of information and manipulate the plugin itself with which you can view [here](API).
+Space has an API which your plugins can hook into, allowing them to gather a few pieces of information and manipulate the plugin itself, which you can view [here](API).
