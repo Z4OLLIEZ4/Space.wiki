@@ -1,6 +1,6 @@
-![Image unavailable ](https://i.imgur.com/FBunmKn.png)
+![Image unavailable](https://i.imgur.com/FBunmKn.png)
 
-Aluminium Rods are crafting components.
+An Aluminium Rod is a crafting component.
 
 ### Crafting
 
