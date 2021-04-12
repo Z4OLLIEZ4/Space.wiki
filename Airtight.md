@@ -1,5 +1,3 @@
-# Airtight
-
 Airtight is a simple custom enchantment: it makes an armour piece a valid Spacesuit item.
 
 While all items created in the [Suit Fabricator](suit-fabricator) are enchanted with Airtight, you can get Airtight in one of the following two ways:
