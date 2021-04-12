@@ -4,15 +4,15 @@ An Artificial Gravity Generator is an electric machine. It can generate pockets 
 
 ### Usage
 
-To use an Artificial Gravity Generator, supply it with [energy](energy-and-electricity) using [Wires](wire), and it will restore normal Earth gravity within an 8-block-radius.
+To use an Artificial Gravity Generator, supply it with [energy](Energy-Systems) using [Wires](Wire), and it will restore normal Earth gravity within an 8-block-radius.
 
 ### Crafting
 
 Artificial Gravity Generators can be crafted using the following items:
-* 1x [Capacitor](capacitor)
-* 1x [Wire](wire)
-* 1x [Circuit Board](circuit-board)
-* 6x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
+* 1x [Capacitor](Capacitor)
+* 1x [Wire](Wire)
+* 1x [Circuit Board](Circuit-Board)
+* 6x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
 ![Image unavailable](https://i.imgur.com/xZxgzm0.png)
 
