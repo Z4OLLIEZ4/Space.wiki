@@ -7,8 +7,8 @@ Coal Generators can be fueled either manually or by having Coal in an adjacent C
 ### Crafting
 
 Coal Generators can be crafted using the following items:
-* 4x [Copper Ingot](copper-ingot)
+* 4x [Copper Ingot](Copper-Ingot)
 * 2x Iron Ingot
 * 1x Flint and Steel
-* 1x [Wire](wire)
+* 1x [Wire](Wire)
 * 1x Blast Furnace
