@@ -1,6 +1,9 @@
-# Copper Ingot
-![Image unavailable ](https://i.imgur.com/Oq7ZL4V.png)
+![Image unavailable](https://i.imgur.com/Oq7ZL4V.png)
 
-Purely a crafting component. The resources required to craft it are:
-* 1x [aluminium alloy ingot](aluminium-alloy-ingot)
-* 2x gold ingot
+A Copper Ingot is a crafting component. It can be crafted and mined from Gold Ore.
+
+### Crafting:
+
+Copper Ingots can be crafted using the following items:
+* 1x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
+* 2x Gold Ingot
