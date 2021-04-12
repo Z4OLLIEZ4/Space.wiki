@@ -1,3 +1,4 @@
+![Image unavailable ](https://i.imgur.com/MHhM4CV.png)<br>
 Purely a crafting component.
 
 ### Crafting
