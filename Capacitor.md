@@ -1,7 +1,6 @@
-# Capacitor
-![Image unavailable ](https://i.imgur.com/hZJpyS5.png)
+![Image unavailable](https://i.imgur.com/hZJpyS5.png)
 
 Purely a crafting component. The resources required to craft it are:
-* 1x tripwire hook
-* 4x [wire](wire)
-* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
+* 1x Tripwire Hook
+* 4x [Wire](wire)
+* 4x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
