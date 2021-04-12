@@ -1,6 +1,6 @@
 ![Image unavailable ](https://i.imgur.com/GOteOrX.png)
 
-An Aluminium Alloy Ingot is purely a crafting component.
+Aluminium Alloy Ingots are crafting components. They can be crafted and mined from Iron Ore.
 
 ### Crafting
 
