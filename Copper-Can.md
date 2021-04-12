@@ -1,5 +1,8 @@
-# Copper Can
-![Image unavailable ](https://i.imgur.com/Q4XP9Um.png)
+![Image unavailable](https://i.imgur.com/Q4XP9Um.png)
 
-Purely a crafting component. The resources required to craft it are:
-* 7x [copper ingot](copper-ingot)
+A Copper Can is a crafting component.
+
+### Crafting
+
+Copper Cans can be crafted using the following items:
+* 7x [Copper Ingot](copper-ingot)
