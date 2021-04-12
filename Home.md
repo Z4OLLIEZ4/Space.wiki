@@ -1,6 +1,6 @@
 # **Space**
 
-![Image unavailable.](https://i.imgur.com/7IlFkNs.png)
+![Image unavailable](https://i.imgur.com/7IlFkNs.png)
 
 Welcome to the official Space wiki page. Navigate to where you need using the categories and hyperlinks below.
 
