@@ -1,4 +1,3 @@
-# Adamantium Sword
 ![Image Unavailable](https://i.imgur.com/koaPehZ.png)
 The Adamantium Sword is an advanced sword which can be edited in the Sword Editor to gain new abilities. It supports one custom enchantment called Thrust, which has a chance of taking a portion of Experience on use, but, in return, giving a large boost forward. This is the hardest weapon to create in Space as it can achieve god-level strength. While it can be configured in `config.yml`, the default the recipe is:
 
