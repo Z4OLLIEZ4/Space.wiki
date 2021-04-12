@@ -5,5 +5,5 @@ The Aluminium Alloy Pickaxe is a workhorse pickaxe--it boasts huge durability wh
 ### Crafting
 
 Aluminium Alloy Pickaxes can be crafted using the following items:
-* 2x [Aluminium Rod](aluminium-rod)
-* 3x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
+* 2x [Aluminium Rod](Aluminium-Rod)
+* 3x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
