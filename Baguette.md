@@ -1,6 +1,8 @@
-![Image unavailable ](https://i.imgur.com/Fer8Kkz.png)
+![Image unavailable](https://i.imgur.com/Fer8Kkz.png)
 
-The Baguette is a food item which yields a saturation value of 7.5 hunger bars.
+A Baguette is a food item which yields a saturation value of 7.5 hunger bars.
 
-It requires the following items to craft:
+### Crafting
+
+Baguettes can be crafted using the following items:
 * 3x Bread
