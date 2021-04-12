@@ -1,7 +1,10 @@
-# Fire essence
-![Image unavailable ](https://i.imgur.com/O2w1C36.png)
+![Image unavailable](https://i.imgur.com/O2w1C36.png)
 
-Purely a crafting component to create the [fire tools](fire-set). The resources required to craft it are:
-* 1x [small fire essence](small-fire-essence)
-* 2x [palladium ingot](palladium-ingot)
-* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
+Fire Essence is a crafting component. It is used to create [Fire items](Fire-Set).
+
+### Crafting
+
+Fire Essence can be crafted using the following items:
+* 1x [Small Fire Essence](Small-Fire-Essence)
+* 2x [Palladium Ingot](Palladium-Ingot)
+* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
