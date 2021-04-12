@@ -1,7 +1,6 @@
-# Battery
-At this time, the battery has no purpose
+At this time, the Battery has no purpose.
 
-To craft a battery, you'll need the following items:
-* 1x [wire](wire)
-* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
-* 4x [copper ingot](copper-ingot)
+To craft a Battery, you'll need the following items:
+* 1x [Wire](wire)
+* 4x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
+* 4x [Copper Ingot](copper-ingot)
