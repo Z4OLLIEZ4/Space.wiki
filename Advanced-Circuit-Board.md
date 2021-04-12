@@ -1,4 +1,3 @@
-# Advanced Circuit Board
 ![Image unavailable ](https://i.imgur.com/MHhM4CV.png)
 
 Purely a crafting component. The resources required to craft it are:
