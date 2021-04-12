@@ -1,10 +1,11 @@
 ![Image unavailable ](https://i.imgur.com/ei9fWOc.png)
 
-The Atomiser is a machine designed to deconstruct [Space items](custom-items) **only** into their base crafting components. It is used simply by placing the item you'd like to deconstruct into the slot on the left side of the Atomiser GUI.
+An Atomiser is a machine designed to deconstruct **only** [Space items](custom-items) into their base crafting components. It is used simply by placing an item you'd like to deconstruct into the slot on the left side of the Atomiser GUI.
 
-# Usage
-1. Place the Atomiser like a regular block
-2. Place the item you'd like to deconstruct into the slot on the left
+### Usage
+
+1. Place an Atomiser like a regular block
+2. Place an item you'd like to deconstruct into the slot on the left
 
 ![Image unavailable ](https://i.imgur.com/SZ2is2t.png)
 
@@ -16,8 +17,9 @@ The Atomiser is a machine designed to deconstruct [Space items](custom-items) **
 
 4. Done :)
 
-# Crafting
-To create the Atomiser, you'll need the following resources:
+### Crafting
+
+Atomisers are crafted using the following items:
 * 1x [Circuit Board](circuit-board)
 * 2x [Surge-Proof Wire](surge-proof-wire)
 * 2x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
