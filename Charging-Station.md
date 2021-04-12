@@ -1,16 +1,12 @@
-![Image unavailable](https://i.imgur.com/RzDTUbi.png)
+![Image unavailable](https://i.imgur.com/RzDTUbi.png)<br>
 Used to charge [Fuel Cells](Fuel-cell). This is done by placing a non-full Fuel Cell in the first slot, placing a Redstone Block in the second slot, and clicking the "Process" button. This will consume the Redstone Block and the Fuel Cell, and output a charged Fuel Cell.
+
 ### How to use
-Step 1: Place a non-full Fuel Cell in the first slot of the GUI, and a Redstone Block in the second slot
-
-![Image unavailable ](https://i.imgur.com/QMwKJvt.png)
-
-Step 2: Click "Process"
-
-![Image unavailable ](https://i.imgur.com/vet6Qli.png)
-
-Step 3: Profit
-
+Step 1: Place a non-full Fuel Cell in the first slot of the GUI, and a Redstone Block in the second slot.<br>
+![Image unavailable ](https://i.imgur.com/QMwKJvt.png)<br>
+Step 2: Click "Process".<br>
+![Image unavailable ](https://i.imgur.com/vet6Qli.png)<br>
+Step 3: Profit.<br>
 ![Image unavailable ](https://i.imgur.com/BQClQrr.png)
 
 ### Crafting
