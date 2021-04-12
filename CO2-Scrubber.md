@@ -5,6 +5,6 @@ A CO2 Scrubber is a gadget that enhances the duration of Oxygen Tanks whilst in 
 ### Crafting
 
 CO2 Scrubbers can be crafted using the following items:
-* 4x [Wire](wire)
-* 4x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
+* 4x [Wire](Wire)
+* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * 1x Oak Leaves
