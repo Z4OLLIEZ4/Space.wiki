@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/fGXxYMe.png)
 
-An Artificial Gravity Generator can generate pockets of gravity in Space worlds to allow for easier navigation. Its effect has a radius of 8 blocks.
+An Artificial Gravity Generator is an electric machine. It can generate pockets of gravity in Space worlds to allow for easier navigation. Its effect has a radius of 8 blocks.
 
 ### Usage
 
