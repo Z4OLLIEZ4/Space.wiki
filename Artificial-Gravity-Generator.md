@@ -1,13 +1,12 @@
-# Artificial Gravity Generator
 ![Image unavailable](https://i.imgur.com/fGXxYMe.png)
-The artificial gravity generator can generate pockets of gravity in the space or orbit worlds to allow for easier navigation. It has a radius of 8 blocks. This can be easily crafted using the following resources:
-* 1x [capacitor](capacitor)
-* 1x [wire](wire)
-* 1x [circuit board](circuit-board)
-* 6x [aluminium alloy ingot](aluminium-alloy-ingot)
+The Artificial Gravity Generator can generate pockets of gravity in Space worlds to allow for easier navigation. It has a radius of 8 blocks. This can be crafted using the following resources:
+* 1x [Capacitor](capacitor)
+* 1x [Wire](wire)
+* 1x [Circuit Board](circuit-board)
+* 6x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
 ### Usage
-To use an artificial gravity generator, supply it with [energy](energy-and-electricity) using [wires](wire) and it will restore normal earth gravity around an 8 block radius
+To use an Artificial Gravity Generator, supply it with [energy](energy-and-electricity) using [Wires](wire) and it will restore normal Earth gravity within an 8-block-radius.
 ### Crafting
 ![Image unavailable](https://i.imgur.com/xZxgzm0.png)
-### Radius example
+### Radius Visual
 ![Image unavailable](https://i.imgur.com/18avrkN.png)
