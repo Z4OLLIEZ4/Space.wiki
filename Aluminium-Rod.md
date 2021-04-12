@@ -1,6 +1,5 @@
-# Aluminium Rod
 ![Image unavailable ](https://i.imgur.com/FBunmKn.png)
 
 Purely a crafting component. The resources required to craft it are:
-* 1x iron ingot
-* 2x [aluminium alloy ingot](aluminium-alloy-ingot)
+* 1x Iron Ingot
+* 2x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
