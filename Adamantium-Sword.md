@@ -4,7 +4,7 @@ An Adamantium Sword is an advanced sword which can be edited in the Sword Editor
 
 ### Crafting
 
-Adamantium Swords are crafted with the following items:
+Adamantium Swords can be crafted using the following items:
 * 1x Diamond Sword
 * 1x [Energized Wire](energized-wire)
 * 1x [Advanced Circuit Board](Advanced-circuit-board)
