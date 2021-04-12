@@ -1,6 +1,7 @@
-![Image unavailable ](https://i.imgur.com/MHhM4CV.png)
+Purely a crafting component.
 
-Purely a crafting component. The resources required to craft it are:
+### Crafting
+The Advanced Circuit Board is crafted with the following items:
 * 1x [Circuit Board](circuit-board)
 * 2x [Copper Ingot](copper-ingot)
 * 2x [Surge-Proof Wire](surge-proof-wire)
