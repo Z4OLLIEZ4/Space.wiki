@@ -7,7 +7,7 @@ Command Signs act as a shortcut to perform regular Space commands and functions.
 Making a Command Sign is pretty easy; just follow the steps listed below:
 1. Firstly, place a Sign.
 
-![Image unavailable ](https://i.imgur.com/TT6EOYX.png)
+![Image unavailable](https://i.imgur.com/TT6EOYX.png)
 
 2. On the first line of the Sign, write the text "[space]" so that Space knows you're trying to register a Command Sign.
 
