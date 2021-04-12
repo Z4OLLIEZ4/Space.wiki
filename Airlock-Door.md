@@ -1,12 +1,12 @@
 ![Image unavailable ](https://i.imgur.com/we79YIg.gif)
 
-The Airlock Door is an animated structure designed to create a seal for rooms in space. It functions by either being powered from a Redstone signal, or by being right-clicked.
+An Airlock Door is an animated structure designed to create a seal for rooms in space. It functions by either being powered from a Redstone signal, or by being right-clicked.
 
-The Airlock Door has custom sound effects and particles. It is placed like a normal block.
+Airlock Doors have custom sound effects and particles. They are placed like normal blocks.
 
 ### Crafting
 
-The Airlock Door is crafted with the following items:
+Airlock Doors can be crafted using the following items:
 * 1x Iron Door
 * 2x [Pipe](pipe)
 * 2x [Wire](wire)
