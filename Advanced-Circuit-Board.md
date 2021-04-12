@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/MHhM4CV.png)
 
-Advanced Circuit Boards are crafting components.
+An Advanced Circuit Board is a crafting component.
 
 ### Crafting
 
