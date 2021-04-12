@@ -1,14 +1,18 @@
 ![Image unavailable](https://i.imgur.com/xUMaN69.png)
 
-The Ender Sword and Ender Bow are tools that are made from [Ender Essence](Ender Essence). They can launch Ender Pearls without having any in your inventory. To use this ability, with the bow, crouch and fire an arrow, and, with the sword, simply right-click. These abilities have a cooldown of 10 seconds shared between both items.It is crafted using the following items:
+The Ender Sword and Ender Bow are tools that are made from [Ender Essence](Ender Essence). They can launch Ender Pearls without having any in your inventory. To use this ability, with the bow, crouch and fire an arrow, and, with the sword, simply right-click. These abilities have a cooldown of 10 seconds shared between both items.
 
-## Bow
-* 1x bow
-* 2x arrow
-* 2x ender essence 
-* 4x ender pearl
+### Crafting
 
-## Sword
-* 1x iron sword
-* 2x ender essence
-* 4x ender pearl
+Ender Bows can be crafted using the following items:
+
+* 1x Bow
+* 2x Arrow
+* 2x Ender Essence 
+* 4x Ender Pearl
+
+Ender Swords can be crafted using the following items:
+
+* 1x Iron Sword
+* 2x Ender Essence
+* 4x Ender Pearl
