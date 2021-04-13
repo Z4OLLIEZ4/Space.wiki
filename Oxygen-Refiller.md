@@ -1,11 +1,11 @@
-# Oxygen Refiller
-![Image unavailable ](https://i.imgur.com/S4Jdb7X.png)
+![Image unavailable](https://i.imgur.com/S4Jdb7X.png)
 
-The oxygen tank refiller does exactly what it says as its name - It refills oxygen tanks that are in the players inventory. For it to do this, it can be anywhere in the player's inventory but they must be within range of a powered [oxygen bubble distributor](oxygen-bubble-distributor).
+An Oxygen Refiller does exactly what it says in its name: It refills [Oxygen Tanks](Oxygen-Tank) that are in the players inventory. For it to do this, it can be anywhere in the player's inventory but they must be within range of a powered [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor) or in an oxygenated planet.
 
-It requires the following resources:
-* 1x light oxygen tank
-* 1x diamond
-* 1x redstone dust
-* 2x oak leaves
-* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
+Oxygen Refillers can be crafted using the following items:
+
+* 1x [Light Oxygen Tank](Oxygen-Tank)
+* 1x Diamond
+* 1x Redstone Dust
+* 2x Oak Leaves
+* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
