@@ -2,5 +2,8 @@
 
 A Pipe is a place-able block that is used to link machines together and transfer oxygen between them as shown in the [Energy Systems](Energy-Systems) page.
 
-### CraftingThe wire requires:
-* 6 glass pane
+### Crafting
+
+Pipes can be crafted using the following items:
+
+* 6x Glass Pane
