@@ -7,6 +7,7 @@ Fuel Cells can be charged using the [Charging Station](Charging-Station) and a B
 ### Crafting
 
 Fuel Cells can be crafted using the following items:
+
 * 7x Iron Ingot
 * 1x Redstone Dust
 * 1x Torch
