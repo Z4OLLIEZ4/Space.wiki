@@ -1,10 +1,11 @@
 ![Image unavailable](https://i.imgur.com/jFTgQLT.png)
 
-Ender Essence is a crafting component. It is used to create [Ender items](Ender-Set).
+Ender Essence is a crafting component. It is used to craft [Ender tools](Ender-Set).
 
 ### Crafting
 
 Ender Essence can be crafted using the following items:
+
 * 1x Blaze Powder
 * 1x [Palladium Ingot](Palladium-Ingot)
 * 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
