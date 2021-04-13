@@ -7,6 +7,7 @@ Airlock Doors have custom sound effects and particles. They are placed like norm
 ### Crafting
 
 Airlock Doors can be crafted using the following items:
+
 * 1x Iron Door
 * 2x [Pipe](Pipe)
 * 2x [Wire](Wire)
