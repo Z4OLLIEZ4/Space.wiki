@@ -2,6 +2,6 @@ Creepers are much more deadly in space. Their blast radius is two to three times
 
 This can be enabled/disabled per planet in `config.yml` under the worlds section or in the Space admin panel (`/space admin`).
 
-# Video example
+### Video Example
 
 Please click [here](https://vimeo.com/283711724).
