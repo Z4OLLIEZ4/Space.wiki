@@ -1,8 +1,10 @@
-# Reinforced aluminium alloy pickaxe
-![Image unavailable ](https://i.imgur.com/eqm5bu9.png)
+![Image unavailable](https://i.imgur.com/eqm5bu9.png)
 
-The reinforced aluminium alloy pickaxe is a longer-lasting version than it's predecessor, the [aluminium alloy pickaxe](aluminium-alloy-pickaxe) as it has the enchantment "Mending".
+A Reinforced Aluminium Alloy Pickaxe is a longer-lasting version than its predecessor, the [Aluminium Alloy Pickaxe](Aluminium-Alloy-Pickaxe), as it has Mending.
 
-It requires the following resources to craft:
-* 2x [aluminium rod](aluminium-rod)
-* 3x [reinforced aluminium alloy ingot](reinforced-aluminium-alloy-ingot)
+### Crafting
+
+Reinforced Aluminium Alloy Pickaxes can be crafted using the following items:
+
+* 2x [Aluminium Rod](Aluminium-Rod)
+* 3x [Reinforced Aluminium Alloy Ingot](Reinforced-Aluminium-Alloy-Ingot)
