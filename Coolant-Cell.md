@@ -6,4 +6,4 @@ A Coolant Cell is an item that can be used to power the [Nuclear Reactor](Nuclea
 
 Coolant Cells can be crafted using the following items:
 * 4x Packed Ice
-* 1x [Compressed Tank](compressed-tank)
+* 1x [Compressed Tank](Compressed-Tank)
