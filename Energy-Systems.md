@@ -1,4 +1,4 @@
-Most Space machines require energy to operate. Space contains an electrical system for linking together generators, wires, pipes, and machines.
+Most Space machines require energy to operate. Space contains an electrical system for linking together energy sources, Wires, Pipes, and machines.
 
 ## Components
 
@@ -8,7 +8,7 @@ Most Space machines require energy to operate. Space contains an electrical syst
 * [Coal Generator](Coal-Generator)
 * [Nuclear Reactor](Nuclear-Reactor)
 
-### Machines that require power
+### Machines that input power
 
 * [Oxygen Collector](Oxygen-Collector)
 * [Artificial Gravity Generator](Artificial-Gravity-Generator)
@@ -31,14 +31,14 @@ Here is an example of how this works:
 
 ![Image of a simple circuit](https://i.imgur.com/BI3Jr8Z.png)
 
-Some machines, such as the [Oxygen Collector](Oxygen-Collector), take in this energy and output oxygen when surrounded by leaves. This is stored within the machine and is completely useless unless it is transferred to a machine such as the [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor). Thankfully, this is a simple process due to [Pipes](Pipe)
+Some machines, such as the [Oxygen Collector](Oxygen-Collector), take in this energy and output oxygen when surrounded by leaves. This is stored within the machine and is completely useless unless it is transferred to a machine such as the [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor). Thankfully, this is a simple process due to [Pipes](Pipe).
 
 A similar process goes for transferring oxygen:
-1. Place down a machine that outputs oxygen ([oxygen collector](oxygen-collector)).
-2. Place down a machine that accepts oxygen ([oxygen bubble distributor](oxygen-bubble-distributor)).
+1. Place down a machine that outputs oxygen ([Oxygen Collector](Oxygen-Collector)).
+2. Place down a machine that accepts oxygen ([Oxygen Bubble Distributor](Oxygen-Bubble-Distributor)).
 3. Link together the two machines using [Pipes](Pipe).
 
-Here is an example of how pipes work:
+Here is an example of how Pipes work:
 
 ![Image of a simple Pipe system](https://i.imgur.com/BMVGZcv.png)
 
