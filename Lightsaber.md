@@ -9,6 +9,7 @@ Lightsabers are toggled by right-clicking whilst being held.
 ### Crafting
 
 Lightsabers can be crafted using the following items:
+
 * 1x Diamond Sword
 * 1x [Energized Wire](Energized-Wire)
 * 1x [Reinforced Aluminium Alloy Ingot](Reinforced-Aluminium-Alloy-Ingot)
