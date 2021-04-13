@@ -1,11 +1,15 @@
-# Oxygen Collector
-![Image unavailable ](https://i.imgur.com/u5j4t5e.png)
-The oxygen collector requires [energy](energy-and-electricity) to function which can be created using [solar panels](solar-panel), and to be surrounded by leaves. In return for these two criteria been fulfilled, it will then collect oxygen which is stored internally and can be [piped](pipe) to other machines. 
+![Image unavailable](https://i.imgur.com/u5j4t5e.png)
 
-The more surrounding leaves, the greater the efficiency will be. 
+An Oxygen Collector is an electric machine that requires [energy](Energy-Systems) and surrounding leaves to function. In return for these two criteria being fulfilled, it will then collect oxygen, which is stored internally and can be [piped](Pipe) to other machines. 
 
-It can store up to 16000 units of energy and 8000 units of oxygen. It requires the following resources to craft:
+The more surrounding leaves, the greater the efficiency will be. The maximum amount is 16 leaves.
 
-* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
-* 4x oak leaves
-* 1x [surge proof wire](surge-proof-wire)
+It can store up to 16000 units of energy and 8000 units of oxygen.
+
+### Crafting
+
+Oxygen Collectors can be crafted using the following items:
+
+* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 4x Oak Leaves
+* 1x [Surge-Proof Wire](Surge-Proof-Wire)
