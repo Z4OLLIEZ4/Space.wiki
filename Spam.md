@@ -1,8 +1,10 @@
-# Spam
 ![Image unavailable](https://i.imgur.com/djW4ji6.png)
 
-Spam is a food item which has a saturation of 8 hunger bars. The copper can is returned once the food is consumed.
+Spam is a food item which has a saturation of 8 hunger bars. A Copper Can is returned once the food is consumed.
 
-To craft it, you'll need:
-* 2x cooked porkchop
-* 1x [copper can](copper-can)
+### Crafting
+
+Spam can be crafted using the following items:
+
+* 2x Cooked Porkchop
+* 1x [Copper Can](Copper-Can)
