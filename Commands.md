@@ -1,28 +1,33 @@
 Space is mostly GUI-based. However, there are a few commands with their own respective permissions for both players and staff to use. 
 
 ### `/space`
+
 * Opens the primary Space GUI for listing recipes, opening the wiki, and installing the Space resource pack.
 * Permissions: None
 
 ### `/space rules`
+
 * Lists the rules for Space, defined in `config.yml`. Supports colour codes.
 * Permissions: None
 
 ### `/space astronauts`
+
 * Opens a GUI listing all of the players currently in space.
 * Permissions: `space.view`
 
 ### `/space station`
+
 * On first use, creates a [Space Station](Space-Stations) for the cost defined in `prices.yml` (By default, $500000).
 * On every other use, will teleport you to your Space Station for free.
 * Permissions: `space.station.create`
 
 ### `/station reset <player>`
+
 * Deletes the Space Station of the specified player.
 * Permissions: `space.station.reset`
 
 ### `/station delete`
-* Deletes your Space Station (if you own one).
+* Deletes your Space Station.
 * Permissions: `space.station.create` and `space.station.delete` (as you'll need to be able to make a Space Station in order to delete one)
 
 ### `/station tp <player>`
@@ -40,19 +45,19 @@ Space is mostly GUI-based. However, there are a few commands with their own resp
 ### `/space setup`
 * Creates the worlds loaded in Space that are not currently created as regular worlds.
 * Low system resources may result in a crash due to a large number of files in worlds.
-* Before using this, it is highly recommended to read the [installation instructions](installation).
+* Before using this, it is highly recommended to read the [installation instructions](Installation).
 * Permissions: OP
 
 ### `/space cheat`
-* Opens a cheat GUI to spawn Space items (Admin-only).
-* Permissions: `space.admin` or OP
+* Opens a cheat GUI to spawn Space items.
+* Permissions: `space.admin`
 
 ### `/space give <player> <item>`
-* Gives a Space item to a player (Admin-only).
-* Permissions: `space.admin` or OP
+* Gives a Space item to a player.
+* Permissions: `space.admin`
 
 ### `/space rocket`
-* Opens the [Rocket](Rockets) GUI.
+* Opens the [Rocket](Rocket) GUI.
 * Permissions: `space.rocket`
 
 ### `/space info <player>`
