@@ -1,6 +1,7 @@
-Space has over 50 custom items, so keeping track of them all may be a little difficult unless you've been playing for a while. To help you get to grips with the key components and items in space, they've been split up into the following, easy to navigate categories:
+Space has over 50 custom items, so keeping track of them all may be a little difficult unless you've been playing for a while. To help you get to grips with the key components and items in Space, they've been split up into the following, easy to navigate categories:
 
 ### Energy Systems
+
 * [Wire](Wire)
 * [Pipe](Pipe)
 * [Wrench](Wrench)
@@ -15,6 +16,7 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 * [Tesseract](Tesseract)
 
 ### Machines and Workbenches
+
 * [Sword Editor](Sword-Editor)
 * [Modular Workbench](Modular-Workbench)
 * [Rocket](Rocket)
@@ -26,6 +28,7 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 * [Repulsion and Propulsion Barrier](Repulsion-and-Propulsion-Barrier)
 
 ### Gadgets
+
 * [Emergency Kit](Emergency-Kit)
 * [Blast Resistance Core](Blast-Resistance-Core)
 * [Grappling Hook](Grappling-Hook)
@@ -35,6 +38,7 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 * [Photonic Barrier](Photonic-Barrier)
 
 ### Tools and Weapons
+
 * [Adamantium Sword](Adamantium-Sword)
 * [Ender Sword and Bow](Ender-Set)
 * [Fire Sword and Bow](Fire-Set)
@@ -48,6 +52,7 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 * [Radioactive Arrow](Radioactive-Arrow)
 
 ### Crafting Components
+
 * [Capacitor](Capacitor)
 * [Surge-Proof Wire](Surge-Proof-Wire)
 * [Energized Wire](Energized-Wire)
@@ -60,6 +65,7 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 * [Fire Essence](Fire-Essence)
 
 ### Oxygen
+
 * [Oxygen Mask](Oxygen-Mask)
 * [Compressed Tank](Compressed-Tank)
 * [Oxygen Tank](Oxygen-Tank)
@@ -68,12 +74,14 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 * [Oxygen Refiller](Oxygen-Refiller)
 
 ### Food
+
 * [Baguette](Baguette)
 * [Tinned Beef](Tinned-Beef)
 * [Spam](Spam)
 * [Lunchbox](Lunchbox)
 
 ### Resources 
+
 * [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * [Reinforced Aluminium Alloy Ingot](Reinforced-Aluminium-Alloy-Ingot)
 * [Palladium Ingot](Palladium-Ingot)
@@ -85,10 +93,12 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 ### Spacesuits
 
 ### Armor
+
 * [Solar Helmet](Solar-Helmet)
 * [Hazmat Armor](Hazmat-Armor)
 
 ### Miscellaneous
+
 * [Canvas](Canvas)
 * [Coolant Cell](Coolant-Cell)
 * [Fuel Cell](Fuel-Cell)
