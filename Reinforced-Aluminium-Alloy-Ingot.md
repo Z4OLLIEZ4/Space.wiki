@@ -1,6 +1,10 @@
-# Reinforced Aluminium Alloy Ingot
-![Image unavailable ](https://i.imgur.com/NmqFB6Q.png)
+![Image unavailable](https://i.imgur.com/NmqFB6Q.png)
 
-Purely a crafting component. The resources required to craft it are:
-* 1x [palladium ingot](palladium-ingot)
-* 2x [aluminium alloy ingot](aluminium-alloy-ingot)
+A Reinforced Aluminium Alloy Ingot is a crafting component.
+
+### Crafting
+
+Reinforced Aluminium Alloy Ingots can be crafted using the following items:
+
+* 1x [Palladium Ingot](Palladium-Ingot)
+* 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
