@@ -5,5 +5,6 @@ An Aluminium Alloy Ingot is a crafting component. It can be crafted and mined fr
 ### Crafting
 
 Aluminium Alloy Ingots can be crafted using the following items:
+
 * 1x Gold Ingot
 * 2x Iron Ingot
