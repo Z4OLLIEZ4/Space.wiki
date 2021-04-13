@@ -4,18 +4,18 @@ The Fire Sword and Fire Bow are made using Fire Essence. They are able to launch
 
 ### Crafting
 
-Ender Bows can be crafted using the following items:
-
-* 1x Flint and Steel
-* 1x Arrow
-* 1x Bow
-* 2x Fire Essence
-* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
-
-Ender Swords can be crafted using the following items:
+Fire Swords can be crafted using the following items:
 
 * 1x Flint and Steel
 * 1x Iron Sword
 * 1x Glowstone Dust
-* 2x Fire Essence
+* 2x [Fire Essence](Fire-Essence)
+* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+
+Fire Bows can be crafted using the following items:
+
+* 1x Flint and Steel
+* 1x Arrow
+* 1x Bow
+* 2x [Fire Essence](Fire-Essence)
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
