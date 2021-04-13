@@ -3,6 +3,7 @@ Space contains an easy-to-use API which allows other developers to interact and 
 # Setup
 
 Setting up the Space API is simple, as it can be instantiated within one line:
+
 ```java
 SpaceAPI api = new SpaceAPI();
 ```
