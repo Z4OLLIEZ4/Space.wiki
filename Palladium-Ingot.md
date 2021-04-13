@@ -1,6 +1,9 @@
-# Palladium Ingot
-![Image unavailable ](https://i.imgur.com/riQvzdd.png)
+![Image unavailable](https://i.imgur.com/riQvzdd.png)
 
-Purely a crafting component. The resources required to craft it are:
-* 1x [aluminium alloy ingot](aluminium-alloy-ingot)
-* 4x gold ingot
+A Palladium Ingot is a crafting component. It can be crafted and mined from Iron Ore.
+
+### Crafting
+
+Palladium Ingots can be crafted using the following items:
+* 1x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 4x Gold Ingot
