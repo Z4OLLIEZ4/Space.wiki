@@ -14,6 +14,7 @@ Elevators can have a maximum separation of 16 blocks.
 ### Crafting
 
 Elevators can be crafted using the following items:
+
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * 2x [Wire](Wire)
 * 2x Iron Ingot
