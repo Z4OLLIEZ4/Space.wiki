@@ -1,5 +1,10 @@
 ![Image unavailable](https://i.imgur.com/ry8zfPr.png)
 
-Rubber is a crafting component.The resources required to craft it are:
-* 8x charcoal
-* 1x kelp
+Rubber is a crafting component.
+
+### Crafting
+
+Rubber can be crafted using the following items:
+
+* 8x Charcoal
+* 1x Kelp
