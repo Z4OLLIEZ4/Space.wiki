@@ -40,8 +40,8 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 ### Tools and Weapons
 
 * [Adamantium Sword](Adamantium-Sword)
-* [Ender Sword and Bow](Ender-Set)
-* [Fire Sword and Bow](Fire-Set)
+* [Ender Sword and Bow](Ender-Sword-and-Bow)
+* [Fire Sword and Bow](Fire-Sword-and-Bow)
 * [Katana](Katana)
 * [Lightsaber](Lightsaber)
 * [Copper Pickaxe](Copper-Pickaxe)
