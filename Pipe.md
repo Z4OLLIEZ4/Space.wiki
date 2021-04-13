@@ -1,8 +1,6 @@
-# Pipe
-![Image unavailable ](https://i.imgur.com/Q1DTWWZ.png)
+![Image unavailable](https://i.imgur.com/Q1DTWWZ.png)
 
-The pipe is a placable block that is used to link machines together and transfer oxygen between them like shown in the [energy and electricity](energy-and-electricity) page
+A Pipe is a place-able block that is used to link machines together and transfer oxygen between them as shown in the [Energy Systems](Energy-Systems) page.
 
-### Crafting
-The wire requires:
+### CraftingThe wire requires:
 * 6 glass pane
