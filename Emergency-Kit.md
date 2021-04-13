@@ -5,7 +5,7 @@ The Emergency Kit is a one-time-use item that instantly equips the user with the
 * 3 Apples
 * Stone Sword
 * Stone Pickaxe
-* A full set of Voyager 1 armour
+* A full Voyager 1 Spacesuit
 
 ### Crafting
 
