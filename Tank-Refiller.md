@@ -1,11 +1,14 @@
-# Tank Refiller
 ![Image unavailable](https://i.imgur.com/2SByBWC.png)
 
-The oxygen tank refiller is used to refill oxygen tanks to their full amount.
+A Tank Refiller is used to refill [Oxygen Tanks](Oxygen-Tank) to their full capacity.
 
-It requires the following to craft:
-* 5x iron ingot
-* 3x stone block
-* 1x [oxygen refiller](https://github.com/Z4OLLIEZ4/Space/wiki/Oxygen-Refiller)
 ### Usage
-To use an oxygen tank refiller, it must be supplied with oxygen via [pipes](pipe) and energy via [wires](wire). As long as both of these criteria are filled, the tank refiller can refill any oxygen tank placed in the first slot of its GUI.
+To use a Tank Refiller, it must be supplied with oxygen via [Pipes](Pipe) and energy via [Wires](Wire). As long as both of these criteria are filled, the Tank Refiller can refill any Oxygen Tank placed in the first slot of its GUI.
+
+### Crafting
+
+Tank Refillers can be crafted using the following items:
+
+* 5x Iron Ingot
+* 3x Stone
+* 1x [Oxygen Refiller](Oxygen-Refiller)
