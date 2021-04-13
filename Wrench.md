@@ -1,11 +1,15 @@
-# Wrench
-![Image Unavailable](https://i.imgur.com/kC9RftB.png)
-The wrench is a simple but useful tool with two purposes:
-1. Right-clicking a [pipe](pipe) or [wire](wire) will display the total system oxygen or energy (depending on which you click)
-2. Breaking a machine using the wrench will make the machine retain its current oxygen and energy, rather than it been deleted. This is helpful for energy transfer between two separate locations or moving bases/machines.
+![Image unavailable](https://i.imgur.com/kC9RftB.png)
 
-![Image Unavailable](https://i.imgur.com/7RcazZb.png)
+A Wrench is a simple but useful tool with two purposes:
 
-It can be crafted using the following resources:
-* 1x iron ingot
-* 2x [aluminium alloy ingot](aluminium-alloy-ingot)
+1. Right-clicking a [Pipe](Pipe) or [Wire](Wire) with a Wrench will display the total system oxygen or energy (depending on which you click).
+2. Breaking a machine using a Wrench will make the machine retain its current oxygen and energy. This is helpful for energy transfer between two separate locations or moving bases/machines.
+
+![Image unavailable](https://i.imgur.com/7RcazZb.png)
+
+### Crafting
+
+Wrenches can be crafted using the following items:
+
+* 1x Iron Ingot
+* 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
