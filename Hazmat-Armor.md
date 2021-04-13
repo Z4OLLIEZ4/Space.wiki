@@ -1,9 +1,11 @@
-# Hazmat Armor
 ![Image unavailable](https://i.imgur.com/iuS00bp.png)
 
-Hazmat armor is used to provide protection against radioactive materials such as [uranium dust](uranium-dust) or [radioactive arrows](radioactive-arrow). It must be worn in full to give this protective effect and provides no other benefits.
+Hazmat Armor is used to provide protection against radioactive materials such as [Uranium Dust](Uranium-Dust) or [Radioactive Arrows](Radioactive-Arrow). It must be worn in full to give this protective effect and provides no other benefits.
 
 ### Crafting
-To craft hazmat armor, you simply surround the desired armor part in iron with [rubber](rubber), as shown in the image below:
+
+Hazmat Armor can be crafted using the following items:
+* 1x Iron Armor (Can be any of the four pieces)
+* 4x [Rubber](Rubber)
 
 ![Image unavailable](https://i.imgur.com/A33Wock.png)
