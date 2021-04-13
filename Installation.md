@@ -14,8 +14,8 @@ A world manager plugin, preferably Multiverse (As this method will automatically
 
 2. Once you have put the dependencies and `Space.jar` in your server's `plugins` folder, start the server.
 3. Before attempting to use any features of Space, run `/space setup`. This will cause a big lag spike as your server creates the required worlds for space to correctly function.
-5. You can now edit the configuration of Space however you like.
-6. Enjoy your journey through the galaxy!
+4. You can now edit the configuration of Space however you like.
+5. Enjoy your journey through the galaxy!
  
 ## Method #2
 
