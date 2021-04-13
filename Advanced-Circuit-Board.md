@@ -5,6 +5,7 @@ An Advanced Circuit Board is a crafting component.
 ### Crafting
 
 Advanced Circuit Boards can be crafted using the following items:
+
 * 1x [Circuit Board](Circuit-Board)
 * 2x [Copper Ingot](Copper-Ingot)
 * 2x [Surge-Proof Wire](Surge-Proof-Wire)
