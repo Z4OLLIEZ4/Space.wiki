@@ -9,6 +9,7 @@ To use an Artificial Gravity Generator, supply it with [energy](Energy-Systems) 
 ### Crafting
 
 Artificial Gravity Generators can be crafted using the following items:
+
 * 1x [Capacitor](Capacitor)
 * 1x [Wire](Wire)
 * 1x [Circuit Board](Circuit-Board)
