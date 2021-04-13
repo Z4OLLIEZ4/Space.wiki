@@ -1,5 +1,3 @@
-Space is mostly GUI-based. However, there are a few commands with their own respective permissions for both players and staff to use. 
-
 ### `/space`
 
 * Opens the primary Space GUI for listing recipes, opening the wiki, and installing the Space resource pack.
@@ -27,39 +25,48 @@ Space is mostly GUI-based. However, there are a few commands with their own resp
 * Permissions: `space.station.reset`
 
 ### `/station delete`
+
 * Deletes your Space Station.
 * Permissions: `space.station.create` and `space.station.delete` (as you'll need to be able to make a Space Station in order to delete one)
 
 ### `/station tp <player>`
+
 * Teleports you to another player's Space Station without asking for their permission; recommended to only give to staff members.
 * Permissions: `space.station.teleport`
 
 ### `/space admin`
+
 * Opens the admin panel to Space where you can view the cheat GUI, reload `config.yml`, run the setup utility, or edit the attributes of currently running Space planets without requiring a restart.
 * Permissions: `space.admin`
 
 ### `/space backup`
+
 * Creates a dated copy of all of the `.yml` files included in Space and puts them in a new `.zip` file under the `plugins/Space/backups` folder. Useful if making changes or worried about the influence of an update.
 * Permissions: `space.admin`
 
 ### `/space setup`
-* Creates the worlds loaded in Space that are not currently created as regular worlds.
+
+* Creates the worlds loaded in Space that are not currently created as normal worlds.
 * Low system resources may result in a crash due to a large number of files in worlds.
 * Before using this, it is highly recommended to read the [installation instructions](Installation).
 * Permissions: OP
 
 ### `/space cheat`
+
 * Opens a cheat GUI to spawn Space items.
 * Permissions: `space.admin`
 
 ### `/space give <player> <item>`
+
 * Gives a Space item to a player.
 * Permissions: `space.admin`
 
 ### `/space rocket`
-* Opens the [Rocket](Rocket) GUI.
+
+* Opens a [Rocket](Rocket) GUI.
 * Permissions: `space.rocket`
 
 ### `/space info <player>`
-* Opens the info panel on a player, showing what upgrades they currently have for their Spacesuit, along with their currently worn armour (if any).
+
+* Opens an info panel on a player, showing what upgrades they currently have for their Spacesuit, along with their currently worn armour (if any).
 * Permissions: `space.viewinfo`
