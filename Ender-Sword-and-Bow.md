@@ -7,12 +7,12 @@ The Ender Sword and Ender Bow are tools that are made from [Ender Essence](Ender
 Ender Swords can be crafted using the following items:
 
 * 1x Iron Sword
-* 2x Ender Essence
+* 2x [Ender Essence](Ender-Essence)
 * 4x Ender Pearl
 
 Ender Bows can be crafted using the following items:
 
 * 1x Bow
 * 2x Arrow
-* 2x Ender Essence 
+* 2x [Ender Essence](Ender-Essence)
 * 4x Ender Pearl
