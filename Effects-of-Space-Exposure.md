@@ -13,6 +13,6 @@ To survive in space, you can have a few different combinations of equipment:
 * Wearing a full set of Voyager or Rogue armour crafted in the [Suit Fabricator](Suit-Fabricator).
 * Using a full set of armour enchanted with [Airtight](Airtight).
 
-### Video Example of Exposure
+### Video Example
 
 Please click [here](https://vimeo.com/263213793).
