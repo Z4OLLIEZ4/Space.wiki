@@ -1,9 +1,13 @@
-# Small fire essence
-![Image unavailable ](https://i.imgur.com/ahHIRVr.png)
+![Image unavailable](https://i.imgur.com/ahHIRVr.png)
 
-Purely a crafting component to create the [fire essence](fire-essence). The resources required to craft it are:
-* 1x [palladium ingot](palladium-ingot)
-* 1x flint and steel
-* 1x glowstone dust
-* 2x [aluminium alloy ingot](aluminium-alloy-ingot)
-* 2x blaze powder
+Small Fire Essence is a crafting component. It is used to craft [Fire Essence](Fire-Essence).
+
+### Crafting
+
+Small Fire Essence can be crafted using the following items:
+
+* 1x [Palladium Ingot](Palladium-Ingot)
+* 1x Flint and Steel
+* 1x Glowstone Dust
+* 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 2x Blaze Powder
