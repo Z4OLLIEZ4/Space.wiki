@@ -19,6 +19,7 @@ Step 3: Profit.
 ### Crafting
 
 Charging Stations can be crafted using the following items:
+
 * 1x Hopper
 * 2x [Wire](Wire)
 * 6x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
