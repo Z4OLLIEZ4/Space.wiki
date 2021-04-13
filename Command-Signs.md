@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/kFy0wtV.png)
 
-Command Signs act as a shortcut to perform regular Space commands and functions. Once placed, a Command Sign can be used by right-clicking it, and it will perform the function stated on the second line of text on the Sign.
+A Command Sign acts as a shortcut to perform regular Space commands and functions. Once placed, a Command Sign can be used by being right-clicked, and it will perform the function stated on the second line of text on the Sign.
 
 ## Making a Sign
 
@@ -38,6 +38,6 @@ Making a Command Sign is pretty easy; just follow the steps listed below:
 
 ![Image unavailable](https://i.imgur.com/X66HogH.png)
 
-## Important footnote
+## Note
 
 In order for players to create a Command Sign with Space, they will need the permission `space.commandsigns`.
