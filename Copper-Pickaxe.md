@@ -5,5 +5,5 @@ A Copper Pickaxe is an extremely fast pickaxe with durability slightly higher th
 ### Crafting
 
 Copper Pickaxes can be crafted using the following items:
-* 2x [Aluminium Rod](aluminium-rod)
-* 3x [Copper Ingot](copper-ingot)
+* 2x [Aluminium Rod](Aluminium-Rod)
+* 3x [Copper Ingot](Copper-Ingot)
