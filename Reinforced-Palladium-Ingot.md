@@ -1,6 +1,10 @@
-# Reinforced Palladium Ingot
-![Image unavailable ](https://i.imgur.com/d6J6Hb8.png)
+![Image unavailable](https://i.imgur.com/d6J6Hb8.png)
 
-Purely a crafting component. The resources required to craft it are:
-* 1x [reinforced aluminium alloy ingot](reinforced-aluminium-alloy-ingot)
-* 2x [palladium ingot](palladium-ingot)
+A Reinforced Palladium Ingot is a crafting component.
+
+### Crafting
+
+Reinforced Palladium Ingots can be crafted using the following items:
+
+* 1x [Reinforced Aluminium Alloy Ingot](Reinforced-Aluminium-Alloy-Ingot)
+* 2x [Palladium Ingot](Palladium-Ingot)
