@@ -5,5 +5,6 @@ An Aluminium Rod is a crafting component.
 ### Crafting
 
 Aluminium Rods can be crafted using the following items:
+
 * 1x Iron Ingot
-* 2x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
+* 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
