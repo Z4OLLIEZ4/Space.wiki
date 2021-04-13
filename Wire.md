@@ -1,14 +1,16 @@
-# Wire
-![Image unavailable ](https://i.imgur.com/G1XGgoY.png)
+![Image unavailable](https://i.imgur.com/G1XGgoY.png)
 
-There are three types of wire in space:
+A Wire is a component in [Energy Systems](Energy-Systems) and in crafting. There are three types of Wires in Space:
+
 * Wire
-* [Surge proof wire](surge-proof-wire)
-* [Energized wire](energized-wire)
+* [Surge-Proof Wire](Surge-Proof-Wire)
+* [Energized Wire](Energized-Wire)
 
-Regular wires can be placed to link machines together like shown in the [energy and electricity](energy-and-electricity) page
+Only normal Wires can be placed and used in Energy Systems.
 
 ### Crafting
-The wire requires:
-* 6 white wool
-* 3 redstone dust
+
+Wires can be crafted using the following items:
+
+* 6 White Wool
+* 3 Redstone Dust
