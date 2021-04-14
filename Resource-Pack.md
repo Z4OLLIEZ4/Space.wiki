@@ -8,7 +8,7 @@ Space has a custom resource pack which does not need to be installed, as the plu
 
 ![Image unavailable](https://i.imgur.com/FFENcaG.png)
 
-3. Click on the "Resource Pack" icon.
+3. Click the "Resource Pack" icon.
 
 ![Image unavailable](https://i.imgur.com/BF8ibLE.png)
 
