@@ -10,7 +10,7 @@ Repulsion Barriers can be built using the following items:
 Propulsion Barriers can be built using the following items:
 
 * 1x Sponge
-* 1x Iron Pressure Plate
+* 1x Heavy Weighted Pressure Plate
 
 ### Setup
 
