@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/u0G1Ax0.gif)
 
-A Rocket is the primary mode of transportation in Space as it is portable and allows for quick and easy transport between planets and [Space Stations](Space-Station). They are infinitely reusable.
+A Rocket is the primary mode of transportation in Space as it is portable and allows for quick and easy transport planets and [Space Stations](Space-Station). They are infinitely reusable.
 
 ### Usage
 
