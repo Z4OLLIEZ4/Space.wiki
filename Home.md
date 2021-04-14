@@ -20,7 +20,7 @@ Welcome to the official Space wiki page. Navigate to where you need using the ca
 * [Get started on your adventure across the cosmos](Starting-guide)
 * [Custom items](Custom-items)
 * [Custom enchantments](Custom-enchantments)
-* [Space Stations](Space-Stations)
+* [Space Stations](Space-Station)
 * [Creating and using command signs](command-signs)
 * [Custom mobs](Custom-mobs)
 * [Effects of space exposure](Effects-of-space-exposure)
