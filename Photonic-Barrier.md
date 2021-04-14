@@ -1,10 +1,10 @@
 ![Image unavailable](https://i.imgur.com/WqqobxS.png)
 
-A Photonic Barrier is a gadget that generated a temporary glass sphere for 15 seconds. The sphere is pressurised and does no block damage as it only lasts for 15 seconds before deleting itself (configurable in `config.yml`). During the time it takes for the barrier to pop, the player can not place another. The Photonic Barrier is critical for survival against the lack of oxygen in Space, as, if your Spacesuit breaks or you run out of oxygen, it'll give you a short amount of time to make a plan to survive.
+A Photonic Barrier is a gadget that generates a temporary glass sphere for 15 seconds. The sphere is pressurised and does no block damage as it only lasts for 15 seconds before deleting itself (configurable in `config.yml`). During the time it takes for the barrier to pop, the player can not place another. The Photonic Barrier is critical for survival against the lack of oxygen in Space, as, if your Spacesuit breaks or you run out of oxygen, it'll give you a short amount of time to make a plan to survive.
 
 ### Usage
 
-Place the Photonic Barrier to activate it.
+Place a Photonic Barrier to activate it.
 
 ### Crafting
 
