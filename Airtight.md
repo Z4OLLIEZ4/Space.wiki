@@ -1,6 +1,11 @@
-Airtight is a custom enchantment. Armor with Airtight will function as valid Spacesuit armor.
+Airtight is an armor enchantment that pressurizes armor.
 
-All armor created in the [Suit Fabricator](Suit-Fabricator) is enchanted with Airtight. Airtight can otherwise be obtained in one of the following two ways:
+# Obtaining
 
-1. Using an Anvil and the Enchanted Book accessible in [`/space cheat`](Commands).
-2. Enchanting armor with enchantment level 15 or above for a 10% chance of obtaining Airtight.
+## Enchanting
+
+Airtight has a 10% chance of being given to armor if the armor is enchanted whilst the player's experience level is 15 or more.
+
+## Cheats
+
+An Airtight Enchanted Book can be obtained via the [`space cheat`](Commands) GUI.
