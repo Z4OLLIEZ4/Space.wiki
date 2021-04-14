@@ -2,7 +2,7 @@
 
 ![Image unavailable](https://i.imgur.com/zDOJpkY.png)
 
-An Oxygen Mask can be used by being placed in the helmet slot (while in Survival) and requires [Oxygen Tanks](Oxygen-Tank) to be in the player's inventory to function. This allows players to wear any armour they like (excluding the helmet).
+An Oxygen Mask can be used by being placed in the helmet slot (while in Survival) and requires [Oxygen Tanks](Oxygen-Tank) to be in the player's inventory to function. This allows players to wear any armor they like (excluding the helmet).
 
 ### Crafting
 
