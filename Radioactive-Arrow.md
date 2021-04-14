@@ -1,4 +1,4 @@
-![Image unavailable ](https://i.imgur.com/6EVDaMa.png)
+![Image unavailable](https://i.imgur.com/6EVDaMa.png)
 
 A Radioactive Arrow infuses the power of nuclear fission into an Arrow, creating a counterpart that is much more lethal to humans as it provides radiation damage for 4 seconds total. This only applies to players, and other mobs will experience this like a regular Arrow, so use them wisely. 
 
