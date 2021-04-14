@@ -1,9 +1,9 @@
 Space is quite a big plugin, with a lot of [custom items](Custom-Items). However, it is quite easy to learn even when you're starting out. This guide should help you get to your feet on your journey of exploring other planets.
 
-### Basic survival
+### Basic Survival
 
 * The most crucial item in Space is the [Rocket](Rocket). This allows you to switch what planet you are on easily and is portable, however, it will not help to survive without protective equipment.
-* To put it simply, there are three ways of surviving in space: [Oxygen Masks](Oxygen-Mask) and [Oxygen Tanks](Oxygen-Tank), Spacesuits created within the [Suit Fabricator](Suit-Fabricator), or [machines](Energy-Systems) (Covered in staying for a while).
+* To put it simply, there are three ways of surviving in space: [Oxygen Masks](Oxygen-Mask) and [Oxygen Tanks](Oxygen-Tank), Spacesuits created within the [Suit Fabricator](Suit-Fabricator), or [machines](Energy-Systems) (Covered in "Staying for a While").
 
 #### Oxygen Masks and Oxygen Tanks
 
@@ -12,10 +12,10 @@ Space is quite a big plugin, with a lot of [custom items](Custom-Items). However
 
 #### Spacesuits
 
-* Space has a custom enchantment called "[Airtight](Airtight)", which will make armour pieces hold pressure when worn. The downside to this is that all armour parts (helmet, chestplate, leggings and boots) require the enchantment.
-* Fortunately, there is an easy way to get this: The [Suit Fabricator](Suit-Fabricator). The [Suit Fabricator](Suit-Fabricator) can create both Voyager and Rogue armour sets which allow for infinite breathing in space using gold armour and your server's in-game currency.
+* Space has a custom enchantment called "[Airtight](Airtight)", which will make armor pieces hold pressure when worn. The downside to this is that all armor pieces (helmet, chestplate, leggings and boots) require the enchantment.
+* Fortunately, there is an easy way to get this: The [Suit Fabricator](Suit-Fabricator). The [Suit Fabricator](Suit-Fabricator) can create both Voyager and Rogue armor sets which allow for infinite breathing in space using gold armor and your server's in-game currency.
 
-### Staying for a while
+### Staying for a While
 
 Space has a built-in [energy and oxygen system](Energy-Systems) to allow for bases and longer-lasting habitats to be created. You'll need the following machines to get started:
 
