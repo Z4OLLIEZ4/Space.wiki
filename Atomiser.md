@@ -2,18 +2,27 @@
 
 An Atomiser is a workbench machine that can be used to deconstruct [Space items](Custom-Items) into their crafting components.
 
+# Obtaining
 
-## Usage
+## Crafting
 
-1. Place an Atomiser like a regular block.
-2. Place an item you'd like to deconstruct into the slot on the left.
+Atomisers can be crafted using the following items:
+
+* 1x [Circuit Board](Circuit-Board)
+* 2x [Surge-Proof Wire](Surge-Proof-Wire)
+* 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 4x [Copper Ingot](Copper-Ingot)
+
+# Usage
+
+## Deconstructing
+
+Pressing use on an Atomiser will open its interface. Items can be placed into the left slot, which will produce the shaped recipe of the item in the right slots. The item that is being deconstructed will only disappear once one of the components is taken.
+
+For recipes that create multiple of an item, that number of items must be placed in the left slot in order to be deconstructed.
 
 ![Image unavailable](https://i.imgur.com/SZ2is2t.png)
-
-3. The Atomiser will then consume the item, and instantly deconstruct it into its base components once any of the output items are taken.
 
 ![Image unavailable](https://i.imgur.com/TDLSMZZ.png)
 
 ![Image unavailable](https://i.imgur.com/8HZ6dpi.png)
-
-4. Done :)
