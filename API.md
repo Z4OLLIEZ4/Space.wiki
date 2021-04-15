@@ -90,7 +90,7 @@ planet.setDeadAstronauts(boolean deadAstronauts); // Toggles whether Dead Astron
 
 # Examples
 
-## Example 1:
+## Example 1
 
 Makes the planet with the corresponding World named "PlanetThree" have no oxygen, and every other world have gravity:
 
@@ -107,7 +107,7 @@ public void onEnable(){
 }
 ```
 
-## Example 2:
+## Example 2
 
 Creates a method that checks a Space crafting recipe for the presence of a specific material type (Such as Material.REDSTONE_BLOCK):
 
