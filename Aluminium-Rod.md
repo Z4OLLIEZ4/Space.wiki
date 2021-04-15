@@ -2,7 +2,9 @@
 
 An Aluminium Rod is a crafting component.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Aluminium Rods can be crafted using the following items:
 
