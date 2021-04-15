@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/we79YIg.gif)
 
-An Airlock Door is an animated structure that functions as an airtight seal for rooms in space.
+An Airlock Door is an animated structure that can function as an airtight seal for rooms in space.
 
 Airlock Doors have custom sound effects and particles. The sounds can only be heard with the [resource pack](Resource-Pack).
 
