@@ -1,12 +1,10 @@
 ![Image unavailable](https://i.imgur.com/fGXxYMe.png)
 
-An Artificial Gravity Generator is an electric machine. It can generate pockets of gravity in Space worlds to allow for easier navigation. Its effect has a radius of 8 blocks.
+An Artificial Gravity Generator is a mechanism component in [Energy Systems](Energy-Systems) that can normalize gravity within a radius of 8 blocks.
 
-### Usage
+# Obtaining
 
-To use an Artificial Gravity Generator, supply it with [energy](Energy-Systems) using [Wires](Wire), and it will restore normal Earth gravity within an 8-block-radius.
-
-### Crafting
+## Crafting
 
 Artificial Gravity Generators can be crafted using the following items:
 
@@ -17,6 +15,16 @@ Artificial Gravity Generators can be crafted using the following items:
 
 ![Image unavailable](https://i.imgur.com/xZxgzm0.png)
 
-### Radius Visual
+# Usage
+
+## Activation
+
+An Artificial Gravity Generator can be activated by transmitting energy to it via [Wires](Wire).
+
+## Behavior
+
+Whilst activated, an Artificial Gravity Generator will normalize gravity within a radius of 8 blocks.
+
+Visual of the radius:
 
 ![Image unavailable](https://i.imgur.com/18avrkN.png)
