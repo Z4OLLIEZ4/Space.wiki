@@ -2,7 +2,9 @@
 
 A Capacitor is a crafting component.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Capacitors can be crafted using the following items:
 
