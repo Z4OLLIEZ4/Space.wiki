@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/kGWPzh1.png)
 
-A Blast Resistance Core is a gadget that provides immunity to all forms of explosions.
+A Blast Resistance Core is a gadget that can be used to provide immunity against all forms of explosions.
 
 # Obtaining
 
@@ -20,4 +20,4 @@ A Blast Resistance Core can be charged in a [Charging Station](Charging-Station)
 
 ## Blast Resistance
 
-Whilst in an inventory and charged, a Blast Resistance Core will negate all explosion damage (I.E. Creeper explosions, Fireworks, TNT, etc.).
+Whilst in the player's inventory and charged, a Blast Resistance Core will negate all explosion damage (I.E. Creeper explosions, Fireworks, TNT, etc.).
