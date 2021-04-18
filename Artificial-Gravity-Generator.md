@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/fGXxYMe.png)
 
-An Artificial Gravity Generator is an [energized machine](Energy-Systems) that can normalize gravity within a radius of 8 blocks.
+An Artificial Gravity Generator is an [energized machine](Energy-Systems) that can be used to normalize gravity within a radius of 8 blocks.
 
 # Obtaining
 
