@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/RzDTUbi.png)
 
-A Charging Station is an [energized machine](Energy-Systems) that can charge energized items.
+A Charging Station is an [energized machine](Energy-Systems) that can be used to charge energized items.
 
 # Obtaining
 
@@ -20,4 +20,4 @@ A Charging Station can be activated by receiving energy from [Wires](Wire).
 
 ## Charging
 
-Whilst activated, a Charging Station can recharge energized items if they are placed in the left slot in its GUI.
+Whilst activated, a Charging Station will recharge any energized items that are placed in the left slot of its GUI.
