@@ -2,7 +2,9 @@
 
 A Circuit Board is a crafting component.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Circuit Boards can be crafted using the following items:
 
