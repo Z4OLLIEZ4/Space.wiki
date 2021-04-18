@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/I1f4JwQ.png)
 
-A CO2 Scrubber is a gadget that can extend the lifespan of [Oxygen Tanks](Oxygen-Tank) whilst in the player's inventory.
+A CO2 Scrubber is a gadget that can be used to extend the lifespan of [Oxygen Tanks](Oxygen-Tank).
 
 # Obtaining
 
