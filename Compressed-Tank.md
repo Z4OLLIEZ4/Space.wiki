@@ -2,7 +2,7 @@
 
 A Compressed Tank is a crafting component.
 
-# Usage
+# Obtaining
 
 ## Crafting
 
