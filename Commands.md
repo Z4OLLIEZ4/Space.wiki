@@ -5,7 +5,7 @@
 
 ### `/space rules`
 
-* Lists the rules for Space, defined in `config.yml`. Supports colour codes.
+* Lists the rules for Space, defined in `config.yml`. Supports color codes.
 * Permissions: None
 
 ### `/space astronauts`
@@ -21,7 +21,7 @@
 
 ### `/station reset <player>`
 
-* Deletes the Space Station of the specified player.
+* Deletes the Space Station of a player.
 * Permissions: `space.station.reset`
 
 ### `/station delete`
@@ -31,12 +31,12 @@
 
 ### `/station tp <player>`
 
-* Teleports you to another player's Space Station without asking for their permission; recommended to only give to staff members.
+* Teleports a player to another player's Space Station without asking for their permission; recommended to only give to staff members.
 * Permissions: `space.station.teleport`
 
 ### `/space admin`
 
-* Opens the admin panel to Space where you can view the cheat GUI, reload `config.yml`, run the setup utility, or edit the attributes of currently running Space planets without requiring a restart.
+* Opens the admin panel to Space for opening the cheat GUI, reloading `config.yml`, running the setup utility, and editing the attributes of currently running Space planets without requiring a restart.
 * Permissions: `space.admin`
 
 ### `/space backup`
@@ -68,5 +68,5 @@
 
 ### `/space info <player>`
 
-* Opens an info panel on a player, showing what upgrades they currently have for their Spacesuit, along with their currently worn armour (if any).
+* Displays a player's purchased [modules](Modular-Workbench) and any currently worn armor.
 * Permissions: `space.viewinfo`
