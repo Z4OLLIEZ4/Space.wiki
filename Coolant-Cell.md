@@ -2,7 +2,9 @@
 
 A Coolant Cell is an item that can be used to power the [Nuclear Reactor](Nuclear-Reactor) when used in tandem with [Uranium Dust](Uranium-Dust).
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Coolant Cells can be crafted using the following items:
 
