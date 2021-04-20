@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/kFy0wtV.png)
 
-A Command Sign acts as a shortcut to perform Space commands. If right-clicked, a Command Sign will perform the command written on the second line of the Sign.
+A Command Sign acts as a shortcut to perform Space commands. If right-clicked, a Command Sign will perform the command written on its second line.
 
 ## Making a Sign
 
