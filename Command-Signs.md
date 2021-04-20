@@ -1,18 +1,16 @@
 ![Image unavailable](https://i.imgur.com/kFy0wtV.png)
 
-A Command Sign acts as a shortcut to perform regular Space commands and functions. Once placed, a Command Sign can be used by being right-clicked, and it will perform the function stated on the second line of text on the Sign.
+A Command Sign acts as a shortcut to perform Space commands. If right-clicked, a Command Sign will perform the command written on the second line of the Sign.
 
 ## Making a Sign
 
-Making a Command Sign is pretty easy; just follow the steps listed below:
-
-1. Firstly, place a Sign.
+1. Place a Sign.
 
 ![Image unavailable](https://i.imgur.com/TT6EOYX.png)
 
-2. On the first line of the Sign, write the text "[space]" so that Space knows you're trying to register a Command Sign.
+2. On the first line of the Sign, write the text "[space]" so that Space knows are you are trying to register a Command Sign.
 
-3. The third step is to write the command you're wanting to execute on the next line of the Sign, as shown in the image. This can be any Space command. A full list of the valid arguments for line two are listed below:
+3. Write a command to be executed on the second line of the Sign. This can be any Space command; A full list of valid arguments for the second line are listed below:
 
 > guide
 
@@ -34,7 +32,7 @@ Making a Command Sign is pretty easy; just follow the steps listed below:
 
 > reload
 
-4. Click "Done", and your Command Sign will be active.
+4. Click "Done", and the Command Sign will be active.
 
 ![Image unavailable](https://i.imgur.com/X66HogH.png)
 
