@@ -2,7 +2,9 @@
 
 A Compressed Tank is a crafting component.
 
-### Crafting
+# Usage
+
+## Crafting
 
 Compressed Tanks can be crafted using the following items:
 
