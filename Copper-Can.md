@@ -2,7 +2,9 @@
 
 A Copper Can is a crafting component.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Copper Cans can be crafted using the following items:
 
