@@ -10,3 +10,9 @@ Coolant Cells can be crafted using the following items:
 
 * 4x Packed Ice
 * 1x [Compressed Tank](Compressed-Tank)
+
+# Usage
+
+## Nuclear Reactors
+
+If placed in the second slot of a Nuclear Reactor's GUI, a Coolant Cell will be consumed. 1 Coolant Cell will produce 100000 Coolant units.
