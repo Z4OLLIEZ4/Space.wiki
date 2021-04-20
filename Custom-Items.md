@@ -1,6 +1,4 @@
-Space has over 50 custom items, so keeping track of them all may be a little difficult unless you've been playing for a while. To help you get to grips with the key components and items in Space, they've been split up into the following, easy to navigate categories:
-
-### Energy Systems
+### [Energy Systems](Energy-Systems)
 
 * [Wire](Wire)
 * [Pipe](Pipe)
@@ -63,6 +61,7 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 * [Ender Essence](Ender-Essence)
 * [Small Fire Essence](Small-Fire-Essence)
 * [Fire Essence](Fire-Essence)
+* [Canvas](Canvas)
 
 ### Oxygen
 
@@ -99,7 +98,6 @@ Space has over 50 custom items, so keeping track of them all may be a little dif
 
 ### Miscellaneous
 
-* [Canvas](Canvas)
 * [Coolant Cell](Coolant-Cell)
 * [Fuel Cell](Fuel-Cell)
 * [Battery](Battery)
