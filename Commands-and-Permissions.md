@@ -11,7 +11,7 @@
 | `/space info <player>` | Displays a player's purchased [modules](Modular-Workbench) and any currently worn armor. | `space.viewinfo` |
 | `/space rocket` | Opens the [Rocket](Rocket) GUI. | `space.rocket` |
 | `/space rules` | Lists the rules for Space. | None |
-| `/space setup` | Creates any worlds that are listed in the config and not yet created.<br>Low system resources may result in a crash due to a large number of files in worlds.<br>Before using this, it is highly recommended to read the [installation instructions](Installation). | OP |
+| `/space setup` | Creates any worlds that are listed in the config and not yet created.<br>Low system resources may result in a crash due to a large number of files in worlds.<br>Before using this, it is highly recommended to read the [installation instructions](Installation). | `space.admin` |
 | `/space station` | On first use, purchases a Space Station.<br>On every subsequent use, teleports a player to their Space Station. | `space.station.create` |
 | `/station delete` | Deletes a player's own Space Station. | `space.station.create` and `space.station.delete` |
 | `/station reset <player>` | Deletes the Space Station of a player. | `space.station.reset` |
@@ -19,3 +19,13 @@
 
 # Permissions
 
+| Permission | Description |
+| --- | --- |
+| `space.admin` | Permits usage of `/space reload`, `/space setup`, `/space backup`, `/space admin`, `/space cheat`, `/space module`, `/space give`, `/space hooks`, and `/space advancement` (if CrazyAdvancementsAPI is installed). |
+| `space.charge` | Permits usage of `/space charge [(all)]`. |
+| `space.commandsigns` | Permits usage of [Command Signs](Command-Signs). |
+| `space.rocket` | Permits usage of `/space rocket`. |
+| `space.station.create` | Permits usage of `/space station`. |
+| `space.summon` | Permits usage of `/space summon`. |
+| `space.view` | Permits usage of `/space astronauts`. |
+| `space.viewinfo` | Permits usage of `/space info`. |
