@@ -13,7 +13,7 @@ Welcome to the official Space wiki page. Navigate to where you need using the ca
 
 * [Installing the plugin](Installation)
 * [Using the resource pack](Resource-pack)
-* [Commands](Commands)
+* [Commands and Permissions](Commands-and-Permissions)
 
 ## Tutorials and features
 
