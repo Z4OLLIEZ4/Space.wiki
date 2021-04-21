@@ -16,13 +16,14 @@
 | `/station delete` | Deletes a player's own Space Station. | `space.station.create` and `space.station.delete` |
 | `/station reset <player>` | Deletes the Space Station of a player. | `space.station.reset` |
 | `/station tp <player>` | Teleports a player to another player's Space Station. | `space.station.teleport` |
+| `/space summon <entity` | Summons a Space entity. |
 
 # Permissions
 
 | Permission | Description |
 | --- | --- |
-| `space.admin` | Permits usage of `/space reload`, `/space setup`, `/space backup`, `/space admin`, `/space cheat`, `/space module`, `/space give`, `/space hooks`, and `/space advancement` (if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed). |
-| `space.charge` | Permits usage of `/space charge [(all)]`. |
+| `space.admin` | Permits usage of `/space admin`, `/space backup`, `/space cheat`, `/space give`, `/space hooks`, `/space module`, `/space reload`, `/space setup`, and `/space advancement` (if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed). |
+| `space.charge` | Permits usage of `/space charge`. |
 | `space.commandsigns` | Permits usage of [Command Signs](Command-Signs). |
 | `space.rocket` | Permits usage of `/space rocket`. |
 | `space.station.create` | Permits usage of `/space station`. |
