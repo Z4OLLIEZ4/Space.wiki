@@ -16,7 +16,7 @@
 | `/station delete` | Deletes a player's own Space Station. | `space.station.create` and `space.station.delete` |
 | `/station reset <player>` | Deletes the Space Station of a player. | `space.station.reset` |
 | `/station tp <player>` | Teleports a player to another player's Space Station. | `space.station.teleport` |
-| `/space summon <entity` | Summons a Space entity. |
+| `/space summon <entity` | Summons a Space entity. | `space.summon` |
 
 # Permissions
 
