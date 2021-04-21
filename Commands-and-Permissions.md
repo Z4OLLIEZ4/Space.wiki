@@ -21,7 +21,7 @@
 
 | Permission | Description |
 | --- | --- |
-| `space.admin` | Permits usage of `/space reload`, `/space setup`, `/space backup`, `/space admin`, `/space cheat`, `/space module`, `/space give`, `/space hooks`, and `/space advancement` (if CrazyAdvancementsAPI is installed). |
+| `space.admin` | Permits usage of `/space reload`, `/space setup`, `/space backup`, `/space admin`, `/space cheat`, `/space module`, `/space give`, `/space hooks`, and `/space advancement` (if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed). |
 | `space.charge` | Permits usage of `/space charge [(all)]`. |
 | `space.commandsigns` | Permits usage of [Command Signs](Command-Signs). |
 | `space.rocket` | Permits usage of `/space rocket`. |
