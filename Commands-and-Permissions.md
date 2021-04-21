@@ -33,6 +33,7 @@
 | `space.admin` | Permits usage of `/space admin`, `/space backup`, `/space cheat`, `/space give`, `/space hooks`, `/space module`, `/space reload`, `/space setup`, and `/space advancement` (if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed). |
 | `space.charge` | Permits usage of `/space charge [(all)]`. |
 | `space.commandsigns` | Permits usage of [Command Signs](Command-Signs). |
+| `space.regionbypass` | Bypasses region protection in [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/), [Lands](https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-nations-wars-1-16-support.53313/), and [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/). |
 | `space.rocket` | Permits usage of `/space rocket`. |
 | `space.station.create` | Permits usage of `/space station`. |
 | `space.station.delete` | Permits usage of `/station delete`. |
