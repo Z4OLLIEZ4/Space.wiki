@@ -1,4 +1,4 @@
-### [Energy Systems](Energy-Systems)
+## [Energy Systems](Energy-Systems)
 
 * [Wire](Wire)
 * [Pipe](Pipe)
@@ -13,19 +13,19 @@
 * [Nuclear Reactor](Nuclear-Reactor)
 * [Tesseract](Tesseract)
 
-### Machines and Workbenches
+## Machines and Workbenches
 
 * [Sword Editor](Sword-Editor)
 * [Modular Workbench](Modular-Workbench)
 * [Rocket](Rocket)
 * [Suit Fabricator](Suit-Fabricator)
 * [Airlock Door](Airlock-Door)
-* [Atomiser](Atomiser)
+* [Atomizer](Atomizer)
 * [Elevator](Elevator)
 * [Quantum Workbench](Quantum-Workbench)
 * [Repulsion and Propulsion Barrier](Repulsion-and-Propulsion-Barrier)
 
-### Gadgets
+## Gadgets
 
 * [Emergency Kit](Emergency-Kit)
 * [Blast Resistance Core](Blast-Resistance-Core)
@@ -35,7 +35,7 @@
 * [Hang Glider](Hang-Glider)
 * [Photonic Barrier](Photonic-Barrier)
 
-### Tools and Weapons
+## Tools and Weapons
 
 * [Adamantium Sword](Adamantium-Sword)
 * [Ender Sword and Bow](Ender-Sword-and-Bow)
@@ -49,7 +49,7 @@
 * [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe)
 * [Radioactive Arrow](Radioactive-Arrow)
 
-### Crafting Components
+## Crafting Components
 
 * [Capacitor](Capacitor)
 * [Surge-Proof Wire](Surge-Proof-Wire)
@@ -63,23 +63,23 @@
 * [Fire Essence](Fire-Essence)
 * [Canvas](Canvas)
 
-### Oxygen
+## Oxygen
 
 * [Oxygen Mask](Oxygen-Mask)
 * [Compressed Tank](Compressed-Tank)
 * [Oxygen Tank](Oxygen-Tank)
 * [CO2 Scrubber](CO2-Scrubber)
-* [Oxygen Tank Visualiser](Oxygen-Tank-Visualiser)
+* [Oxygen Tank Visualizer](Oxygen-Tank-Visualizer)
 * [Oxygen Refiller](Oxygen-Refiller)
 
-### Food
+## Food
 
 * [Baguette](Baguette)
 * [Tinned Beef](Tinned-Beef)
 * [Spam](Spam)
 * [Lunchbox](Lunchbox)
 
-### Resources 
+## Resources 
 
 * [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * [Reinforced Aluminium Alloy Ingot](Reinforced-Aluminium-Alloy-Ingot)
@@ -89,14 +89,14 @@
 * [Uranium Dust](Uranium-Dust)
 * [Rubber](Rubber)
 
-### Spacesuits
+## Spacesuits
 
-### Armor
+## Armor
 
 * [Solar Helmet](Solar-Helmet)
 * [Hazmat Armor](Hazmat-Armor)
 
-### Miscellaneous
+## Miscellaneous
 
 * [Coolant Cell](Coolant-Cell)
 * [Fuel Cell](Fuel-Cell)
