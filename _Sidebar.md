@@ -1,6 +1,6 @@
 * [Home](https://github.com/Z4OLLIEZ4/Space/wiki)
 * [Setup](Installation)
-* [Commands](Commands)
+* [Commands](Commands-and-Permissions)
 * [Items](Custom-Items)
 * [Enchantments](Custom-Enchantments)
 * [Space Stations](Space-Stations)
