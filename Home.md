@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/7IlFkNs.png)
 
-Welcome to the official Space wiki page. Navigate to where you need using the categories and hyperlinks below.
+Welcome to the official Space wiki page. Navigate to pages using the categories and hyperlinks below.
 
 ## Important Links
 
@@ -16,13 +16,13 @@ Welcome to the official Space wiki page. Navigate to where you need using the ca
 ## Tutorials and features
 
 * [Get started on your adventure across the cosmos](Starting-guide)
-* [Custom items](Custom-items)
-* [Custom enchantments](Custom-enchantments)
+* [Custom items](Custom-Items)
+* [Custom enchantments](Custom-Enchantments)
 * [Space Stations](Space-Station)
-* [Creating and using command signs](command-signs)
-* [Custom mobs](Custom-mobs)
-* [Effects of space exposure](Effects-of-space-exposure)
+* [Creating and using Command Signs](Command-Signs)
+* [Custom mobs](Custom-Mobs)
+* [Effects of space exposure](Effects-of-Space-Exposure)
 
 ## API
 
-Space has an API which your plugins can hook into, allowing them to gather a few pieces of information and manipulate the plugin itself, which you can view [here](API).
+Space has an API which plugins can hook into, allowing them to gather a few pieces of information and manipulate the plugin itself, which can be viewed [here](API).
