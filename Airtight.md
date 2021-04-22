@@ -8,4 +8,4 @@ Airtight has a 10% chance of being given to armor if the armor is enchanted whil
 
 ## Cheats
 
-An Airtight Enchanted Book can be obtained via the [`space cheat`](Commands) GUI.
+An Airtight Enchanted Book can be obtained via the [`/space cheat`](Commands-and-Permissions) GUI.
