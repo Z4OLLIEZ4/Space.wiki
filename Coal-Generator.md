@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/6mhuBs6.png)
 
-A Coal Generator is an electric machine that can be used to generate energy from Coal and Charcoal.
+A Coal Generator is an [energized machine](Energy-Systems) that can be used to generate energy from Coal and Charcoal.
 
 # Obtaining
 
