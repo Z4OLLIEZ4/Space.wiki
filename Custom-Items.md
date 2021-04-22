@@ -20,7 +20,7 @@
 * [Rocket](Rocket)
 * [Suit Fabricator](Suit-Fabricator)
 * [Airlock Door](Airlock-Door)
-* [Atomizer](Atomizer)
+* [Atomiser](Atomiser)
 * [Elevator](Elevator)
 * [Quantum Workbench](Quantum-Workbench)
 * [Repulsion and Propulsion Barrier](Repulsion-and-Propulsion-Barrier)
@@ -69,7 +69,7 @@
 * [Compressed Tank](Compressed-Tank)
 * [Oxygen Tank](Oxygen-Tank)
 * [CO2 Scrubber](CO2-Scrubber)
-* [Oxygen Tank Visualizer](Oxygen-Tank-Visualizer)
+* [Oxygen Tank Visualiser](Oxygen-Tank-Visualiser)
 * [Oxygen Refiller](Oxygen-Refiller)
 
 ## Food
