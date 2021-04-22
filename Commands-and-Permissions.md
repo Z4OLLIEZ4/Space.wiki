@@ -14,7 +14,7 @@
 | `/space help <page>` | Lists the commands for Space. | `space.help` |
 | `/space hooks` | Lists the plugins that are currently hooked into Space, and their versions. | `space.hooks` |
 | `/space info <player>` | Displays a player's purchased [modules](Modular-Workbench) and any currently worn armor. | `space.viewinfo` |
-| `/space module (grant\|revoke) <player> <advancement>` | Grants or revokes a module from a player. | `space.module` |
+| `/space module (grant\|revoke) <player> <module>` | Grants or revokes a module from a player. | `space.module` |
 | `/space reload` | Reloads the configuration files for Space. | `space.reload` |
 | `/space rocket` | Opens the [Rocket](Rocket) GUI. | `space.rocket` |
 | `/space rules` | Lists the rules for Space. | `space.rules` |
