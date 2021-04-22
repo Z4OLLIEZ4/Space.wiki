@@ -1,8 +1,6 @@
-Space contains an easy-to-use API which allows other developers to interact and create plugins which integrate with Space.
-
 # Setup
 
-Setting up the Space API is simple, as it can be instantiated within one line:
+The Space API can be instantiated within one line:
 
 ```java
 SpaceAPI api = new SpaceAPI();
@@ -13,7 +11,7 @@ SpaceAPI api = new SpaceAPI();
 ## Main API
 
 ```java
-api.getPlanets(); // Returns an ArrayList of the Planet objects that Space is currently managing, which contains information such as their displaynames, oxygen statuses, gravity statuses, and more.
+api.getPlanets(); // Returns an ArrayList of the Planet objects that Space is currently managing, which contains information such as their display names, oxygen statuses, gravity statuses, and more.
 ```
 
 ```java
@@ -45,16 +43,16 @@ api.getPlanetByName(String name); // Gets the planet of a given world's display 
 ```
 
 ```java
-api.getRecipe(String recipe); // Returns 9 ItemStacks corresponding to the crafting recipe name provided. These are case-sensitive and the full list of applicable strings is the values within the Recipes.yml file.
+api.getRecipe(String recipe); // Returns 9 ItemStacks corresponding to the crafting recipe name provided. These are case-sensitive and the full list of applicable strings is the values within recipes.yml.
 ```
 
-* NOTE: If the case is not matched correctly, or the recipe is not present in the Recipes.yml file, it will throw a NullPointerException.
+* NOTE: If the case is not matched correctly, or the recipe is not present in recipes.yml, it will throw a NullPointerException.
 
 ```java
-api.getStackFromString(String itemName); // Returns an ItemStack corresponding to the item name provided. This is case-sensitive and the full list of applicable strings can be found within the Recipes.yml file. 
+api.getStackFromString(String itemName); // Returns an ItemStack corresponding to the item name provided. This is case-sensitive and the full list of applicable strings can be found within recipes.yml. 
 ```
 
-* NOTE: If the case is not matched correctly, or the recipe is not present in the Recipes.yml file, it will throw a NullPointerException.
+* NOTE: If the case is not matched correctly, or the recipe is not present in `recipes.yml`, it will throw a NullPointerException.
 
 ## Planet Data Type
 
@@ -109,7 +107,7 @@ public void onEnable(){
 
 ## Example 2
 
-Creates a method that checks a Space crafting recipe for the presence of a specific material type (Such as Material.REDSTONE_BLOCK):
+Creates a method that checks a Space crafting recipe for the presence of a specific material type (Such as `Material.REDSTONE_BLOCK`):
 
 ```java
 SpaceAPI api = new SpaceAPI();
