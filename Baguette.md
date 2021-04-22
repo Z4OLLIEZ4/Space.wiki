@@ -14,4 +14,4 @@ Baguettes can be crafted using the following items:
 
 ## Eating
 
-To eat a Baguette, press and hold use whilst it is in hand. Eating one restores 7.5 hunger.
+To eat a Baguette, press and hold right-click whilst it is held. Eating one restores 7.5 hunger.
