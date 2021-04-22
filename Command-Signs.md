@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/kFy0wtV.png)
 
-A Command Sign acts as a shortcut to perform Space commands. If right-clicked, a Command Sign will perform the command written on its second line.
+A Command Sign acts as a shortcut to perform [Space commands](Commands-and-Permissions). If right-clicked, a Command Sign will perform the command written on its second line.
 
 # Making a Sign
 
@@ -23,10 +23,6 @@ A Command Sign acts as a shortcut to perform Space commands. If right-clicked, a
 * `rocket`
 * `reload`
 
-4. Click "Done", and the Command Sign will be active.
+4. Click "Done" to activate the Command Sign.
 
 ![Image unavailable](https://i.imgur.com/X66HogH.png)
-
-## Note
-
-In order for players to create a Command Sign with Space, they will need the permission `space.commandsigns`.
