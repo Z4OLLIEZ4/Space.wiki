@@ -1,4 +1,4 @@
-Airtight is a [custom enchantment](Custom-Enchantments) that pressurizes armor.
+Airtight is a [custom armor enchantment](Custom-Enchantments) that pressurizes armor.
 
 # Obtaining
 
