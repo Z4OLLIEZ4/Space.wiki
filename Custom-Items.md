@@ -32,7 +32,7 @@
 * [Grappling Hook](Grappling-Hook)
 * [Spectral Vision Controller](Spectral-Vision-Controller)
 * [Jetpack Controller](Jetpack-Controller)
-* [Hang Glider](Hang-Glider)
+* [Hand Glider](Hand-Glider)
 * [Photonic Barrier](Photonic-Barrier)
 
 ## Tools and Weapons
