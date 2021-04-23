@@ -19,7 +19,7 @@ Airlock Doors can be crafted using the following items:
 
 ## Activation
 
-An Airlock Door can be activated from a right-click or a Redstone signal.
+An Airlock Door can be activated by pressing use on it, or by receiving a Redstone signal.
 
 ## Behavior
 
