@@ -2,7 +2,9 @@
 
 An Energized Wire is a crafting component.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Energized Wires can be crafted using the following items:
 
