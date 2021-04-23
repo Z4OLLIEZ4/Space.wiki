@@ -10,12 +10,12 @@ A Debug Wand can only be obtained from [`/space cheat`](Commands-and-Permissions
 
 ## Deletion
 
-Left-clicking an Armor Stand with a Debug Wand will delete the Armor Stand.
+Attacking an Armor Stand with a Debug Wand will delete the Armor Stand.
 
 ## Reading Attributes
 
-Right-clicking an Armor Stand with a Debug Wand will print to the chat the attributes of the Armor Stand.
+Using a Debug Wand on an Armor Stand will print to the chat the attributes of the Armor Stand.
 
 ### Armor Attributes
 
-Holding Shift whilst right-clicking an Armor Stand with the Debug Wand will print the attributes of the Armor Stand's armor.
+If sneaking, using a Debug Wand on an Armor Stand will print the attributes of the Armor Stand's armor.
