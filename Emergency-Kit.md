@@ -16,7 +16,7 @@ Emergency Kits can be crafted using the following items:
 
 ## Opening
 
-Holding an Emergency Kit and pressing 'Use Item' will automatically equip the player with a Voyager 1 Spacesuit, along with the following items:
+Holding an Emergency Kit and pressing use will automatically equip the player with a Voyager 1 Spacesuit, along with the following items:
 
 * 3 Apples
 * 1 Stone Sword
