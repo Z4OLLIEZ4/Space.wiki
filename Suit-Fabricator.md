@@ -23,4 +23,4 @@ Suit Fabricators can be crafted using the following items:
 
 * Voyager: 5 tiers; the base Spacesuits.
 * Rogue: 1 tier; more expensive than base Voyager Spacesuits, but better than Voyager series 1-4.
-* Explorer: 1 tier; more expensive that other Spacesuits, but has a special function for each piece. Each function requires energy, and can be recharged in a [Charging Station](Charging-Station).
+* [Explorer](https://www.youtube.com/watch?v=rXPDnIlCEG8): 1 tier; more expensive that other Spacesuits, but has a special function for each piece. Each function requires energy, and can be recharged in a [Charging Station](Charging-Station).
