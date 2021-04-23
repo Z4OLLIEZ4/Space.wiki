@@ -20,4 +20,4 @@ A Fuel Cell can be charged in a [Charging Station](Charging-Station).
 
 ## Fuel
 
-A Fuel Cell's fuel can be used to power the [Jetpack module](Modular-Workbench). It will lose fuel whilst the Jetpack is being used.
+A Fuel Cell can be used to fuel the [Jetpack module](Modular-Workbench). It will lose fuel whilst the Jetpack is being used.
