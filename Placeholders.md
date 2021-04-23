@@ -1,4 +1,4 @@
-Space hooks into PlaceholderAPI automagically registers three placeholders for use by other plugins. 
+Space hooks into [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) automagically and registers three placeholders for use by other plugins. 
 
 ## Placeholders
 ### %space_oxygen%
