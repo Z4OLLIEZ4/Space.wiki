@@ -17,7 +17,7 @@ Atomisers can be crafted using the following items:
 
 ## Deconstructing
 
-Right-clicking an Atomiser will open its GUI. Items can be placed into the left slot, which will produce the shaped recipe of the item in the right slots. The item that is being deconstructed will only disappear once one of the components is taken.
+Pressing use on an Atomiser will open its GUI. Items can be placed into the left slot, which will produce the shaped recipe of the item in the right slots. The item that is being deconstructed will only disappear once one of the components is taken.
 
 For recipes that create multiple of an item, that number of items must be placed in the left slot in order to be deconstructed.
 
