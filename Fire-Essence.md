@@ -1,8 +1,10 @@
 ![Image unavailable](https://i.imgur.com/O2w1C36.png)
 
-Fire Essence is a crafting component. It is used to create [Fire tools](Fire-Sword-and-Bow).
+Fire Essence is a crafting component. It can be used to create [Fire Swords and Fire Bows](Fire-Sword-and-Bow).
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Fire Essence can be crafted using the following items:
 
