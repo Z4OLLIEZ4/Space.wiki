@@ -1,16 +1,23 @@
 ![Image unavailable](https://i.imgur.com/pKZj958.png)
 
-The Emergency Kit is a one-time-use item that instantly equips the user with the following items:
+An Emergency Kit is a one-time-use gadget that can be used to equip the player with armor and several items.
 
-* 3 Apples
-* Stone Sword
-* Stone Pickaxe
-* A full Voyager 1 Spacesuit
+# Obtaining
 
-### Crafting
+## Crafting
 
 Emergency Kits can be crafted using the following items:
 
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * 4x [Wire](Wire)
 * 1x Golden Apple
+
+# Usage
+
+## Opening
+
+Holding an Emergency Kit and pressing 'Use Item' will automatically equip the player with a Voyager 1 Spacesuit, along with the following items:
+
+* 3 Apples
+* 1 Stone Sword
+* 1 Stone Pickaxe
