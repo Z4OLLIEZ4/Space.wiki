@@ -1,8 +1,10 @@
 ![Image unavailable](https://i.imgur.com/xUMaN69.png)
 
-The Fire Sword and Fire Bow are tools that are crafted using Fire Essence. They are able to launch non-destructive Fireballs to damage and knockback opponents. To use this ability, with the bow, crouch and shoot an arrow, and, with the sword, simply right-click. These abilities do have a cooldown of 10 seconds shared between both items.
+Fire Swords and Fire Bows are custom weapons that can launch non-destructive Fireballs.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Fire Swords can be crafted using the following items:
 
@@ -19,3 +21,13 @@ Fire Bows can be crafted using the following items:
 * 1x Bow
 * 2x [Fire Essence](Fire-Essence)
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+
+# Usage
+
+## Launching Fireballs
+
+Holding a Fire Sword and pressing use will launch a Fireball.
+
+Holding a Fire Bow and pressing use whilst sneaking will launch a Fireball.
+
+A cooldown of 10 seconds is shared between both items.
