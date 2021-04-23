@@ -22,6 +22,7 @@ Welcome to the official Space wiki page. Navigate to pages using the categories 
 * [Creating and using Command Signs](Command-Signs)
 * [Custom mobs](Custom-Mobs)
 * [Effects of space exposure](Effects-of-Space-Exposure)
+* [Placeholders](Placeholders]
 
 ## API
 
