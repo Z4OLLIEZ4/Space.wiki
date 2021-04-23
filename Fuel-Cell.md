@@ -1,10 +1,8 @@
-A Fuel Cell is a basic form of fuel for the Jetpack which can be bought using the [Modular Workbench](Modular-Workbench). Once the module is unlocked, any Spacesuit can fly with Jetpack propulsion, given that the player is crouching and has a Fuel Cell in their inventory. It is made much more controllable by the [Jetpack Controller](Jetpack-Controller).
+A Fuel Cell is an item that can be used to store fuel.
 
-### Basic Information
+# Obtaining
 
-Fuel Cells can be charged using the [Charging Station](Charging-Station) and a Block of Redstone.
-
-### Crafting
+## Crafting
 
 Fuel Cells can be crafted using the following items:
 
@@ -13,3 +11,13 @@ Fuel Cells can be crafted using the following items:
 * 1x Torch
 
 ![Image unavailable](https://i.imgur.com/MIAWdot.png)
+
+# Usage
+
+## Charging
+
+A Fuel Cell can be charged in a [Charging Station](Charging-Station).
+
+## Fuel
+
+A Fuel Cell's fuel can be used to power the [Jetpack module](Modular-Workbench). It will lose fuel whilst the Jetpack is being used.
