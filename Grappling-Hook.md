@@ -1,10 +1,10 @@
 ![Image unavailable](https://i.imgur.com/wlhPNp2.gif)
 
-A Grappling Hook is a useful tool for traversal in both microgravity and normal Space worlds. Right-clicking will fire the hook, and, when the hook lands, right-clicking will pull the user towards the hook. The further away one is, the faster they will travel towards the hook.
+A Grappling Hook is a gadget that can be used to traverse normal and low-gravity environments.
 
-The hook MUST land for one to be pulled towards it.
+# Obtaining
 
-### Crafting
+## Crafting
 
 Grappling Hooks can be crafted using the following items:
 
@@ -13,3 +13,11 @@ Grappling Hooks can be crafted using the following items:
 * 1x [Wire](Wire)
 * 2x [Copper](Copper-Ingot)
 * 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+
+# Usage
+
+## Grappling
+
+Holding a Grappling Hook and pressing use will fire the hook. When the hook lands, using the Grappling Hook again will pull the player towards the hook. The further away the player is, the faster they will be pulled towards the hook.
+
+The hook must land for the player to be pulled towards it.
