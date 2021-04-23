@@ -1,8 +1,10 @@
 ![Image unavailable](https://i.imgur.com/jFTgQLT.png)
 
-Ender Essence is a crafting component. It is used to craft [Ender tools](Ender-Sword-and-Bow).
+Ender Essence is a crafting component. It can be used to craft [Ender Swords and Ender Bows](Ender-Sword-and-Bow).
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Ender Essence can be crafted using the following items:
 
