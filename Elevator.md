@@ -2,16 +2,11 @@
 
 ![Image unavailable](https://i.imgur.com/ks24azd.png)
 
-An Elevator is a machine that can move players vertically. It is used by being placed on top of each other, as shown: 
+An Elevator is a machine that can be used to move players vertically.
 
-![Image unavailable](https://i.imgur.com/C7U9Nfw.png)
+# Obtaining
 
-* To move up on an Elevator, jump.
-* To move down on an Elevator, sneak/crouch.
-
-Elevators can have a maximum separation of 16 blocks.
-
-### Crafting
+## Crafting
 
 Elevators can be crafted using the following items:
 
@@ -19,3 +14,17 @@ Elevators can be crafted using the following items:
 * 2x [Wire](Wire)
 * 2x Iron Ingot
 * 1x White Wool
+
+# Usage
+
+## Positioning
+
+By itself, an Elevator will do nothing. At least one other Elevator must be placed with the same X and Z coordinates. Elevators will connect to other Elevators within a vertical range of 16 blocks.
+
+## Elevation
+
+Jumping whilst on an Elevator will teleport the player to the next available Elevator that is above the first.
+
+Sneaking whilst on an Elevator will teleport the player to the next available Elevator that is below the first.
+
+![Image unavailable](https://i.imgur.com/C7U9Nfw.png)
