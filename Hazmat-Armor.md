@@ -14,6 +14,6 @@ Hazmat Armor can be crafted using the following items:
 
 # Usage
 
-## Radioactivity
+## Radioactivity Resistance
 
 Whilst the player has a full set of Hazmat Armor equipped, the player will not take damage from having in their inventory [Uranium Dust](Uranium-Dust) or [Radioactive Arrows](Radioactive-Arrows).
