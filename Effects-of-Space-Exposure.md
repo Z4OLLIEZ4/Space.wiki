@@ -1,18 +1,19 @@
-When in space or orbit, there is no air pressure, meaning that it is more of a struggle to survive. The environment is against you and suddenly Minecraft just got harder...
+# **[WIP]**
 
-### What happens without a Spacesuit?
+# Suffocation
+
+
 
 When you are not wearing your Spacesuit and leave the comfort of your home, the world is against you. Almost immediately, you will start to feel the effects of exposure to a vacuum as you will begin to bleed (Blood particles), your screen will redden, and you will be too fatigued to interact with the environment around you (E.G. Breaking blocks, opening/closing doors, etc.)
 
-### How can I survive?
+# 
 
-To survive in space, you can have a few different combinations of equipment:
-* Being inside a room with dimensions smaller than 20x20x20
+The following are ways of preventing suffocation in space:
+
+* Being inside a room with dimensions smaller than 20x20x20.
 * Using an [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor) connected to an [Energy System](Energy-Systems).
-* Having an [Oxygen Tank](Oxygen-Tank) in your inventory and wearing an [Oxygen Mask](Oxygen-Mask).
-* Wearing a full set of Voyager or Rogue armor crafted in the [Suit Fabricator](Suit-Fabricator).
-* Using a full set of armor enchanted with [Airtight](Airtight).
+* Wearing an [Oxygen Mask](Oxygen-Mask) whilst having [Oxygen Tanks](Oxygen-Tank) in one's inventory.
+* Creating and wearing a full Spacesuit from a [Suit Fabricator](Suit-Fabricator).
+* Wearing a full set of armor enchanted with [Airtight](Airtight).
 
-### Video Example
-
-Please click [here](https://vimeo.com/263213793).
+[Video Demonstration](https://vimeo.com/263213793)
