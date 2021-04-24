@@ -1,7 +1,26 @@
-A Dead Astronaut is a revived corpse of a previously deceased astronaut. Enhanced with the strength, speed and technology of the Voyager 5 Spacesuit, it is much more lethal than its overworld counterpart and truly a force to be reckoned with. Over time, it becomes weaker, but it is always a big threat when nearby.
+# **[WIP]**
 
-Dead Astronauts can be enabled/disabled per planet in `config.yml` under the worlds section, or in the Space admin panel (`/space admin`).
+A Dead Astronaut is a [custom hostile mob](Custom-Mobs) that is based on a Zombie.
 
-### Video Example
+# Spawning
 
-Please click [here](https://vimeo.com/283712471).
+Dead Astronauts can only spawn in Space worlds. They will always spawn with full Voyager 5 armor.
+
+Dead Astronauts have a 50% chance of spawning as babies.
+
+# Behavior
+
+Dead Astronauts will pursue players and villagers as Zombies do.
+
+# Attributes
+
+* `generic.attack_damage` is 3.0.
+* `generic.movement_speed` is 1.2.
+* `generic.max_health` is 50.0.
+
+Generic attack damage modifier of 3
+Genetic movement speed modifier of 1.2 
+50 max health
+Jump boost 3 for a random amount of time
+
+[Video Demonstration](https://vimeo.com/283712471)
