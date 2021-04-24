@@ -1,12 +1,10 @@
 ![Image unavailable](https://i.imgur.com/cSW7QfV.png)
 
-A Lightsaber is a powerful, retractable plasma-based handheld weapon designed to conquer intergalactic threats. Whilst the default Lightsaber only has 130 durability, the Lightsaber does 20 attack damage, so it instantly kills opponents without armour or health buffs.
+A Lightsaber is a retractable weapon that can be modified in a [Quantum Workbench](Quantum-Workbench).
 
-Lightsabers can be modified within the [Quantum Workbench](Quantum-Workbench) to change their models and attributes (Such as durability, enchantments, attack speed and attack damage).
+# Obtaining
 
-Lightsabers are toggled by right-clicking whilst being held.
-
-### Crafting
+## Crafting
 
 Lightsabers can be crafted using the following items:
 
@@ -17,3 +15,21 @@ Lightsabers can be crafted using the following items:
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
 ![Image unavailable](https://i.imgur.com/tZtGQlz.png)
+
+# Usage
+
+## Attributes
+
+A default Lightsaber has 20.0 attack damage.
+
+## Toggling
+
+Pressing use whilst holding a Lightsaber will toggle whether it is active or inactive.
+
+## Modifying
+
+Putting a Lightsaber in a [Quantum Workbench](Quantum-Workbench) will allow modifying the Lightsaber's model, attack damage, attack speed, durability, and enchantments. The modifications are done by selecting another Lightsaber from the displayed options.
+
+## Adding Lightsabers
+
+Lightsabers can be added in `config.yml`. Use the format of the default Lightsaber to create more.
