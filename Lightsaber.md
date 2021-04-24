@@ -32,4 +32,4 @@ Putting a Lightsaber in a [Quantum Workbench](Quantum-Workbench) will allow modi
 
 ## Adding Lightsabers
 
-Lightsabers can be added in `config.yml`. Use the format of the default Lightsaber to create more.
+Lightsabers can be added in `config.yml`. The format of the default Lightsaber can be copied to create more.
