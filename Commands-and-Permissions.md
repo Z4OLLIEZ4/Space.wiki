@@ -3,19 +3,19 @@
 | Command | Description | Permission |
 | --- | --- | --- |
 | `/space` | Opens the Space Guide GUI. | None |
-| `/space admin` | Opens the Space Admin Panel. | `space.admin` |
+| `/space admin` | Opens the Space Admin GUI. | `space.admin` |
 | `/space advancement (grant\|revoke) <player> <advancement>` | Grants or revokes an advancement from a player.<br>Only available if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed. | `space.advancement` |
 | `/space astronauts` | Opens a GUI for listing all players that are in a Space world. | `space.view` |
-| `/space backup` | Backs up the configuration files. | `space.backup` |
+| `/space backup` | Backs up the Space configuration files. | `space.backup` |
 | `/space charge [(all)]` | Fully charges the item in the player's hand, or all items in the player's inventory. | `space.charge` |
 | `/space cheat` | Opens the Space Cheat GUI. | `space.cheat` |
 | `/space give <player> <item> (<count>)` | Gives a Space item to a player. | `space.give` |
 | `/space guide` | Gives the Space Guide to the player. | `space.guide` |
-| `/space help <page>` | Lists the commands for Space. | `space.help` |
+| `/space help [<page>]` | Lists the commands for Space. | `space.help` |
 | `/space hooks` | Lists the plugins that are currently hooked into Space, and their versions. | `space.hooks` |
-| `/space info <player>` | Displays a player's purchased [modules](Modular-Workbench) and any currently worn armor. | `space.viewinfo` |
+| `/space info [<player>]` | Displays a player's purchased [modules](Modular-Workbench) and any currently worn armor. | `space.viewinfo` |
 | `/space module (grant\|revoke) <player> <module>` | Grants or revokes a module from a player. | `space.module` |
-| `/space reload` | Reloads the configuration files for Space. | `space.reload` |
+| `/space reload` | Reloads the Space configuration files. | `space.reload` |
 | `/space rocket` | Opens the [Rocket](Rocket) GUI. | `space.rocket` |
 | `/space rules` | Lists the rules for Space. | `space.rules` |
 | `/space setup` | Creates any worlds that are listed in the config and not yet created.<br>Low system resources may result in a crash due to a large number of files in worlds.<br>Before using this, it is highly recommended to read the [installation instructions](Installation). | `space.setup` |
