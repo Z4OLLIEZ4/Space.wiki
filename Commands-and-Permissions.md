@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | `/space` | Opens the Space Guide GUI. | None |
 | `/space admin` | Opens the Space Admin GUI. | `space.admin` |
-| `/space advancement (grant\|revoke) <player> <advancement>` | Grants or revokes an advancement from a player.<br>Only available if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed. | `space.advancement` |
+| `/space advancement (grant\|revoke) <player> <advancement>` | Grants or revokes an advancement to or from a player.<br>Only available if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed. | `space.advancement` |
 | `/space astronauts` | Opens a GUI for listing all players that are in a Space world. | `space.view` |
 | `/space backup` | Backs up the Space configuration files. | `space.backup` |
 | `/space charge [(all)]` | Fully charges the item in the player's hand, or all items in the player's inventory. | `space.charge` |
@@ -14,7 +14,7 @@
 | `/space help [<page>]` | Lists the commands for Space. | `space.help` |
 | `/space hooks` | Lists the plugins that are currently hooked into Space, and their versions. | `space.hooks` |
 | `/space info [<player>]` | Displays a player's purchased [modules](Modular-Workbench) and any currently worn armor. | `space.viewinfo` |
-| `/space module (grant\|revoke) <player> <module>` | Grants or revokes a module from a player. | `space.module` |
+| `/space module (grant\|revoke) <player> <module>` | Grants or revokes a module to or from a player. | `space.module` |
 | `/space reload` | Reloads the Space configuration files. | `space.reload` |
 | `/space rocket` | Opens the [Rocket](Rocket) GUI. | `space.rocket` |
 | `/space rules` | Lists the rules for Space. | `space.rules` |
