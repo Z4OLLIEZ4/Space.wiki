@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/ocHZqFX.gif)
 
-Magnetic is a custom pickaxe enchantment that can be used to attract nearby items.
+Magnetic is a [custom pickaxe enchantment](Custom-Enchantments) that can be used to attract nearby items.
 
 # Obtaining
 
