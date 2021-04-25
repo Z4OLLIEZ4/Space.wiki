@@ -1,15 +1,17 @@
 ![Image unavailable](https://i.imgur.com/ocHZqFX.gif)
 
-Magnetic is a custom pickaxe enchantment only obtainable on the [Palladium Pickaxe](Palladium-Pickaxe) and [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe).
+Magnetic is a custom pickaxe enchantment that can be used to attract nearby items.
 
-### Usage
+# Obtaining
 
-* Hold an item enchanted with Magnetic I or Magnetic II.
-* Crouch.
-* Items within a given radius will be attracted for 3 seconds.
+## Crafting
 
-Notes:
+Magnetic can only be obtained by crafting a [Palladium Pickaxe](Palladium-Pickaxe) or a [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe). They respectively have Magnetic I and Magnetic II.
 
-* Magnetic I has a radius of 5 blocks.
-* Magnetic II has a radius of 8 blocks.
-* There is no cooldown, and it can be used infinite times.
+# Usage
+
+## Attracting Items
+
+Magnetic can be used by sneaking whilst holding an item with the enchantment. Items within a given radius will be attracted to the player for 3 seconds. Magnetic has no cooldown.
+
+The radius for Magnetic I is 5 blocks, and the radius for Magnetic II is 8 blocks.
