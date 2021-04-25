@@ -1,71 +1,54 @@
 ![Image unavailable](https://i.imgur.com/HZVlFH3.png)
 
-A Lunchbox automatically feeds the player and provides them with a saturation value of 3, to allow for regeneration.
+A Lunchbox is a gadget that can be used to automatically feed the player.
 
-It is used by right-clicking whilst held, opening a GUI with one slot to enter food items.
+# Obtaining
 
-### Important Notes
+## Crafting
 
-100 calories are equal to half of a hunger bar.
+Lunchboxes can be crafted using the following items:
 
-### Calorific Values
+* 1x [Copper Can](Copper-Can)
+* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 4x Iron Ingot
 
-Each valid food (listed below) has its own calorific value that relates to its generic Minecraft counterpart.
+# Usage
 
-```
-Apple - 400 calories
+## Feeding
 
-Baked Potato - 500 calories
+Pressing use whilst holding a Lunchbox will open its GUI. A single slot is available for inserting food. Whilst the player is hungry, a Lunchbox will automatically feed the food to them. All foods will give only 3 Saturation, rather than their defaults.
 
-Beetroot - 100 calories
+# Calorific Values
 
-Beetroot Soup - 600 calories
+Each valid food has its own calorific value that relates to its generic Minecraft counterpart. 100 calories are equal to half of a hunger bar.
 
-Bread - 500 calories
-
-Carrot - 300 calories
-
-Chorus Fruit - 400 calories
-
-Cooked Chicken - 600 calories
-
-Cooked Mutton - 600 calories
-
-Cooked Cod - 500 calories
-
-Cooked Porkchop - 800 calories
-
-Cooked Rabbit - 500 calories
-
-Cooked Salmon - 600 calories
-
-Cookie - 600 calories
-
-Dried Kelp - 100 calories
-
-Golden Carrot - 600 calories
-
-Melon Slice - 200 calories
-
-Potato - 100 calories
-
-Pumpkin Pie - 800 calories
-
-Raw Beef - 300 calories
-
-Raw Chicken - 200 calories
-
-Raw Cod - 300 calories
-
-Raw Mutton - 300 calories
-
-Raw Porkchop - 300 calories
-
-Raw Rabbit - 300 calories
-
-Raw Salmon - 300 calories
-
-Rotten Flesh - 400 calories
-
-Steak - 400 calories
-```
+| Food | Calories |
+| --- | --- |
+| Apple | 400 |
+| Baked Potato | 500 |
+| Beetroot | 100 |
+| Beetroot Soup | 600 |
+| Bread | 500 |
+| Carrot | 300 |
+| Chorus Fruit | 400 |
+| Cooked Chicken | 600 |
+| Cooked Mutton | 600 |
+| Cooked Cod | 500 |
+| Cooked Porkchop | 800 |
+| Cooked Rabbit | 500 |
+| Cooked Salmon | 600 |
+| Cookie | 600 |
+| Dried Kelp | 100 |
+| Golden Carrot | 600 |
+| Melon Slice | 200 |
+| Potato | 100 |
+| Pumpkin Pie | 800 |
+| Raw Beef | 300 |
+| Raw Chicken | 200 |
+| Raw Cod | 300 |
+| Raw Mutton | 300 |
+| Raw Porkchop | 300 |
+| Raw Rabbit | 300 |
+| Raw Salmon | 300 |
+| Rotten Flesh | 400 |
+| Steak | 400 |
