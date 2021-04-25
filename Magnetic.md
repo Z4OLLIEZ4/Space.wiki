@@ -12,6 +12,8 @@ Magnetic can only be obtained by crafting a [Palladium Pickaxe](Palladium-Pickax
 
 ## Attracting Items
 
-Magnetic can be used by sneaking whilst holding an item with the enchantment. Items within a given radius will be attracted to the player for 3 seconds. Magnetic has no cooldown.
+Magnetic can be used by sneaking whilst holding an item with the enchantment. Items within a given radius will be attracted to the player for 3 seconds.
 
 The radius for Magnetic I is 5 blocks, and the radius for Magnetic II is 8 blocks.
+
+Magnetic has no cooldown.
