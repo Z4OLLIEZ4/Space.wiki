@@ -19,7 +19,7 @@ Artificial Gravity Generators can be crafted using the following items:
 
 ## Activation
 
-An Artificial Gravity Generator can be activated by receiving energy from [Wires](Wire). 
+An Artificial Gravity Generator can be activated by receiving energy from [Wires](Wire).
 
 An Artificial Gravity Generator can store up to 12000 units of energy.
 
@@ -27,6 +27,6 @@ An Artificial Gravity Generator can store up to 12000 units of energy.
 
 Whilst activated, an Artificial Gravity Generator will normalize gravity within a radius of 8 blocks.
 
-Visual of the radius:
+Visual of the radius of an Artificial Gravity Generator:
 
 ![Image unavailable](https://i.imgur.com/18avrkN.png)
