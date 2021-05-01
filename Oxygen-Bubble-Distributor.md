@@ -18,7 +18,7 @@ Oxygen Bubble Distributors can be crafted using the following items:
 
 ## Activation
 
-An Oxygen Bubble Distributor can be activated by receiving energy from [Wires](Wire), and by receiving oxygen from [Pipes](Pipe). 
+An Oxygen Bubble Distributor can be activated by receiving energy from [Wires](Wire), and by receiving oxygen from [Pipes](Pipe).
 
 An Oxygen Bubble Distributor can store up to 12000 units of energy, and up to 10000 units of oxygen.
 
