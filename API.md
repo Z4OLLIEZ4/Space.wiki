@@ -54,6 +54,10 @@ api.getStackFromString(String itemName); // Returns an ItemStack corresponding t
 
 * NOTE: If the case is not matched correctly, or the recipe is not present in `recipes.yml`, it will throw a NullPointerException.
 
+```java
+api.getItems(); // Returns all of the Space items
+```
+
 ## Planet Data Type
 
 The planet data type is fairly easy to use. It has the following methods:
