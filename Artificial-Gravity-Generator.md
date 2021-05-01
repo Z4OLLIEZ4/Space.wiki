@@ -19,7 +19,9 @@ Artificial Gravity Generators can be crafted using the following items:
 
 ## Activation
 
-An Artificial Gravity Generator can be activated by receiving energy from [Wires](Wire). It can store up to 12000 units of energy.
+An Artificial Gravity Generator can be activated by receiving energy from [Wires](Wire). 
+
+An Artificial Gravity Generator can store up to 12000 units of energy.
 
 ## Behavior
 
