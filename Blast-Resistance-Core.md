@@ -14,7 +14,11 @@ Blast Resistance Cores can be crafted using the following items:
 
 # Usage
 
-## Charging
+## Energy
+
+A Blast Resistance Core can store up to 100 units of energy.
+
+### Charging
 
 A Blast Resistance Core can be charged in a [Charging Station](Charging-Station).
 
