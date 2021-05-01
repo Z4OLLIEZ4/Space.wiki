@@ -16,7 +16,9 @@ Charging Stations can be crafted using the following items:
 
 ## Activation
 
-A Charging Station can be activated by receiving energy from [Wires](Wire). It can store up to 8000 units of energy.
+A Charging Station can be activated by receiving energy from [Wires](Wire).
+
+A Charging Station can store up to 8000 units of energy.
 
 ## Charging
 
