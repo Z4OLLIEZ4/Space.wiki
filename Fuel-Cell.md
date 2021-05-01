@@ -14,10 +14,12 @@ Fuel Cells can be crafted using the following items:
 
 # Usage
 
-## Charging
-
-A Fuel Cell can be charged in a [Charging Station](Charging-Station).
-
 ## Fuel
 
 A Fuel Cell can be used to fuel the [Jetpack module](Modular-Workbench). It will lose fuel whilst the Jetpack is being used.
+
+A Fuel Cell can store up to 100 units of fuel.
+
+### Charging
+
+A Fuel Cell can be charged in a [Charging Station](Charging-Station).
