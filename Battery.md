@@ -12,10 +12,14 @@ Batteries can be crafted using the following items:
 
 # Usage
 
-## Charging
+## Energy
+
+A Battery can store up to 16000 units of energy.
+
+### Charging
 
 A Battery can be charged in a [Charging Station](Charging-Station).
 
-## Discharging
+### Discharging
 
 Currently, the energy inside of a Battery can not be used.
