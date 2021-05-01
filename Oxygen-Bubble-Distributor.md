@@ -1,12 +1,10 @@
 ![Image unavailable](https://i.imgur.com/M6to0Fo.png)
 
-An Oxygen Bubble Distributor is an electric machine that can generate pockets of oxygen in space worlds to allow breathing in an anoxic atmosphere. By default, the bubble has a circular radius of 8 blocks in every direction.
+An Oxygen Bubble Distributor is an [energized machine](Energy-Systems) that can be used to generate oxygen within a radius of 8 blocks.
 
-### Usage
+# Obtaining
 
-To use an Oxygen Bubble Distributor, it must be supplied with oxygen via [Pipes](Pipe) and energy via [Wires](Wire). As long as both of these criteria are filled, the Distributor will display particles indicating that the atmosphere is breathable.
-
-### Crafting
+## Crafting
 
 Oxygen Bubble Distributors can be crafted using the following items:
 
@@ -16,6 +14,18 @@ Oxygen Bubble Distributors can be crafted using the following items:
 * 1x Oak Leaves
 * 1x [Circuit Board](Circuit-Board)
 
-### Radius Example
+# Usage
+
+## Activation
+
+An Oxygen Bubble Distributor can be activated by receiving energy from [Wires](Wire), and by receiving oxygen from [Pipes](Pipe). 
+
+An Oxygen Bubble Distributor can store up to 12000 units of energy, and up to 10000 units of oxygen.
+
+## Behavior
+
+Whilst activated, an Oxygen Bubble Distributor will generate oxygen within a radius of 8 blocks.
+
+Visual of the radius of an Oxygen Bubble Distributor:
 
 ![Image unavailable](https://i.imgur.com/sOY3Uip.png)
