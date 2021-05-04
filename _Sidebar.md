@@ -1,5 +1,6 @@
 * [Home](https://github.com/Z4OLLIEZ4/Space/wiki)
 * [Setup](Installation)
+* [World Generators](World-Generators)
 * [Commands](Commands-and-Permissions)
 * [Items](Custom-Items)
 * [Enchantments](Custom-Enchantments)
