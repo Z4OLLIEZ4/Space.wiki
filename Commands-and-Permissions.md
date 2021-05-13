@@ -30,7 +30,7 @@
 
 | Permission | Description |
 | --- | --- |
-| `space.admin` | **(DEPRECATED; Use `space.*` instead)** Permits everything. |
+| `space.admin` | **(DEPRECATED; Use `space.*` instead)** Permits everything, including `/space admin`. |
 | `space.advancement` | Permits usage of `/space advancement (grant\|revoke) <player> <module>` (if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed). |
 | `space.backup` | Permits usage of `/space backup`. |
 | `space.charge` | Permits usage of `/space charge [(all)]`. |
