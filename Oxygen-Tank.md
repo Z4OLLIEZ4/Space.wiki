@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/3SiWCHO.png)
 
-An Oxygen Tank is a type of item that can be used to store oxygen. The variants of the Oxygen Tank are Light, Medium, Heavy, and Infinite.
+An Oxygen Tank is a type of item that can be used to store oxygen. The variants of an Oxygen Tank are Light, Medium, Heavy, and Infinite.
 
 # Obtaining
 
