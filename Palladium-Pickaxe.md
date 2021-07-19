@@ -1,12 +1,18 @@
 ![Image unavailable](https://i.imgur.com/ocHZqFX.gif)
 
-A Palladium Pickaxe is a much faster, but slightly less durable version of the [Aluminium Alloy Pickaxe](Aluminium-Alloy-Pickaxe).
+A Palladium Pickaxe is a custom pickaxe. It has the base stats of, and can mine the same blocks as, an Iron Pickaxe.
 
-It has a custom enchantment, namely "[Magnetic I](Magnetic)", which means that, when the pickaxe is held, crouching will temporarily attract items within a 5 block radius for 3 seconds. This has no cooldown and can be used infinite times.
+# Obtaining
 
-### Crafting
+## Crafting
 
 Palladium Pickaxes can be crafted using the following items:
 
 * 2x [Aluminium Rod](Aluminium-Rod)
 * 3x [Palladium Ingot](Palladium-Ingot)
+
+# Usage
+
+## Enchantments
+
+Palladium Pickaxes come pre-enchanted with Efficiency V, Unbreaking V, and [Magnetic](Magnetic) I. Removing the enchantments via a Grindstone will change the stats to those of an Iron Pickaxe.
