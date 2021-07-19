@@ -36,7 +36,7 @@
 | `space.charge` | Permits usage of `/space charge [(all)]`. |
 | `space.commandsigns.create` | Permits creation of [Command Signs](Command-Signs). |
 | `space.commandsigns.use` | Permits usage of Command Signs. |
-| `space.debug` | Permits usage of Debug Sticks. |
+| `space.debug` | Permits usage of [Debug Wands](Debug-Wand). |
 | `space.give` | Permits usage of `/space give <player> <item> (<count>)`. |
 | `space.guide` | Permits usage of `/space guide`. |
 | `space.help` | Permits usage of `/space help <page>`. |
