@@ -1,8 +1,10 @@
 ![Image unavailable](https://i.imgur.com/3SiWCHO.png)
 
-An Oxygen Tank has three variants: Light, Medium and Heavy, each having greater amounts of stored oxygen than their predecessor. They are used by being inside a player's inventory, assuming the player wears an [Oxygen Mask](Oxygen-Mask). Their lifespan can be extended by using a [CO2 Scrubber](CO2-Scrubber), and refilled by using a [Tank Refiller](Tank-Refiller) or an [Oxygen Refiller](Oxygen-Refiller). Space also offers a graphical HUD for Oxygen Tanks which can be seen using the [Resource Pack](Resource-Pack) and having an [Oxygen Tank Visualiser](Oxygen-Tank-Visualiser) in your offhand. 
+An Oxygen Tank is a type of item that can be used to store oxygen. The variants of the Oxygen Tank are Light, Medium, Heavy, and Infinite.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Light Oxygen Tanks can be crafted using the following items:
 
@@ -21,3 +23,23 @@ Heavy Oxygen Tanks can be crafted using the following items:
 
 * 8x [Copper Ingot](Copper-Ingot)
 * 1x Medium Oxygen Tank
+
+## Cheating
+
+Infinite Oxygen Tanks can only be obtained from `/space cheat`.
+
+# Usage
+
+## Oxygen
+
+Light Oxygen Tanks can store up to 100 units of oxygen.
+
+Medium Oxygen Tanks can store up to 250 units of oxygen.
+
+Heavy Oxygen Tanks can store up to 600 units of oxygen.
+
+Infinite Oxygen Tanks, unlike the other variants, do not store oxygen. They provide oxygen to the player indefinitely.
+
+### Refilling
+
+An Oxygen Tank can be refilled in a [Tank Refiller](Tank-Refiller), or by using an [Oxygen Refiller](Oxygen-Refiller).
