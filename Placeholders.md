@@ -1,9 +1,7 @@
-Space hooks into [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) automagically and registers three placeholders for use by other plugins. 
+Space hooks into [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) automagically and registers these placeholders for use by other plugins. 
 
-## Placeholders
-### %space_oxygen%
-Displays the current amount of oxygen of any in-use oxygen tank. Will return "Infinite" in an oxygenated world.
-### %space_oxygen_max%
-Displays the maximum oxygen storage the in-use oxygen tank has. Will return "Infinite" in an oxygenated world.
-### %space_planet%
-Displays the display name of the space planet you are currently in. Will return null for any non-space planet.
+| Placeholder | Description |
+| --- | --- |
+| `%space_oxygen%` | Returns the current amount of oxygen in the player's in-use Oxygen Tank. Will return "Infinite" if the player is in an oxygenated world. |
+| `%space_oxygen_max%` | Returns the oxygen capacity of the player's in-use Oxygen Tank. Will return "Infinite" if the player is in an oxygenated world. |
+| `%space_planet%` | Returns the display name of the Space planet the player is in. Will return `null` if the player is in a non-Space world. |
