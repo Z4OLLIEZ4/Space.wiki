@@ -23,7 +23,6 @@
 * [Atomiser](Atomiser)
 * [Elevator](Elevator)
 * [Quantum Workbench](Quantum-Workbench)
-* [Repulsion and Propulsion Barrier](Repulsion-and-Propulsion-Barrier)
 
 ## Gadgets
 
