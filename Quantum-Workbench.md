@@ -1,17 +1,10 @@
 ![Image unavailable](https://i.imgur.com/HyHozA5.png)
 
-A Quantum Workbench is an easy-to-use machine that can edit a Lightsaber's attributes (Such as material, texture, durability, enchantments, damage and attack speed).
+A Quantum Workbench is a workbench machine that can be used to edit a [Lightsaber](Lightsaber)'s attributes.
 
-### Usage
+# Obtaining
 
-* Place the Quantum Workbench.
-* Right-click the Workbench while holding a [Lightsaber](Lightsaber).
-* Select the Lightsaber variant you'd like to change your current Lightsaber to.
-* Select "Purchase item" to complete the conversion.
-
-![Image unavailable](https://i.imgur.com/PcnuCM1.png)
-
-### Crafting
+## Crafting
 
 Quantum Workbenches can be crafted using the following items:
 
@@ -21,9 +14,17 @@ Quantum Workbenches can be crafted using the following items:
 * 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * 2x [Palladium Ingot](Palladium-Ingot)
 
-### Adding Lightsabers (For server administrators)
+# Usage
 
-To add your own Lightsabers, you'll need to copy the default format that is stored within `config.yml`. See below:
+## Editing Lightsabers
+
+Pressing use on a Quantum Workbench will open its GUI. Lightsabers can be placed into the left slot, and can be converted to any Lightsaber that appears in the right side of the GUI. Clicking any of the Lightsabers will open a purchase confirmation, and confirming will subtract the cost of the Lightsaber from the player's balance.
+
+![Image unavailable](https://i.imgur.com/PcnuCM1.png)
+
+# Adding Lightsabers
+
+To add Lightsabers, copy the default format that is stored within `config.yml`:
 
 ```yaml
 Lightsabers:
@@ -59,7 +60,7 @@ Lightsabers:
 
 A few notes:
 
-* You must define an active and inactive variant for any Lightsaber you create. This is so the blade can properly retract.
+* One must define an active and inactive variant for any Lightsaber you create. This is so the blade can properly retract.
 * The valid enchantments are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) and must be in the format shown above.
-* You can define up to 15 lightsabers currently.
-* You can define up to 4 lines of lore.
+* One can currently define up to 15 Lightsabers.
+* One can define up to 4 lines of lore.
