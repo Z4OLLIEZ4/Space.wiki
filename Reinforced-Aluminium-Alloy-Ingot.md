@@ -2,7 +2,9 @@
 
 A Reinforced Aluminium Alloy Ingot is a crafting component.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Reinforced Aluminium Alloy Ingots can be crafted using the following items:
 
