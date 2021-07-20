@@ -30,6 +30,45 @@ Pressing use whilst holding a Lightsaber will toggle whether it is active or ina
 
 Putting a Lightsaber in a [Quantum Workbench](Quantum-Workbench) will allow modifying the Lightsaber's model, attack damage, attack speed, durability, and enchantments. The modifications are done by selecting another Lightsaber from the displayed options.
 
-## Adding Lightsabers
+# Adding Lightsabers
 
-Lightsabers can be added in `config.yml`. The format of the default Lightsaber can be copied to create more.
+To add Lightsabers, copy the default format that is stored within `config.yml`:
+
+```yaml
+Lightsabers:
+  Default:
+    cost: 10000 # The cost to buy the Lightsaber in the Quantum Workbench
+    active: # The active variant of the Lightsaber we are making
+      name: '&cLightsaber'
+      type: STONE_SWORD
+      modeldata: 1234568
+      activate-sound: lightsaber_on
+      enchanted: true
+      damage: 20
+      attackspeed: 2
+      lore:
+        1: '&7A powerful plasma blade'
+        2: '&7Right click to toggle states'
+        3: '&aActive'
+      enchantments:
+      - 'FIRE_ASPECT:2'
+    inactive: # The inactive variant of the Lightsaber we are making
+      name: '&cLightsaber'
+      type: STONE_SWORD
+      modeldata: 1234567
+      deactivate-sound: lightsaber_off
+      enchanted: false
+      damage: 0
+      attackspeed: 0
+      lore:
+        1: '&7A powerful plasma blade'
+        2: '&7Right click to toggle states'
+        3: '&cInactive'
+```
+
+A few notes:
+
+* One must define an active and inactive variant for any Lightsaber you create. This is so the blade can properly retract.
+* The valid enchantments are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) and must be in the format shown above.
+* One can currently define up to 15 Lightsabers.
+* One can define up to 4 lines of lore.
