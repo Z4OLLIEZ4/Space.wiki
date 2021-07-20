@@ -2,7 +2,9 @@
 
 A Reinforced Palladium Ingot is a crafting component.
 
-### Crafting
+# Obtaining
+
+## Crafting
 
 Reinforced Palladium Ingots can be crafted using the following items:
 
