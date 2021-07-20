@@ -78,7 +78,7 @@ Combined
 
 5. If `sounds.json` is present in both packs, the entries must be combined again. Unlike with model overrides, the order does not matter for sounds.
 6. If, after loading the combined pack, missing textures are present, follow these troubleshooting tips:
-  * If every instance of an item is a 2D missing texture, the JSON file likely has incorrect syntax.
-  * If only some overrides of an item are 2D missing textures, the paths to the models in the overrides may be invalid.
-  * If overrides are rendering models correctly but are missing textures, the paths to the textures in the model files may be invalid.
-  * If the pack is not appearing in the resource pack list at all, the `pack.mcmeta` file may be missing or have invalid syntax. 
+    * If every instance of an item is a 2D missing texture, the JSON file likely has incorrect syntax.
+    * If only some overrides of an item are 2D missing textures, the paths to the models in the overrides may be invalid.
+    * If overrides are rendering models correctly but are missing textures, the paths to the textures in the model files may be invalid.
+    * If the pack is not appearing in the resource pack list at all, the `pack.mcmeta` file may be missing or have invalid syntax. 
