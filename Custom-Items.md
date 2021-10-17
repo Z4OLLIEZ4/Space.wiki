@@ -23,6 +23,7 @@
 * [Atomiser](Atomiser)
 * [Elevator](Elevator)
 * [Quantum Workbench](Quantum-Workbench)
+* [Titanium Workbench](Titanium-Workbench)
 
 ## Gadgets
 
