@@ -62,6 +62,7 @@
 * [Small Fire Essence](Small-Fire-Essence)
 * [Fire Essence](Fire-Essence)
 * [Canvas](Canvas)
+* [Plastic](Plastic)
 
 ## Oxygen
 
