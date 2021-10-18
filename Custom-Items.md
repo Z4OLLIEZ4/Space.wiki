@@ -24,14 +24,14 @@
 * [Elevator](Elevator)
 * [Quantum Workbench](Quantum-Workbench)
 * [Titanium Workbench](Titanium-Workbench)
+* [Printer](Printer)
 
 ## Gadgets
 
 * [Emergency Kit](Emergency-Kit)
 * [Blast Resistance Core](Blast-Resistance-Core)
 * [Grappling Hook](Grappling-Hook)
-* [Spectral Vision Controller](Spectral-Vision-Controller)
-* [Jetpack Controller](Jetpack-Controller)
+* [Modular Controller](Modular-Controller)
 * [Hang Glider](Hang-Glider)
 * [Photonic Barrier](Photonic-Barrier)
 
@@ -63,6 +63,7 @@
 * [Fire Essence](Fire-Essence)
 * [Canvas](Canvas)
 * [Plastic](Plastic)
+* [Rubber](Rubber)
 
 ## Oxygen
 
@@ -79,6 +80,7 @@
 * [Tinned Beef](Tinned-Beef)
 * [Spam](Spam)
 * [Lunchbox](Lunchbox)
+* [Chicken Nugget](Chicken-Nugget)
 
 ## Resources 
 
@@ -88,7 +90,6 @@
 * [Reinforced Palladium Ingot](Reinforced-Palladium-Ingot)
 * [Copper Ingot](Copper-Ingot)
 * [Uranium Dust](Uranium-Dust)
-* [Rubber](Rubber)
 
 ## Spacesuits
 * [Explorer Armor](https://youtu.be/rXPDnIlCEG8)
@@ -96,6 +97,13 @@
 
 * [Solar Helmet](Solar-Helmet)
 * [Hazmat Armor](Hazmat-Armor)
+* [G-Boots](G-Boots)
+
+## Storage
+
+* [Aluminium Barrel](Aluminium-Barrel)
+* [Titanium Barrel](Titanium-Barrel)
+* [Palladium Barrel](Palladium-Barrel)
 
 ## Miscellaneous
 
