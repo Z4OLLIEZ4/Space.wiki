@@ -110,9 +110,7 @@
 
 ## Storage
 
-* [Aluminium Barrel](Aluminium-Barrel)
-* [Titanium Barrel](Titanium-Barrel)
-* [Palladium Barrel](Palladium-Barrel)
+* [Barrels](Barrels)
 
 ## Miscellaneous
 
