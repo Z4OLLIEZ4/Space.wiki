@@ -49,6 +49,7 @@
 * [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe)
 * [Radioactive Arrow](Radioactive-Arrow)
 * [Chainsaw](Chainsaw)
+* [Titanium Gauntlet](Titanium-Gauntlet)
 
 ## Crafting Components
 
