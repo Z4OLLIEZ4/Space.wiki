@@ -48,6 +48,7 @@
 * [Palladium Pickaxe](Palladium-Pickaxe)
 * [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe)
 * [Radioactive Arrow](Radioactive-Arrow)
+* [Chainsaw](Chainsaw)
 
 ## Crafting Components
 
