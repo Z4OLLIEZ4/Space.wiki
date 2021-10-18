@@ -88,7 +88,7 @@
 * [Reinforced Aluminium Alloy Ingot](Reinforced-Aluminium-Alloy-Ingot)
 * [Palladium Ingot](Palladium-Ingot)
 * [Reinforced Palladium Ingot](Reinforced-Palladium-Ingot)
-* [Copper Ingot](Copper-Ingot)
+* [Titanium Ingot](Titanium-Ingot)
 * [Uranium Dust](Uranium-Dust)
 
 ## Spacesuits
