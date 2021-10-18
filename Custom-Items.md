@@ -56,7 +56,7 @@
 * [Energized Wire](Energized-Wire)
 * [Circuit Board](Circuit-Board)
 * [Advanced Circuit Board](Advanced-Circuit-Board)
-* [Copper Can](Copper-Can)
+* [Titanium Can](Titanium-Can)
 * [Aluminium Rod](Aluminium-Rod)
 * [Ender Essence](Ender-Essence)
 * [Small Fire Essence](Small-Fire-Essence)
