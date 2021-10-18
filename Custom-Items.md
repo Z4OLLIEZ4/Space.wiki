@@ -90,6 +90,11 @@
 * [Reinforced Palladium Ingot](Reinforced-Palladium-Ingot)
 * [Titanium Ingot](Titanium-Ingot)
 * [Uranium Dust](Uranium-Dust)
+* [Aluminium alloy block](Aluminium-alloy-block)
+* [Reinforced aluminium alloy block](Reinforced-aluminium-alloy-block)
+* [Palladium block](Palladium-block)
+* [Reinforced palladium block](Reinforced-palladium-block)
+* [Titanium block](Titanium-block)
 
 ## Spacesuits
 * [Explorer Armor](https://youtu.be/rXPDnIlCEG8)
