@@ -8,7 +8,7 @@ Batteries can be crafted using the following items:
 
 * 1x [Wire](Wire)
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
-* 4x [Copper Ingot](Copper-Ingot)
+* 4x [Titanium Ingot](Titanium-Ingot)
 
 # Usage
 
