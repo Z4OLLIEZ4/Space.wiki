@@ -97,7 +97,9 @@
 * [Titanium block](Titanium-block)
 
 ## Spacesuits
+
 * [Explorer Armor](https://youtu.be/rXPDnIlCEG8)
+
 ## Armor
 
 * [Solar Helmet](Solar-Helmet)
