@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/RzDTUbi.png)
+![Image unavailable](https://i.imgur.com/b3fSwX5.png)
 
 A Charging Station is an [energized machine](Energy-Systems) that can be used to charge energized items.
 
