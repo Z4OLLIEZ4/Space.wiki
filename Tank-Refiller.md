@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/2SByBWC.png)
+![Image unavailable](https://i.imgur.com/klRPmJk.png)
 
 A Tank Refiller is used to refill [Oxygen Tanks](Oxygen-Tank) to their full capacity.
 
