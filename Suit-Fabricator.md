@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/LRDLcwT.png)
+![Image unavailable](https://i.imgur.com/cE2ez4U.png)
 
 A Suit Fabricator is a workbench that is designed to formulate Spacesuits. It can turn regular armor into breathable and pressurised Spacesuits which can be upgraded - perfectly ready for the exploration of space and orbit! 
 
