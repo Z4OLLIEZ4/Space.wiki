@@ -15,3 +15,4 @@ Here is a list of generators that we've found, try them and take a look.\
 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.15, 1.16, 1.17, 1.17.1 [P] [Realistic world generator: World Generator, Redefined | a fast, high customizable, beautiful world generator.](https://www.spigotmc.org/resources/realisticworldgenerator-1-8-8-1-16-x.15905/)\
 1.15, 1.16, 1.17 [P] [Epic World Generator: New gameplay experiences made easy | Exclusive world generator](https://www.spigotmc.org/resources/epicworldgenerator-1-15-1-16-5.8067/)\
 Unknown [F] [HothGenerator: Custom world generator](https://www.spigotmc.org/resources/hothgenerator.4819/)
+1.13, 1.14, 1.15, 1.16, 1.17, 1.18 [P] [Planetoids | Minecraft planet generator | Configure every planet, terrain, ores and structures](https://www.spigotmc.org/resources/planetoids-minecraft-planet-generator-configure-every-planet-terrain-ores-and-structures.74537/)
