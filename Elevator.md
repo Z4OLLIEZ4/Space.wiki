@@ -1,6 +1,6 @@
-![Image unavailable](https://i.imgur.com/UkiVBWf.png)
+![Image unavailable](https://i.imgur.com/tFbihQY.png)
 
-![Image unavailable](https://i.imgur.com/ks24azd.png)
+![Image unavailable](https://i.imgur.com/r5M9WV3.png)
 
 An Elevator is a machine that can be used to move players vertically.
 
@@ -27,4 +27,4 @@ Jumping whilst on an Elevator will teleport the player to the next available Ele
 
 Sneaking whilst on an Elevator will teleport the player to the next available Elevator that is below the first.
 
-![Image unavailable](https://i.imgur.com/C7U9Nfw.png)
+![Image unavailable](https://i.imgur.com/dL8HOCw.png)
