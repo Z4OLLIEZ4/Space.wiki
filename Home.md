@@ -26,4 +26,4 @@ Welcome to the official Space wiki page. Navigate to pages using the categories 
 
 ## API
 
-Space has an API which plugins can hook into, allowing them to gather a few pieces of information and manipulate the plugin itself, which can be viewed [here](API).
+Space has an API which plugins can hook into, allowing them to gather a few pieces of information and manipulate the plugin itself, which can be viewed [here](https://github.com/Z4OLLIEZ4/Space-API-Example).
