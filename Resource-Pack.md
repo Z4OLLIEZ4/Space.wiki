@@ -82,3 +82,10 @@ Combined
     * If only some overrides of an item are 2D missing textures, the paths to the models in the overrides may be invalid.
     * If overrides are rendering models correctly but are missing textures, the paths to the textures in the model files may be invalid.
     * If the pack is not appearing in the resource pack list at all, the `pack.mcmeta` file may be missing or have invalid syntax. 
+
+## Resetting your resource pack cache
+1. Close your instance of Minecraft
+2. Head over to `%AppData%/.minecraft/`
+3. Delete the `server-resource-packs` folder
+4. Restart your game
+5. Done!
