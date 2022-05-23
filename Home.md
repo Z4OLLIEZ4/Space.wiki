@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/7IlFkNs.png)
+![Image unavailable](https://i.imgur.com/ze1Li1A.png)
 
 Welcome to the official Space wiki page. Navigate to pages using the categories and hyperlinks below.
 
