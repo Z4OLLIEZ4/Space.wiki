@@ -10,7 +10,7 @@ Vault
 ProtocolLib
 Interface4
 Any economy plugin (Such as EssentialsX)
-A world manager plugin, preferably Multiverse (As this method will automatically import your worlds when using Multiverse)
+A world manager plugin, preferably Multiverse
 ```
 2. Generate the required worlds manually using your world management plugin. The default worlds are "Orbit" and "Space". Please note Orbit MUST be a void world (Space will automatically make worlds named "Orbit" into void). If you are using Multiverse, this can be done with the following commands:
 
