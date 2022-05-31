@@ -12,6 +12,6 @@ In Orbit, gravity does not exist, as there is no planet around. Instead, your ve
 
 ### Space Microgravity
 
-In Space worlds with microgravity enabled, the gravity is lower than on Earth, but you will still feel the effects of it. When you jump or fall, you are still dragged back down, though considerably slower. This gravity level is configurable in `config.yml`. Higher numbers will make you fall faster, and lower numbers will make you fall slower. 
+In Space worlds with microgravity enabled, the gravity is lower than on Earth, but you will still feel the effects of it. When you jump or fall, you are still dragged back down, though considerably slower. This gravity level is configurable per world in `worlds.yml`. Higher numbers will make you fall faster, and lower numbers will make you fall slower. 
 
 You can also jump higher in space due to this decreased gravity allowing for easier traversal of the new and harsh environments.
