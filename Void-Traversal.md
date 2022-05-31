@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/E7hzl8u.gif)
 
-Void Traversal is a custom enchantment that is only obtainable by enchanting boots in an Enchantment Table whilst over enchantment level 25. It has a 10% chance of being obtained.
+Void Traversal is a custom enchantment that is only obtainable by enchanting boots in an Enchantment Table whilst over enchantment level 15. It has a 3% chance of being obtained.
 
 ### Usage
 
