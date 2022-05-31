@@ -13,8 +13,6 @@
 | `/space guide` | Gives the Space Guide to the player. | `space.guide` |
 | `/space help [<page>]` | Lists the commands for Space. | `space.help` |
 | `/space hooks` | Lists the plugins that are currently hooked into Space, and their versions. | `space.hooks` |
-| `/space info [<player>]` | Displays a player's purchased [modules](Modular-Workbench) and any currently worn armor. | `space.viewinfo` |
-| `/space module (grant\|revoke) <player> <module>` | Grants or revokes a module to or from a player. | `space.module` |
 | `/space reload` | Reloads the Space configuration files. | `space.reload` |
 | `/space rocket` | Opens the [Rocket](Rocket) GUI. | `space.rocket` |
 | `/space rules` | Lists the rules for Space. | `space.rules` |
@@ -39,7 +37,6 @@
 | `space.guide` | Permits usage of `/space guide`. |
 | `space.help` | Permits usage of `/space help <page>`. |
 | `space.hooks` | Permits usage of `/space hooks`. |
-| `space.module` | Permits usage of `/space module (grant\|revoke) <player> <module>`. |
 | `space.regionbypass` | Bypasses region protection in [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/), [Lands](https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-nations-wars-1-16-support.53313/), and [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/). |
 | `space.reload` | Permits usage of `/space reload`. |
 | `space.rocket` | Permits usage of `/space rocket`. |
@@ -52,4 +49,3 @@
 | `space.update` | Enables a notification for whether the plugin is outdated, displayed upon joining. |
 | `space.version` | Permits usage of `/space version`. |
 | `space.view` | Permits usage of `/space astronauts`. |
-| `space.viewinfo` | Permits usage of `/space info <player>`. |
