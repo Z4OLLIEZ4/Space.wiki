@@ -4,7 +4,7 @@ A Dead Astronaut is a [custom hostile mob](Custom-Mobs) that is based on a Zombi
 
 # Spawning
 
-Dead Astronauts can only spawn in Space worlds. They will always spawn with full Voyager 5 armor.
+Dead Astronauts can only spawn in Space worlds. They can spawn with any tier of Voyager armor
 
 Dead Astronauts have a 50% chance of spawning as babies.
 
