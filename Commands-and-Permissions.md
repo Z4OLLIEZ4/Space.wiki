@@ -18,11 +18,9 @@
 | `/space reload` | Reloads the Space configuration files. | `space.reload` |
 | `/space rocket` | Opens the [Rocket](Rocket) GUI. | `space.rocket` |
 | `/space rules` | Lists the rules for Space. | `space.rules` |
-| `/space setup` | Creates any worlds that are listed in the config and not yet created.<br>Low system resources may result in a crash due to a large number of files in worlds.<br>Before using this, it is highly recommended to read the [installation instructions](Installation). | `space.setup` |
 | `/space station` | On first use, purchases a Space Station.<br>On every subsequent use, teleports the player to their Space Station. | `space.station.create` |
-| `/station delete` | Deletes the player's own Space Station. | `space.station.create` and `space.station.delete` |
-| `/station reset <player>` | Deletes the Space Station of another player. | `space.station.reset` |
-| `/station tp <player>` | Teleports the player to another player's Space Station. | `space.station.teleport` |
+| `/space station reset <player>` | Deletes your Space Station, or that of another player. | `space.station.reset` |
+| `/space station tp <player>` | Teleports the player to another player's Space Station. | `space.station.teleport` |
 | `/space summon <entity> [(-baby)]` | Summons a Space entity. | `space.summon` |
 | `/space version` | Displays the current version of Space. | `space.version` |
 
@@ -46,7 +44,6 @@
 | `space.reload` | Permits usage of `/space reload`. |
 | `space.rocket` | Permits usage of `/space rocket`. |
 | `space.rules` | Permits usage of `/space rules`. |
-| `space.setup` | Permits usage of `/space setup`. |
 | `space.station.create` | Permits usage of `/space station`. |
 | `space.station.delete` | Permits usage of `/station delete`. |
 | `space.station.reset` | Permits usage of `/station reset <player>`. |
