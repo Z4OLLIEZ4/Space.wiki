@@ -8,7 +8,7 @@ When you are not wearing your Spacesuit and leave the comfort of your home, the 
 
 The following are ways of preventing suffocation in space:
 
-* Being inside a room with dimensions smaller than 20x20x20.
+* Being inside a room with dimensions smaller than 20x20x20. (Configurable)
 * Using an [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor) connected to an [Energy System](Energy-Systems).
 * Wearing an [Oxygen Mask](Oxygen-Mask) whilst having [Oxygen Tanks](Oxygen-Tank) in one's inventory.
 * Creating and wearing a full Spacesuit from a [Suit Fabricator](Suit-Fabricator).
