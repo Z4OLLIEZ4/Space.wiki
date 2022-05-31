@@ -1,5 +1,3 @@
-# **[WIP]**
-
 A Dead Astronaut is a [custom hostile mob](Custom-Mobs) that is based on a Zombie.
 
 # Spawning
