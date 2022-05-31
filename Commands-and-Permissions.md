@@ -14,13 +14,15 @@
 | `/space help [<page>]` | Lists the commands for Space. | `space.help` |
 | `/space hooks` | Lists the plugins that are currently hooked into Space, and their versions. | `space.hooks` |
 | `/space reload` | Reloads the Space configuration files. | `space.reload` |
-| `/space rocket` | Opens the [Rocket](Rocket) GUI. | `space.rocket` |
 | `/space rules` | Lists the rules for Space. | `space.rules` |
 | `/space station` | On first use, purchases a Space Station.<br>On every subsequent use, teleports the player to their Space Station. | `space.station.create` |
 | `/space station reset <player>` | Deletes your Space Station, or that of another player. | `space.station.reset` |
 | `/space station tp <player>` | Teleports the player to another player's Space Station. | `space.station.teleport` |
 | `/space summon <entity> [(-baby)]` | Summons a Space entity. | `space.summon` |
 | `/space version` | Displays the current version of Space. | `space.version` |
+| `/space enchant <enchantment>` | Applies the enchantment to the handheld item | `space.enchant` |
+| `/space schematic <schematic>` | Summons the schematic at your position | `space.schematic` |
+| `/space gui <gui>` | Opens the relevant GUI | `space.gui.fabricator`, `space.gui.modularworkbench`, `space.gui.printer`, `space.gui.quantumworkbench`, `space.gui.trashcan`, `space.gui.rocket`, `space.gui.atomiser` |
 
 # Permissions
 
@@ -29,17 +31,18 @@
 | `space.admin` | **(DEPRECATED; Use `space.*` instead)** Permits everything, including `/space admin`. |
 | `space.advancement` | Permits usage of `/space advancement (grant\|revoke) <player> <module>` (if [Crazy Advancements API](https://www.spigotmc.org/resources/crazy-advancements-api.51741/) is installed). |
 | `space.backup` | Permits usage of `/space backup`. |
-| `space.charge` | Permits usage of `/space charge [(all)]`. |
+| `space.charge` | Permits usage of `/space charge [(all) (set)] [charge]`. |
 | `space.commandsigns.create` | Permits creation of [Command Signs](Command-Signs). |
 | `space.commandsigns.use` | Permits usage of Command Signs. |
 | `space.debug` | Permits usage of [Debug Wands](Debug-Wand). |
 | `space.give` | Permits usage of `/space give <player> <item> (<count>)`. |
 | `space.guide` | Permits usage of `/space guide`. |
+| `space.schematic` | Permits usage of `/space schematic`. |
 | `space.help` | Permits usage of `/space help <page>`. |
 | `space.hooks` | Permits usage of `/space hooks`. |
 | `space.regionbypass` | Bypasses region protection in [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/), [Lands](https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-nations-wars-1-16-support.53313/), and [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/). |
 | `space.reload` | Permits usage of `/space reload`. |
-| `space.rocket` | Permits usage of `/space rocket`. |
+| `space.enchant` | Permits usage of `/space enchant`. |
 | `space.rules` | Permits usage of `/space rules`. |
 | `space.station.create` | Permits usage of `/space station`. |
 | `space.station.delete` | Permits usage of `/station delete`. |
@@ -49,3 +52,10 @@
 | `space.update` | Enables a notification for whether the plugin is outdated, displayed upon joining. |
 | `space.version` | Permits usage of `/space version`. |
 | `space.view` | Permits usage of `/space astronauts`. |
+| `space.gui.fabricator` | Permits usage of `/space gui fabricator`. |
+| `space.gui.modularworkbench` | Permits usage of `/space gui modularworkbench`. |
+| `space.gui.printer` | Permits usage of `/space gui printer`. |
+| `space.gui.quantumworkbench` | Permits usage of `/space gui modularworkbench`. |
+| `space.gui.trashcan` | Permits usage of `/space gui trashcan`. |
+| `space.gui.rocket` | Permits usage of `/space gui rocket`. |
+| `space.gui.atomiser` | Permits usage of `/space gui atomiser`. |
