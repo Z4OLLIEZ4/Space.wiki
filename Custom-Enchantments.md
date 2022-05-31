@@ -4,4 +4,3 @@
 * [Breathable](Breathable)
 * [Hazmat](Hazmat)
 * [Radioactive](Radioactive)
-* [Thrust](Thrust)
