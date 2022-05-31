@@ -4,7 +4,7 @@
 * [Commands](Commands-and-Permissions)
 * [Items](Custom-Items)
 * [Enchantments](Custom-Enchantments)
-* [Space Stations](Space-Stations)
+* [Space Stations](Space-Station)
 * [Exposure effects](Effects-of-Space-Exposure)
 * [Gravity](Gravity)
 * [Mobs](Custom-Mobs)
