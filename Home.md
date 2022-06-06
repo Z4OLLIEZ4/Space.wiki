@@ -24,6 +24,7 @@ Welcome to the official Space wiki page. Navigate to pages using the categories 
 * [Custom mobs](Custom-Mobs)
 * [Effects of space exposure](Effects-of-Space-Exposure)
 * [Placeholders](Placeholders)
+* [World Configuration](World-Configuration)
 
 ## API
 
