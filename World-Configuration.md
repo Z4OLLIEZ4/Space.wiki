@@ -2,11 +2,10 @@
 worlds.yml is a file that contains information on how you'd like the plugin to load, and affect specific worlds. All attributes are case sensitive. Attributes in **bold** are required. Attributes in _italics_ are not.
 
 ## **Contents**
-* [Required Attributes](https://github.com/Z4OLLIEZ4/Space/wiki/World-Configuration#Required-Attributes)
-* [Optional Attributes](https://github.com/Z4OLLIEZ4/Space/wiki/World-Configuration#Optional-Attributes)
+* [Attributes](https://github.com/Z4OLLIEZ4/Space/wiki/World-Configuration#Attributes)
 * [Example Configuration File](https://github.com/Z4OLLIEZ4/Space/wiki/World-Configuration#Example-Configuration-File)
 
-## **Required Attributes**
+## **Attributes**
 There are a few attributes that space requires in order to load a world successfully.
 
 ### **<u>oxygen</u>**
@@ -30,15 +29,67 @@ microgravity: true
 ### **<u>microgravity-level</u>**
 * This attribute determines how quickly players will fall in microgravity enabled worlds
 * This is not used if `microgravity: false`
-* This can accept integers between 1-15
+* This can accept integers between 1-15. Higher numbers will mean slower falling.
 
 _Example:_
 ```yaml
 microgravity-level: 1
 ```
 
-### **<u>Optional Attributes</u>**
+### **<u>mob-microgravity</u>**
+* This attribute determines whether mobs in the world will be affected by microgravity or not
+* This is independent to the `microgravity` option
+* This can only accept the arguments `true` or `false`
 
+_Example:_
+```yaml
+mob-microgravity: true
+```
 
+### **<u>item-microgravity</u>**
+* This attribute determines whether items in the world will be affected by microgravity or not
+* This is independent to the `microgravity` option
+* This can only accept the arguments `true` or `false`
+
+_Example:_
+```yaml
+item-microgravity: true
+```
+
+### **<u>display-name</u>**
+* This attribute determines the display name of the world in the rocket
+* This can accept any string argument
+
+_Example:_
+```yaml
+display-name: "Space"
+```
+
+### **<u>enhanced-creepers</u>**
+* This attribute determines whether the world will use [enhanced creepers](enhanced-creeper)
+* This can only accept the arguments `true` or `false`
+
+_Example:_
+```yaml
+enhanced-creepers: true
+```
+
+### **<u>radioactive</u>**
+* This attribute determines whether the world will be radioactive
+* This can only accept the arguments `true` or `false`
+
+_Example:_
+```yaml
+radioactive: true
+```
+
+### **<u>dead-astronauts</u>**
+* This attribute determines whether the world will use [dead astronauts](Dead-Astronaut)
+* This can only accept the arguments `true` or `false`
+
+_Example:_
+```yaml
+dead-astronauts: true
+```
 
 ### **<u>Example Configuration File</u>**
