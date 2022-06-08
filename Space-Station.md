@@ -4,7 +4,7 @@ A Space Station is an experience like no other. Without a planet to fall down to
 
 Projectiles and Jetpacks are extremely helpful for navigation in Space Stations and could save your life if you fall off.
 
-Provided `Safe-Orbit` is enabled in `config.yml` (Default enabled), falling out of a Space Station world will provide no void damage.
+Provided `Safe-Orbit` is enabled for the world in `worlds.yml`, falling out of a Space Station world will provide no void damage.
 
 Items will float in orbit freely.
 
