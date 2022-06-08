@@ -11,8 +11,9 @@
 | `/space cheat` | Opens the Space Cheat GUI. | `space.cheat` |
 | `/space give <player> <item> (<count>)` | Gives a Space item to a player. | `space.give` |
 | `/space guide` | Gives the Space Guide to the player. | `space.guide` |
-| `/space help [<page>]` | Lists the commands for Space. | `space.help` |
+| `/space wiki` | Links to this wiki. | `space.wiki` |
 | `/space hooks` | Lists the plugins that are currently hooked into Space, and their versions. | `space.hooks` |
+| `/space unstuck` | Helps you out if you are somehow stuck with gravity or in a block | `space.unstuck` |
 | `/space reload` | Reloads the Space configuration files. | `space.reload` |
 | `/space rules` | Lists the rules for Space. | `space.rules` |
 | `/space station` | On first use, purchases a Space Station.<br>On every subsequent use, teleports the player to their Space Station. | `space.station.create` |
@@ -38,8 +39,9 @@
 | `space.give` | Permits usage of `/space give <player> <item> (<count>)`. |
 | `space.guide` | Permits usage of `/space guide`. |
 | `space.schematic` | Permits usage of `/space schematic`. |
-| `space.help` | Permits usage of `/space help <page>`. |
+| `space.wiki` | Permits usage of `/space wiki`. |
 | `space.hooks` | Permits usage of `/space hooks`. |
+| `space.unstuck` | Permits usage of `/space unstuck`. |
 | `space.regionbypass` | Bypasses region protection in [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/), [Lands](https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-nations-wars-1-16-support.53313/), and [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/). |
 | `space.reload` | Permits usage of `/space reload`. |
 | `space.enchant` | Permits usage of `/space enchant`. |
