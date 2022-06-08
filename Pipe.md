@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/Q1DTWWZ.png)
+![Image unavailable](https://i.imgur.com/Te0NwEv.png)
 
 A pipe is a crafting component.
 
