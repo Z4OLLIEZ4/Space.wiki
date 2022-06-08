@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/kC9RftB.png)
+![Image unavailable](https://i.imgur.com/6izcqlJ.png)
 
 A Wrench is a simple but useful tool with three purposes:
 
@@ -6,7 +6,7 @@ A Wrench is a simple but useful tool with three purposes:
 2. Breaking a machine using a Wrench will make the machine retain its current oxygen and energy. This is helpful for energy transfer between two separate locations or moving bases/machines.
 3. Diffusing a [nuclear warhead](nuclear-warhead) by right-clicking (Will sacrifice half of it's durability to do so)
 
-![Image unavailable](https://i.imgur.com/7RcazZb.png)
+![Image unavailable](https://i.imgur.com/ILIUPDN.png)
 
 ### Crafting
 
