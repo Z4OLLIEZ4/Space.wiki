@@ -4,3 +4,4 @@
 * [Breathable](Breathable)
 * [Hazmat](Hazmat)
 * [Radioactive](Radioactive)
+* [Insulated](Insulated)
