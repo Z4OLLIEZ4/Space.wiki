@@ -9,7 +9,7 @@ An Artificial Gravity Generator is an [energized machine](Energy-Systems) that c
 Artificial Gravity Generators can be crafted using the following items:
 
 * 1x [Capacitor](Capacitor)
-* 1x [Wire](Wire)
+* 1x [Conduit](Conduit)
 * 1x [Circuit Board](Circuit-Board)
 * 6x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
@@ -19,7 +19,7 @@ Artificial Gravity Generators can be crafted using the following items:
 
 ## Activation
 
-An Artificial Gravity Generator can be activated by receiving energy from [Wires](Wire).
+An Artificial Gravity Generator can be activated by receiving energy from [Conduits](Conduit).
 
 An Artificial Gravity Generator can store up to 12000 units of energy.
 
