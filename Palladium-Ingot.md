@@ -13,4 +13,4 @@ Palladium Ingots can be crafted using the following items:
 
 ## Natural Generation
 
-Naturally generated Iron Ore blocks have a chance of dropping Palladium Ingots. The amount dropped is affected by Fortune.
+Naturally generated Iron Ore blocks have a chance of dropping Raw Palladium. The amount dropped is affected by Fortune.
