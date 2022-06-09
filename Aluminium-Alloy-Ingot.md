@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/GOteOrX.png)
+![Image unavailable](https://i.imgur.com/yplPXhR.png)
 
 An Aluminium Alloy Ingot is a crafting component.
 
@@ -13,4 +13,4 @@ Aluminium Alloy Ingots can be crafted using the following items:
 
 ## Natural Generation
 
-Naturally generated Iron Ore blocks have a chance of dropping Aluminium Alloy Ingots. The amount dropped is affected by Fortune.
+Naturally generated Iron Ore blocks have a chance of dropping Raw Aluminium Alloy. The amount dropped is affected by Fortune.
