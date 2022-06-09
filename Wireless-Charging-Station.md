@@ -2,6 +2,10 @@
 
 A Wireless Charging Station is an [energized machine](Energy-Systems) that can be used to charge energized items within a player's inventory.
 
+This is slower than a [Charging Station](Charging-Station), due to it being wireless.
+
+The effect is stackable.
+
 # Obtaining
 
 ## Crafting
