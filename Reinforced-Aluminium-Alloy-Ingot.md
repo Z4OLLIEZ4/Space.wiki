@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/NmqFB6Q.png)
+![Image unavailable](https://i.imgur.com/mQQqbj7.png)
 
 A Reinforced Aluminium Alloy Ingot is a crafting component.
 
