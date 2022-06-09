@@ -1,4 +1,4 @@
-## [Energy Systems](Energy-Systems)
+## [Energy Systems](Energy-Systems) - UPDATE IN PROGRESS
 
 * [Conduit](Conduit)
 * [Sealed Conduit](Sealed-Conduit)
@@ -19,7 +19,7 @@
 * [Geothermal Generator](Geothermal-Generator) TODO
 * [Electron Belt Generator](Electron-Belt-Generator) TODO
 
-## Machines and Workbenches
+## Machines and Workbenches - UPDATE IN PROGRESS
 
 * [Modular Workbench](Modular-Workbench)
 * [Rocket](Rocket)
@@ -31,7 +31,7 @@
 * [Titanium Workbench](Titanium-Workbench)
 * [Printer](Printer)
 
-## Gadgets
+## Gadgets - UPDATE IN PROGRESS
 
 * [Modular Controller](Modular-Controller)
 * [Emergency Kit](Emergency-Kit)
@@ -41,7 +41,7 @@
 * [Photonic Barrier](Photonic-Barrier)
 * [Handheld Fan](Handheld-Fan) TODO
 
-## Tools and Weapons
+## Tools and Weapons - UPDATE IN PROGRESS
 
 * [Adamantium Sword](Adamantium-Sword)
 * [Katana](Katana)
