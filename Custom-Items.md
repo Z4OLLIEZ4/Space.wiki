@@ -1,7 +1,7 @@
 ## [Energy Systems](Energy-Systems)
 
 * [Conduit](Conduit)
-* [Sealed Conduit](Sealed-Conduit) TODO
+* [Sealed Conduit](Sealed-Conduit)
 * [Charging Station](Charging-Station)
 * [Wireless Charging Station](Wireless-Charging-Station) TODO
 * [Artificial Gravity Generator](Artificial-Gravity-Generator)
