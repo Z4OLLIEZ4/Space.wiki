@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/hZJpyS5.png)
+![Image unavailable](https://i.imgur.com/uje5210.png)
 
 A Capacitor is a crafting component.
 
@@ -8,6 +8,7 @@ A Capacitor is a crafting component.
 
 Capacitors can be crafted using the following items:
 
-* 1x Tripwire Hook
-* 4x [Wire](Wire)
-* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 1x [Plastic](Plastic)
+* 2x [Conduit](Conduit)
+* 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 4x [Aluminium Alloy Nugget](Aluminium-Alloy-Nugget)
