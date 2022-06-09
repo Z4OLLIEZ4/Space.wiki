@@ -15,9 +15,9 @@
 * [Wrench](Wrench)
 * [Nuclear Reactor](Nuclear-Reactor)
 * [Coolant Unit](Coolant-Unit)
-* [Electrolytic Condenser](Electrolytic-Condenser) TODO
-* [Geothermal Generator](Geothermal-Generator) TODO
-* [Electron Belt Generator](Electron-Belt-Generator) TODO
+* [Electrolytic Condenser](Electrolytic-Condenser)
+* [Geothermal Generator](Geothermal-Generator)
+* [Electron Belt Generator](Electron-Belt-Generator)
 
 ## Machines and Workbenches - UPDATE IN PROGRESS
 
