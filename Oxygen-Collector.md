@@ -1,6 +1,6 @@
-![Image unavailable](https://i.imgur.com/u5j4t5e.png)
+![Image unavailable](https://i.imgur.com/mpRJHLh.png)
 
-An Oxygen Collector is an [energized machine](Energy-Systems) that can be used to collect oxygen from nearby leaves.
+An Oxygen Collector is an [energized machine](Energy-Systems) that can be used to collect oxygen from nearby leaves, provided it is supplied with energy.
 
 # Obtaining
 
@@ -11,6 +11,8 @@ Oxygen Collectors can be crafted using the following items:
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * 4x Oak Leaves
 * 1x [Surge-Proof Wire](Surge-Proof-Wire)
+
+![Image unavailable](https://i.imgur.com/nF5UpOJ.png)
 
 # Usage
 
@@ -26,4 +28,4 @@ Whilst activated, an Oxygen Collector will collect oxygen from leaves within a d
 
 An Oxygen Collector requires 2-16 leaves in order to produce oxygen. More leaves will increase the efficiency of an Oxygen Collector.
 
-Oxygen from an Oxygen Collector can be transmitted to machines via [Pipes](Pipe). Machines will only receive oxygen if they require it to function.
+Oxygen from an Oxygen Collector can be transmitted to machines via [Conduits](Conduit). Machines will only receive oxygen if they require it to function.
