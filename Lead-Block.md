@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/bHZhQeg.png)
+![Image unavailable](https://i.imgur.com/LIrsgB3.png)
 
 A lead block is a placable mineral block.
 
