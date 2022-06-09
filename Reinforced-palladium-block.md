@@ -8,4 +8,4 @@ A reinforced block of palladium is a placable mineral block.
 
 A block of reinforced palladium can be crafted using the following items:
 
-* 9x [Reinforced palladium ingot](reinforced-palladium-ingot)
+* 9x [Reinforced Palladium Ingot](reinforced-palladium-ingot)
