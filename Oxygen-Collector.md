@@ -16,7 +16,7 @@ Oxygen Collectors can be crafted using the following items:
 
 ## Activation
 
-An Oxygen Collector can be activated by receiving energy from [Wires](Wire).
+An Oxygen Collector can be activated by receiving energy from [Conduits](Conduit).
 
 An Oxygen Collector can store up to 16000 units of energy, and up to 8000 units of oxygen.
 
