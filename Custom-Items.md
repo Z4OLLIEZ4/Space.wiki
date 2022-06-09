@@ -1,7 +1,6 @@
 ## [Energy Systems](Energy-Systems)
 
-* [Wire](Wire)
-* [Pipe](Pipe)
+* [conduit](conduit)
 * [Wrench](Wrench)
 * [Charging Station](Charging-Station)
 * [Artificial Gravity Generator](Artificial-Gravity-Generator)
@@ -53,6 +52,7 @@
 
 ## Crafting Components
 
+* [Pipe](Pipe)
 * [Capacitor](Capacitor)
 * [Surge-Proof Wire](Surge-Proof-Wire)
 * [Energized Wire](Energized-Wire)
