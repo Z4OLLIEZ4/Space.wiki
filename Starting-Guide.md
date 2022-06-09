@@ -8,46 +8,39 @@ Space is quite a big plugin, with a lot of [custom items](Custom-Items). However
 #### Oxygen Masks and Oxygen Tanks
 
 * [Oxygen Masks](Oxygen-Mask) have infinite durability and are worn as a helmet. These by themselves have no effect, and you will still die when wearing one and exposed to a vacuum. It is, therefore, necessary to have either a Light, Medium, or Heavy Oxygen Tank in your inventory, where each tier holds progressively more oxygen.
-* [Oxygen Tanks](Oxygen-Tank) are not a sustainable way of surviving unless you can afford to constantly make new ones when they run out, or have an [Oxygen Refiller](Oxygen-Refiller) in your inventory and are around a powered [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor).
+* [Oxygen Tanks](Oxygen-Tank) are not a sustainable way of surviving unless you can create a [tank refiller](Tank-Refiller) to recharge them once depleted.
 
 #### Spacesuits
 
 * Space has a custom enchantment called "[Airtight](Airtight)", which will make armor pieces hold pressure when worn. The downside to this is that all armor pieces (helmet, chestplate, leggings and boots) require the enchantment.
-* Fortunately, there is an easy way to get this: The [Suit Fabricator](Suit-Fabricator). The [Suit Fabricator](Suit-Fabricator) can create both Voyager and Rogue armor sets which allow for infinite breathing in space using gold armor and your server's in-game currency.
+* Fortunately, there is an easy way to get this: The [Suit Fabricator](Suit-Fabricator). The [Suit Fabricator](Suit-Fabricator) can create both Voyager and Rogue armor sets which allow for infinite breathing in space using a few easy to obtain resources.
 
 ### Staying for a While
 
 Space has a built-in [energy and oxygen system](Energy-Systems) to allow for bases and longer-lasting habitats to be created. You'll need the following machines to get started:
 
-* [Solar Panel](Solar-Panel)
+* [Solar Panel](Solar-Panel), or any other form of power generation
 * [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor)
 * [Oxygen Collector](Oxygen-Collector)
 
-Along with a few items to transfer energy and oxygen between machines, those being:
-
-* [Wires](Wire)
-* [Pipes](Pipe)
+Along with a few [conduits](conduit) to transfer energy, oxygen and coolant between machines.
 
 While the concept of creating and transferring energy and oxygen may sound a little intimidating at first, it's actually really simple. Here is a general breakdown:
 
-* [Solar Panels](Solar-Panel) create energy during the day and store the energy internally. This can build up and never discharges unless you connect another machine using a [Wire](Wire).
+* [Solar Panels](Solar-Panel) create energy during the day and store the energy internally. This can build up and never discharges unless you connect another machine using a [conduit](conduit).
 
 ![Image unavailable](https://i.imgur.com/FTVreWO.png)
 
-* [Wires](Wire) transfer energy between machines. Connecting a [Solar Panel](Solar-Panel) to another machine with Wires is as simple as placing a pathway between the two.
+* [Conduits](conduit) transfer energy, oxygen, and coolant between machines. Connecting a [Solar Panel](Solar-Panel) to another machine with conduits is as simple as placing a pathway between the two.
 
 ![Image unavailable](https://i.imgur.com/0x9YISZ.png)
 
-* [Pipes](Pipe) transfer oxygen between machines and work in much the same way as Wires do, although they transfer oxygen as opposed to energy.
-
-![Image unavailable](https://i.imgur.com/Bcxtpeq.png)
-
-* Oxygen can be collected using the [Oxygen Collector](Oxygen-Collector). This converts power (Produced in the Solar Panels) and oxygen from surrounding leaves into oxygen, which is then stored within the machine.
+* Oxygen can be collected using the [Oxygen Collector](Oxygen-Collector). This converts power (Produced in the Solar Panels (Or any other power generation source)) and oxygen from surrounding leaves into oxygen, which is then stored within the machine.
 
 ![Image unavailable](https://i.imgur.com/JZRzseG.png)
 
 ![Image unavailable](https://i.imgur.com/l0BEmIQ.png)
 
-* The collected oxygen can now be used by the [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor) (which also requires energy). Using Pipes and Wires, we can modify the setup in the screenshot above to create a safe bubble of oxygen for you to survive in while there is enough power produced by the Solar Panels. While near the Oxygen Bubble Distributor, you can have an [Oxygen Refiller](Oxygen-Refiller) in your inventory and fill up [Oxygen Tanks](Oxygen-Tank).
+* The collected oxygen can now be used by the [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor) (which also requires energy). Using a few more conduits, we can modify the setup in the screenshot above to create a safe bubble of oxygen for you to survive in while there is enough power produced by the Solar Panels.
 
 ![Image unavailable](https://i.imgur.com/Z6Nc4zS.png)
