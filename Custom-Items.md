@@ -77,7 +77,7 @@
 * [Compressed Tank](Compressed-Tank)
 * [Oxygen Tank](Oxygen-Tank)
 * [CO2 Scrubber](CO2-Scrubber)
-* [Oxygen Refiller](Oxygen-Refiller)
+* [Tank Refiller](Tank-Refiller)
 
 ## Food
 
