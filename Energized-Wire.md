@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/iKnTY6b.png)
+![Image unavailable](https://i.imgur.com/aqlqTuO.png)
 
 An Energized Wire is a crafting component.
 
