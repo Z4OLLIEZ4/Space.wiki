@@ -1,6 +1,6 @@
-![Image unavailable](https://i.imgur.com/wCzdt4E.png)
+![Image unavailable](https://i.imgur.com/4kS0M7G.png)
 
-![Image unavailable](https://i.imgur.com/zDOJpkY.png)
+![Image unavailable](https://i.imgur.com/MhyiZkv.png)
 
 An Oxygen Mask is an item that can be used to breathe in anoxic environments.
 
