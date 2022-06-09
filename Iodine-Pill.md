@@ -9,3 +9,9 @@ It is non-stackable.
 An Iodine Pill can be crafted with the following materials:
 * 1x Golden Apple
 * 8x Lead Nugget
+
+# HUD
+
+After consuming an Iodine Pill, any on-screen HUDs will disappear for the duration of the pill and be replaced with a duration bar in the actionbar
+
+![Image unavailable](https://i.imgur.com/4XpZiTC.png)
