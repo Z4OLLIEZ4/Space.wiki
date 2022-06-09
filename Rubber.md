@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/ry8zfPr.png)
+![Image unavailable](https://i.imgur.com/OUWjvBm.png)
 
 Rubber is a crafting component.
 
