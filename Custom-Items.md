@@ -86,7 +86,7 @@
 * [Spam](Spam)
 * [Lunchbox](Lunchbox)
 * [Chicken Nugget](Chicken-Nugget)
-* [Iodine Pill](Iodine-Pill) TODO
+* [Iodine Pill](Iodine-Pill)
 
 ## Resources 
 
