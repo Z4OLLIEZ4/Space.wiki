@@ -8,7 +8,7 @@ A CO2 Scrubber is a gadget that can be used to extend the lifespan of [Oxygen Ta
 
 CO2 Scrubbers can be crafted using the following items:
 
-* 4x [Wire](Wire)
+* 4x [Conduit](Conduit)
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * 1x Oak Leaves
 
