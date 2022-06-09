@@ -33,14 +33,14 @@ While the concept of creating and transferring energy and oxygen may sound a lit
 
 * [Conduits](conduit) transfer energy, oxygen, and coolant between machines. Connecting a [Solar Panel](Solar-Panel) to another machine with conduits is as simple as placing a pathway between the two.
 
-![Image unavailable](https://i.imgur.com/0x9YISZ.png)
+![Image unavailable](https://i.imgur.com/DGQh1uP.png)
 
 * Oxygen can be collected using the [Oxygen Collector](Oxygen-Collector). This converts power (Produced in the Solar Panels (Or any other power generation source)) and oxygen from surrounding leaves into oxygen, which is then stored within the machine.
 
-![Image unavailable](https://i.imgur.com/JZRzseG.png)
+![Image unavailable](https://i.imgur.com/brHanoz.png)
 
-![Image unavailable](https://i.imgur.com/l0BEmIQ.png)
+![Image unavailable](https://i.imgur.com/jX6HhS5.png)
 
 * The collected oxygen can now be used by the [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor) (which also requires energy). Using a few more conduits, we can modify the setup in the screenshot above to create a safe bubble of oxygen for you to survive in while there is enough power produced by the Solar Panels.
 
-![Image unavailable](https://i.imgur.com/Z6Nc4zS.png)
+![Image unavailable](https://i.imgur.com/UZ4b1fM.png)
