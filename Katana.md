@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/h38AIYm.png)
 
-A Katana is a custom weapon. It deals more damage than an Iron Sword, but less damage than a Diamond Sword.
+A Katana is a custom weapon. It deals double damage to hostile mobs, but only 80% damage against passive mobs.
 
 # Obtaining
 
@@ -15,4 +15,4 @@ A Katana can be crafted using the following items:
 
 ## Attributes
 
-A Katana has 6.5 Attack Damage, and 1.4 Attack Speed.
+A Katana has 6.8 Attack Damage, and 1.5 Attack Speed.
