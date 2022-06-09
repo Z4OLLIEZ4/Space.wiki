@@ -8,4 +8,4 @@ A block of palladium is a placable mineral block.
 
 A block of palladium can be crafted using the following items:
 
-* 9x [Palladium ingot](palladium-ingot)
+* 9x [Palladium Ingot](palladium-ingot)
