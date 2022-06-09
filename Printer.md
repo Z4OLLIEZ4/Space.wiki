@@ -10,10 +10,10 @@ The printer is a generic printer from a generic company, capable of changing the
 
 ### Crafting
 
-* 4x [plastic](Plastic)
-* 2x [aluminium alloy ingot](Aluminium-Alloy-Ingot)
-* 1x [wire](wire)
-* 1x [capacitor](capacitor)
+* 4x [Plastic](Plastic)
+* 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 1x [Conduit](Conduit)
+* 1x [Capacitor](capacitor)
 * 1x ink sack
 
 ### GUI
