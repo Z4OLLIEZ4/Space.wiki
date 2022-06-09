@@ -91,18 +91,30 @@
 ## Resources 
 
 * [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* [Aluminium Alloy Nugget](Aluminium Alloy Nugget) TODO
+* [Aluminium Alloy Block](Aluminium-Alloy-Block)
+
 * [Reinforced Aluminium Alloy Ingot](Reinforced-Aluminium-Alloy-Ingot)
+* [Reinforced Aluminium Alloy Nugget](Reinforced-aluminium-alloy-nugget) TODO
+* [Reinforced Aluminium Alloy Block](Reinforced-aluminium-alloy-block)
+
 * [Palladium Ingot](Palladium-Ingot)
+* [Palladium Nugget](Palladium-Nugget) TODO
+* [Palladium Block](Palladium-block)
+
 * [Reinforced Palladium Ingot](Reinforced-Palladium-Ingot)
+* [Reinforced Palladium Nugget](Reinforced-Palladium-Nugget) TODO
+* [Reinforced Palladium Block](Reinforced-Palladium-Block)
+
 * [Titanium Ingot](Titanium-Ingot)
-* [Lead Ingot](Lead-Ingot) TODO
+* [Titanium Nugget](Titanium-Nugget) TODO
+* [Titanium Block](Titanium-Block)
+
+* [Lead Ingot](Lead-Ingot)
+* [Lead Nugget](Lead-Nugget) TODO
+* [Lead Block](Lead-Block)
+
 * [Uranium Dust](Uranium-Dust)
-* [Aluminium alloy block](Aluminium-alloy-block)
-* [Reinforced aluminium alloy block](Reinforced-aluminium-alloy-block)
-* [Palladium block](Palladium-block)
-* [Reinforced palladium block](Reinforced-palladium-block)
-* [Titanium block](Titanium-block)
-* [Lead block](Lead-Block) TODO
 
 ## Spacesuits
 
