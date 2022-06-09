@@ -1,6 +1,6 @@
-![Image unavailable](https://i.imgur.com/fGXxYMe.png)
+![Image unavailable](https://i.imgur.com/VWkjNmE.png)
 
-An Artificial Gravity Generator is an [energized machine](Energy-Systems) that can be used to normalize gravity within a radius of 8 blocks.
+An Artificial Gravity Generator is an [energized machine](Energy-Systems) that can be used to normalize gravity within a radius of 12 blocks.
 
 # Obtaining
 
@@ -13,7 +13,7 @@ Artificial Gravity Generators can be crafted using the following items:
 * 1x [Circuit Board](Circuit-Board)
 * 6x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
-![Image unavailable](https://i.imgur.com/xZxgzm0.png)
+![Image unavailable](https://i.imgur.com/8UiaUwv.png)
 
 # Usage
 
@@ -21,12 +21,4 @@ Artificial Gravity Generators can be crafted using the following items:
 
 An Artificial Gravity Generator can be activated by receiving energy from [Conduits](Conduit).
 
-An Artificial Gravity Generator can store up to 12000 units of energy.
-
-## Behavior
-
-Whilst activated, an Artificial Gravity Generator will normalize gravity within a radius of 8 blocks.
-
-Visual of the radius of an Artificial Gravity Generator:
-
-![Image unavailable](https://i.imgur.com/18avrkN.png)
+An Artificial Gravity Generator can store up to 6000 units of energy.
