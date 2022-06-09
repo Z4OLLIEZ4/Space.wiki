@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/d6J6Hb8.png)
+![Image unavailable](https://i.imgur.com/BvzY5VD.png)
 
 A Reinforced Palladium Ingot is a crafting component.
 
