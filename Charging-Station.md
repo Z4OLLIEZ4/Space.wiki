@@ -12,6 +12,8 @@ Charging Stations can be crafted using the following items:
 * 2x [Conduit](Conduit)
 * 6x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
+![Image unavailable](https://i.imgur.com/w4nghOm.png)
+
 # Usage
 
 ## Activation
