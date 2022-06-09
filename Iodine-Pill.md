@@ -8,7 +8,7 @@ It is non-stackable.
 
 An Iodine Pill can be crafted with the following materials:
 * 1x Golden Apple
-* 8x Lead Nugget
+* 8x [Lead Nugget](Lead-Nugget)
 
 # HUD
 
