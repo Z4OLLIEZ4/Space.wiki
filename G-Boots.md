@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/rdnVoNe.png)
 
-G-Boots can mitigate the effects of low gravity. When worn, a user simply has to hold sneak and their gravity will be restored to generic levels.
+G-Boots can mitigate the effects of low gravity. When worn, a user simply has to tap sneak and their gravity will toggle.
 
 # Obtaining
 
