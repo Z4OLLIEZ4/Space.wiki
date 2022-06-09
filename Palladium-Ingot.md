@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/riQvzdd.png)
+![Image unavailable](https://i.imgur.com/MSV3Paw.png)
 
 A Palladium Ingot is a crafting component.
 
