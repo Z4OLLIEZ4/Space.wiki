@@ -8,7 +8,7 @@ A Lunchbox is a gadget that can be used to automatically feed the player.
 
 Lunchboxes can be crafted using the following items:
 
-* 1x [Copper Can](Copper-Can)
+* 1x [Titanium Can](Titanium-Can)
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 * 4x Iron Ingot
 
