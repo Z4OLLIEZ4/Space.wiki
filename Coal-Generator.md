@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/6mhuBs6.png)
+![Image unavailable](https://i.imgur.com/5I2OMFc.png)
 
 A Coal Generator is an [energized machine](Energy-Systems) that can be used to generate energy from Coal and Charcoal.
 
@@ -8,24 +8,22 @@ A Coal Generator is an [energized machine](Energy-Systems) that can be used to g
 
 Coal Generators can be crafted using the following items:
 
-* 4x [Copper Ingot](Copper-Ingot)
+* 4x [Titanium Ingot](Titanium-Ingot)
 * 2x Iron Ingot
+* 1x [Conduit](Conduit)
 * 1x Flint and Steel
-* 1x [Wire](Wire)
 * 1x Blast Furnace
+
+![Image unavailable](https://i.imgur.com/KtGHEBM.png)
 
 # Usage
 
 ## Activation
 
-A Coal Generator can be fueled by Coal or Charcoal. Each will produce 1000 units of energy. Coal Blocks can not be used as fuel.
+A Coal Generator can be fueled by Coal or Charcoal. Each will produce 300 units of energy. Coal Blocks can not be used as fuel.
 
-A Coal Generator can store up to 8000 units of energy.
-
-### Chests
-
-If a Chest is placed adjacent to a Coal Generator, the Coal Generator will draw Coal and Charcoal from it. This can be used to automate the activation process.
+A Coal Generator can store up to 12000 units of energy.
 
 ## Behavior
 
-If connected to an energized machine via [Wires](Wire), a Coal Generator will transmit energy to it.
+If connected to an energized machine via [Conduits](Conduit), a Coal Generator will transmit energy to it.
