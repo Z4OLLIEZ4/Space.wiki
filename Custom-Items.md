@@ -1,6 +1,6 @@
 ## [Energy Systems](Energy-Systems)
 
-* [conduit](conduit)
+* [Conduit](conduit)
 * [Wrench](Wrench)
 * [Charging Station](Charging-Station)
 * [Artificial Gravity Generator](Artificial-Gravity-Generator)
