@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/FBunmKn.png)
+![Image unavailable](https://i.imgur.com/STtWCbh.png)
 
 An Aluminium Rod is a crafting component.
 
