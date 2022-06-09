@@ -4,6 +4,8 @@ An Airlock Door is an animated structure that can function as an airtight seal f
 
 Airlock Doors have custom sound effects and particles. The sounds can only be heard with the [resource pack](Resource-Pack).
 
+Opening an airlock door will also open the adjacent airlock door.
+
 # Obtaining
 
 ## Crafting
@@ -12,7 +14,7 @@ Airlock Doors can be crafted using the following items:
 
 * 1x Iron Door
 * 2x [Pipe](Pipe)
-* 2x [Wire](Wire)
+* 2x [Conduit](Conduit)
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
 # Usage
