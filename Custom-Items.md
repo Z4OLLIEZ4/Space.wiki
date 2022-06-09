@@ -115,7 +115,6 @@
 ## Miscellaneous
 
 * [Coolant Cell](Coolant-Cell)
-* [Fuel Cell](Fuel-Cell)
 * [Battery](Battery)
 * [Flag](Flag)
 * [Trash Can](Trash-Can)
