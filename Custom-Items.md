@@ -113,12 +113,12 @@
 ## Armor
 
 * [Solar Helmet](Solar-Helmet)
-* [Kinetic Leggings](Kinetic-Leggings) TODO
+* [Kinetic Leggings](Kinetic-Leggings)
 * [G-Boots](G-Boots)
 * [Hazmat Armor](Hazmat-Armor)
-* [Galactic Chestplate](Galactic-Chestplate) TODO
-* [Raincoat](Raincoat) TODO
-* [Wooly Armor](Wooly-Armor) TODO
+* [Galactic Chestplate](Galactic-Chestplate)
+* [Raincoat](Raincoat)
+* [Wooly Armor](Wooly-Armor)
 
 ## Storage
 
