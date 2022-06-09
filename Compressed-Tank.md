@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/3SiWCHO.png)
+![Image unavailable](https://i.imgur.com/qnsD5Cq.png)
 
 A Compressed Tank is a crafting component.
 
@@ -8,5 +8,5 @@ A Compressed Tank is a crafting component.
 
 Compressed Tanks can be crafted using the following items:
 
-* 1x [Copper Can](Copper-Can)
+* 1x [Titanium Can](Titanium-Can)
 * 8x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
