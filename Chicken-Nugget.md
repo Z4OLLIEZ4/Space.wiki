@@ -8,7 +8,7 @@ A chicken nugget is a food item that can be eaten by the player.
 
 Chicken nuggets can be crafted using the following items:
 
-* 1x cooked chicken
+* 1x Cooked Chicken
 
 # Usage
 
