@@ -47,6 +47,7 @@
 * [Katana](Katana)
 * [Lightsaber](Lightsaber)
 * [Aluminium Alloy Pickaxe](Aluminium-Alloy-Pickaxe)
+* [Titanium Pickaxe](Titanium-Pickaxe)
 * [Reinforced Aluminium Alloy Pickaxe](Reinforced-Aluminium-Alloy-Pickaxe)
 * [Palladium Pickaxe](Palladium-Pickaxe)
 * [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe)
