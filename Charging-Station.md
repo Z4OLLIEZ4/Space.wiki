@@ -9,7 +9,7 @@ A Charging Station is an [energized machine](Energy-Systems) that can be used to
 Charging Stations can be crafted using the following items:
 
 * 1x Hopper
-* 2x [Wire](Wire)
+* 2x [Conduit](Conduit)
 * 6x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
 # Usage
