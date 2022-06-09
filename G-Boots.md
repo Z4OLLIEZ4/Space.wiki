@@ -7,11 +7,11 @@ G-Boots can mitigate the effects of low gravity. When worn, a user simply has to
 ## Crafting
 
 G-Boots can be crafted using the following items:
-* 1x [battery](battery)
-* 1x iron boots
-* 2x [wire](wire)
-* 2x [aluminium rod](aluminium-rod)
-* 2x [titanium ingot](titanium-ingot)
+* 1x [Battery](Battery)
+* 1x Iron Boots
+* 2x [Conduit](Conduit)
+* 2x [Aluminium Rod](aluminium-rod)
+* 2x [Titanium Ingot](titanium-ingot)
 
 ![Image unavailable](https://i.imgur.com/rdnVoNe.png)
 
