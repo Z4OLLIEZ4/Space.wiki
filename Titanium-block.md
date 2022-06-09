@@ -8,4 +8,4 @@ A block of titanium is a placable mineral block.
 
 A block of titanium can be crafted using the following items:
 
-* 9x [Titanium ingot](titanium-ingot)
+* 9x [Titanium Ingot](titanium-ingot)
