@@ -8,4 +8,4 @@ A block of reinforced aluminium alloy is a placable mineral block.
 
 A block of reinforced aluminium alloy can be crafted using the following items:
 
-* 9x [Reinforced aluminium alloy ingot](reinforced-aluminium-alloy-ingot)
+* 9x [Reinforced Aluminium Alloy Ingot](reinforced-aluminium-alloy-ingot)
