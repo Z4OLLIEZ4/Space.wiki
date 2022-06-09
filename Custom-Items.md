@@ -3,7 +3,7 @@
 * [Conduit](Conduit)
 * [Sealed Conduit](Sealed-Conduit)
 * [Charging Station](Charging-Station)
-* [Wireless Charging Station](Wireless-Charging-Station) TODO
+* [Wireless Charging Station](Wireless-Charging-Station)
 * [Artificial Gravity Generator](Artificial-Gravity-Generator)
 * [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor)
 * [Oxygen Collector](Oxygen-Collector)
