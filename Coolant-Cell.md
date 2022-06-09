@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/ORC2W1l.png)
+![Image unavailable](https://i.imgur.com/zM32JNK.png)
 
 A Coolant Cell is an item that can be used to power the [Nuclear Reactor](Nuclear-Reactor) when used in tandem with [Uranium Dust](Uranium-Dust).
 
@@ -13,6 +13,10 @@ Coolant Cells can be crafted using the following items:
 
 # Usage
 
-## Nuclear Reactors
+## Charging
 
-If placed in the second slot of a Nuclear Reactor's GUI, a Coolant Cell will be consumed. 1 Coolant Cell will produce 100000 Coolant units.
+If placed within an [electrolytic condenser](electrolytic-condenser), an electrolytic condenser will pack raw coolant into the coolant cell from its internal stores
+
+## Discharging
+
+If placed within a [coolant unit](coolant-unit), a coolant cell will be discharge into raw coolant which can be moved via [conduits](conduit) to a nuclear reactor
