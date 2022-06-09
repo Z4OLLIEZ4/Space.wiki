@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/HZVlFH3.png)
+![Image unavailable](https://i.imgur.com/QtYINmq.png)
 
 A Lunchbox is a gadget that can be used to automatically feed the player.
 
