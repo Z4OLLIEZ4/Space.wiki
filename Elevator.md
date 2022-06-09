@@ -4,6 +4,8 @@
 
 An Elevator is a machine that can be used to move players vertically.
 
+Elevators can be dyed any color by right-clicking them with the relevant dye.
+
 # Obtaining
 
 ## Crafting
