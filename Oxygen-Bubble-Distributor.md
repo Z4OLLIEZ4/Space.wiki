@@ -1,6 +1,6 @@
-![Image unavailable](https://i.imgur.com/M6to0Fo.png)
+![Image unavailable](https://i.imgur.com/YPcDmIl.png)
 
-An Oxygen Bubble Distributor is an [energized machine](Energy-Systems) that can be used to generate oxygen within a radius of 8 blocks.
+An Oxygen Bubble Distributor is an [energized machine](Energy-Systems) that can be used to generate oxygen within a radius of 14 blocks.
 
 # Obtaining
 
@@ -14,18 +14,12 @@ Oxygen Bubble Distributors can be crafted using the following items:
 * 1x Oak Leaves
 * 1x [Circuit Board](Circuit-Board)
 
+![Image unavailable](https://i.imgur.com/Hv41y2U.png)
+
 # Usage
 
 ## Activation
 
 An Oxygen Bubble Distributor can be activated by receiving energy and oxygen from [Conduits](Conduit).
 
-An Oxygen Bubble Distributor can store up to 12000 units of energy, and up to 10000 units of oxygen.
-
-## Behavior
-
-Whilst activated, an Oxygen Bubble Distributor will generate oxygen within a radius of 8 blocks.
-
-Visual of the radius of an Oxygen Bubble Distributor:
-
-![Image unavailable](https://i.imgur.com/sOY3Uip.png)
+An Oxygen Bubble Distributor can store up to 12000 units of energy, and up to 12000 units of oxygen.
