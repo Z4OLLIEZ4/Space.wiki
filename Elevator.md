@@ -11,7 +11,7 @@ An Elevator is a machine that can be used to move players vertically.
 Elevators can be crafted using the following items:
 
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
-* 2x [Wire](Wire)
+* 2x [Conduit](Conduit)
 * 2x Iron Ingot
 * 1x White Wool
 
