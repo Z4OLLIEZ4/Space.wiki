@@ -1,4 +1,4 @@
-## [Energy Systems](Energy-Systems) - UPDATE IN PROGRESS
+## [Energy Systems](Energy-Systems)
 
 * [Conduit](Conduit)
 * [Sealed Conduit](Sealed-Conduit)
