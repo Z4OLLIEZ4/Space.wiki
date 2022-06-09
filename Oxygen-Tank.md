@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/3SiWCHO.png)
+![Image unavailable](https://i.imgur.com/t6bbW8A.png)
 
 An Oxygen Tank is a type of item that can be used to store oxygen. The variants of an Oxygen Tank are Light, Medium, Heavy, and Infinite.
 
@@ -8,20 +8,20 @@ An Oxygen Tank is a type of item that can be used to store oxygen. The variants 
 
 Light Oxygen Tanks can be crafted using the following items:
 
-* 4x [Copper Ingot](Copper-Ingot)
+* 4x [Titanium Ingot](Titanium-Ingot)
 * 3x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
-* 1x [Copper Can](Copper-Can)
+* 1x [Titanium Can](Titanium-Can)
 * 1x [Compressed Tank](Compressed-Tank)
 
 Medium Oxygen Tanks can be crafted using the following items:
 
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
-* 4x [Copper Ingot](Copper-Ingot)
+* 4x [Titanium Ingot](Titanium-Ingot)
 * 1x Light Oxygen Tank
 
 Heavy Oxygen Tanks can be crafted using the following items:
 
-* 8x [Copper Ingot](Copper-Ingot)
+* 8x [Titanium Ingot](Titanium-Ingot)
 * 1x Medium Oxygen Tank
 
 ## Cheating
@@ -42,4 +42,4 @@ Infinite Oxygen Tanks, unlike the other variants, do not store oxygen. They prov
 
 ### Refilling
 
-An Oxygen Tank can be refilled in a [Tank Refiller](Tank-Refiller), or by using an [Oxygen Refiller](Oxygen-Refiller).
+An Oxygen Tank can be refilled in a [Tank Refiller](Tank-Refiller).
