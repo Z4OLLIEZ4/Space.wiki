@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/I1f4JwQ.png)
+![Image unavailable](https://i.imgur.com/HnlalT7.png)
 
 A CO2 Scrubber is a gadget that can be used to extend the lifespan of [Oxygen Tanks](Oxygen-Tank).
 
