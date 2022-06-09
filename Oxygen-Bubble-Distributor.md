@@ -10,7 +10,7 @@ Oxygen Bubble Distributors can be crafted using the following items:
 
 * 2x [Palladium Ingot](Palladium-Ingot)
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
-* 1x [Wire](Wire)
+* 1x [Conduit](Conduit)
 * 1x Oak Leaves
 * 1x [Circuit Board](Circuit-Board)
 
@@ -18,7 +18,7 @@ Oxygen Bubble Distributors can be crafted using the following items:
 
 ## Activation
 
-An Oxygen Bubble Distributor can be activated by receiving energy from [Wires](Wire), and by receiving oxygen from [Pipes](Pipe).
+An Oxygen Bubble Distributor can be activated by receiving energy and oxygen from [Conduits](Conduit).
 
 An Oxygen Bubble Distributor can store up to 12000 units of energy, and up to 10000 units of oxygen.
 
