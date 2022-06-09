@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/sG4tySJ.png)
 
-Spam is a food item which has a saturation of 8 hunger bars. A [Copper Can](Copper-Can) is returned once the food is consumed.
+Spam is a food item which has a saturation of 8 hunger bars. A [Titanium Can](Titanium-Can) is returned once the food is consumed.
 
 ### Crafting
 
