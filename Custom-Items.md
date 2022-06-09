@@ -112,9 +112,9 @@
 
 ## Spacesuits
 
-* [Voyager Armor](Voyager-Armor) TODO
+* [Voyager Armor](Voyager-Armor)
 * [Explorer Armor](https://youtu.be/rXPDnIlCEG8)
-* [Rogue Armor](Rogue-Armor) TODO
+* [Rogue Armor](Rogue-Armor)
 
 ## Armor
 
