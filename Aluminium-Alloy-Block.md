@@ -8,4 +8,4 @@ A block of aluminium alloy is a placable mineral block.
 
 A block of aluminium alloy can be crafted using the following items:
 
-* 9x [Aluminium alloy ingot](aluminium-alloy-ingot)
+* 9x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
