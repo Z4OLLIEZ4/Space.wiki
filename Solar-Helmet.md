@@ -7,9 +7,9 @@ A solar helmet can slowly charge energized items in a player's inventory.
 ## Crafting
 
 A solar helmet can be crafted using the following items:
-* 1x daylight detector
-* 1x iron helmet
-* 4x [aluminium alloy ingot](aluminium-alloy-ingot)
-* 2x [surge proof wire](surge-proof-wire)
+* 1x Daylight Detector
+* 1x Iron Helmet
+* 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+* 2x [Surge Proof Wire](Surge-Proof-Wire)
 
 ![Image unavailable](https://i.imgur.com/7HdHVVC.png)
