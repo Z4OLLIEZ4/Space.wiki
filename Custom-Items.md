@@ -18,11 +18,9 @@
 * [Electrolytic Condenser](Electrolytic-Condenser) TODO
 * [Geothermal Generator](Geothermal-Generator) TODO
 * [Electron Belt Generator](Electron-Belt-Generator) TODO
-* [Tesseract](Tesseract) REMOVED
 
 ## Machines and Workbenches
 
-* [Sword Editor](Sword-Editor) REMOVED
 * [Modular Workbench](Modular-Workbench)
 * [Rocket](Rocket)
 * [Suit Fabricator](Suit-Fabricator)
@@ -46,11 +44,8 @@
 ## Tools and Weapons
 
 * [Adamantium Sword](Adamantium-Sword)
-* [Ender Sword and Bow](Ender-Sword-and-Bow) REMOVED
-* [Fire Sword and Bow](Fire-Sword-and-Bow) REMOVED
 * [Katana](Katana)
 * [Lightsaber](Lightsaber)
-* [Copper Pickaxe](Copper-Pickaxe) REMOVED
 * [Aluminium Alloy Pickaxe](Aluminium-Alloy-Pickaxe)
 * [Reinforced Aluminium Alloy Pickaxe](Reinforced-Aluminium-Alloy-Pickaxe)
 * [Palladium Pickaxe](Palladium-Pickaxe)
@@ -71,9 +66,6 @@
 * [Advanced Circuit Board](Advanced-Circuit-Board)
 * [Titanium Can](Titanium-Can)
 * [Aluminium Rod](Aluminium-Rod)
-* [Ender Essence](Ender-Essence) REMOVED
-* [Small Fire Essence](Small-Fire-Essence) REMOVED
-* [Fire Essence](Fire-Essence) REMOVED
 * [Canvas](Canvas)
 * [Rubber](Rubber)
 * [Plastic](Plastic)
@@ -84,7 +76,6 @@
 * [Compressed Tank](Compressed-Tank)
 * [Oxygen Tank](Oxygen-Tank)
 * [CO2 Scrubber](CO2-Scrubber)
-* [Oxygen Tank Visualiser](Oxygen-Tank-Visualiser) REMOVED
 * [Oxygen Refiller](Oxygen-Refiller)
 
 ## Food
