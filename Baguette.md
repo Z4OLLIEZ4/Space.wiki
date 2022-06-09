@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/Fer8Kkz.png)
+![Image unavailable](https://i.imgur.com/QNymK3h.png)
 
 A Baguette is a food item that can be eaten by the player.
 
