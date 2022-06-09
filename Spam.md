@@ -7,4 +7,4 @@ Spam is a food item which has a saturation of 8 hunger bars. A [Copper Can](Copp
 Spam can be crafted using the following items:
 
 * 2x Cooked Porkchop
-* 1x [Copper Can](Copper-Can)
+* 1x [Titanium Can](Titanium-Can)
