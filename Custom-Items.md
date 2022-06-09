@@ -8,13 +8,13 @@
 * [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor)
 * [Oxygen Collector](Oxygen-Collector)
 * [Solar Panel](Solar-Panel)
-* [Advanced Solar Panel](Advanced-Solar-Panel) TODO
+* [Advanced Solar Panel](Advanced-Solar-Panel)
 * [Tank Refiller](Tank-Refiller)
 * [Coal Generator](Coal-Generator)
-* [Energy, Coolant and Oxygen clusters](Clusters) TODO
+* [Energy, Coolant and Oxygen clusters](Clusters)
 * [Wrench](Wrench)
 * [Nuclear Reactor](Nuclear-Reactor)
-* [Coolant Unit](Coolant-Unit) TODO
+* [Coolant Unit](Coolant-Unit)
 * [Electrolytic Condenser](Electrolytic-Condenser) TODO
 * [Geothermal Generator](Geothermal-Generator) TODO
 * [Electron Belt Generator](Electron-Belt-Generator) TODO
