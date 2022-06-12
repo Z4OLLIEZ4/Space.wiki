@@ -14,7 +14,7 @@ Lightsabers can be crafted using the following items:
 * 2x Diamond
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
-![Image unavailable](https://i.imgur.com/tZtGQlz.png)
+![Image unavailable](https://i.imgur.com/cdhTCQo.png)
 
 # Usage
 
@@ -24,7 +24,7 @@ A default Lightsaber has 20.0 attack damage.
 
 ## Toggling
 
-Pressing use whilst holding a Lightsaber will toggle whether it is active or inactive.
+Holding use (right-click) whilst holding a Lightsaber will toggle whether it is active or inactive after two seconds.
 
 ## Modifying
 
@@ -38,6 +38,8 @@ To add Lightsabers, copy the default format that is stored within `config.yml`:
 Lightsabers:
   Default:
     cost: 10000 # The cost to buy the Lightsaber in the Quantum Workbench
+    charged: false # Should the lightsaber need to be charged to be used
+    max-charge: 800 # What should the max charge be? (Only relevant if charged: true)
     active: # The active variant of the Lightsaber we are making
       name: '&cLightsaber'
       type: STONE_SWORD
