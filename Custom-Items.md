@@ -39,7 +39,7 @@
 * [Grappling Hook](Grappling-Hook)
 * [Hang Glider](Hang-Glider)
 * [Photonic Barrier](Photonic-Barrier)
-* [Handheld Fan](Handheld-Fan) TODO
+* [Handheld Fan](Handheld-Fan)
 * [Medkit](Medkit)
 
 ## Tools and Weapons - UPDATE IN PROGRESS
