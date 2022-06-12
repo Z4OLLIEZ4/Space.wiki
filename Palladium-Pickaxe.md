@@ -11,6 +11,8 @@ Palladium Pickaxes can be crafted using the following items:
 * 2x [Aluminium Rod](Aluminium-Rod)
 * 3x [Palladium Ingot](Palladium-Ingot)
 
+![Image unavailable](https://i.imgur.com/xHb013m.png)
+
 # Usage
 
 ## Enchantments
