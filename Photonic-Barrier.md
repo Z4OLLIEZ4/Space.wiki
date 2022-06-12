@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/WqqobxS.png)
+![Image unavailable](https://i.imgur.com/9lS6biJ.png)
 
 A Photonic Barrier is a gadget that can be used to generate a protective glass barrier for 15 seconds.
 
@@ -10,10 +10,10 @@ Photonic Barriers can be crafted using the following items:
 
 * 1x Emerald
 * 2x Eye of Ender
-* 2x [Wire](Wire)
+* 2x [Conduit](Conduit)
 * 4x White Stained Glass
 
-![Image unavailable](https://i.imgur.com/pzKB7t7.png)
+![Image unavailable](https://i.imgur.com/TS6rptu.png)
 
 # Usage
 
