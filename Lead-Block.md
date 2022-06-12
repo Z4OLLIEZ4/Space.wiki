@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/LIrsgB3.png)
 
-A lead block is a placable mineral block.
+A lead block is a placable mineral block. It is entirely indestructible unless broken by the [Rotary Saw](Rotary-Saw).
 
 # Obtaining
 
