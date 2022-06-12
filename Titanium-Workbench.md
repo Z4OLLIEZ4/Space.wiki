@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/p78UJO7.png)
+![Image unavailable](https://i.imgur.com/siMS374.png)
 
 A titanium workbench is a regular Minecraft workbench, except it can keep items inside when exited.
 
