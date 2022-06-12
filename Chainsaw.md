@@ -7,11 +7,11 @@ The chainsaw is a powerful tool that can be charged in the [charging station](Ch
 ## Crafting
 
 The chainsaw can be crafted using:
-* 1x iron axe
-* 1x [battery](battery)
-* 1x [rubber](rubber)
-* 1x [plastic](plastic)
-* 1x [wire](wire)
-* 2x [aluminium alloy ingot](aluminium-alloy-ingot)
+* 1x Iron Axe
+* 1x [Battery](battery)
+* 1x [Rubber](rubber)
+* 1x [Plastic](plastic)
+* 1x [Conduit](conduit)
+* 2x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
 
 ![Image unavailable](https://i.imgur.com/CQPirA0.png)
