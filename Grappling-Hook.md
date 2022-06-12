@@ -10,9 +10,11 @@ Grappling Hooks can be crafted using the following items:
 
 * 1x Iron Ingot
 * 1x [Aluminium Rod](Aluminium-Rod)
-* 1x [Wire](Wire)
-* 2x [Copper](Copper-Ingot)
+* 1x [Conduit](Conduit)
+* 2x [Titanium Ingot](Titanium-Ingot)
 * 2x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+
+![Image unavailable](https://i.imgur.com/Tb5fDQn.png)
 
 # Usage
 
