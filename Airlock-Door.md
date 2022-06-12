@@ -17,6 +17,8 @@ Airlock Doors can be crafted using the following items:
 * 2x [Conduit](Conduit)
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
 
+![Image unavailable](https://i.imgur.com/8YOIqxG.png)
+
 # Usage
 
 ## Activation
