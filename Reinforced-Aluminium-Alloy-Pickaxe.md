@@ -1,6 +1,6 @@
-![Image unavailable](https://i.imgur.com/eqm5bu9.png)
+![Image unavailable](https://i.imgur.com/NafoP9K.png)
 
-A Reinforced Aluminium Alloy Pickaxe is a custom pickaxe. It has the base stats of, and can mine the same blocks as, an Iron Pickaxe.
+A Reinforced Aluminium Alloy Pickaxe is a custom pickaxe. It has the base stats of, and can mine the same blocks as, a Diamond Pickaxe.
 
 # Obtaining
 
@@ -15,4 +15,4 @@ Reinforced Aluminium Alloy Pickaxes can be crafted using the following items:
 
 ## Enchantments
 
-Reinforced Aluminium Alloy Pickaxes come pre-enchanted with Mending and Unbreaking VI. Removing the enchantments via a Grindstone will change the stats to those of an Iron Pickaxe.
+Reinforced Aluminium Alloy Pickaxes come pre-enchanted with Mending and Unbreaking VI. Removing the enchantments via a Grindstone will change the stats to those of a Diamond Pickaxe.
