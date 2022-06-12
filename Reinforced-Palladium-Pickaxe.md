@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/ocHZqFX.gif)
 
-A Reinforced Palladium Pickaxe is a custom pickaxe. It has the base stats of, and can mine the same blocks as, an Iron Pickaxe.
+A Reinforced Palladium Pickaxe is a custom pickaxe. It has the base stats of, and can mine the same blocks as, a Diamond Pickaxe.
 
 # Obtaining
 
@@ -15,4 +15,4 @@ Reinforced Palladium Pickaxes can be crafted using the following items:
 
 ## Enchantments
 
-Reinforced Palladium Pickaxes come pre-enchanted with Efficiency V, Mending, Unbreaking V, and [Magnetic](Magnetic) II. Removing the enchantments via a Grindstone will change the stats to those of an Iron Pickaxe.
+Reinforced Palladium Pickaxes come pre-enchanted with Efficiency III, Mending, Unbreaking IV, and [Magnetic](Magnetic). Removing the enchantments via a Grindstone will change the stats to those of a Diamond Pickaxe.
