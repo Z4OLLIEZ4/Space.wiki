@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/6EVDaMa.png)
+![Image unavailable](https://i.imgur.com/lJSxjET.png)
 
 A Radioactive Arrow is a radioactive item that can be fired at other players.
 
@@ -20,4 +20,4 @@ A Radioactive Arrow can be fired similarly to a normal Arrow.
 
 If fired at another player, the target player will be irradiated and will take damage for 4 seconds.
 
-If the player is carrying more than 8 Radioactive Arrows, they will be irradiated, unless they are wearing a [Hazmat Suit](Hazmat-Armor).
+If the player is carrying Radioactive Arrows, they will be irradiated, unless they are wearing a [Hazmat Suit](Hazmat-Armor).
