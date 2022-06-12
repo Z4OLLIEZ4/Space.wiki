@@ -17,4 +17,4 @@ Palladium Pickaxes can be crafted using the following items:
 
 ## Enchantments
 
-Palladium Pickaxes come pre-enchanted with Efficiency V, Unbreaking V, and [Magnetic](Magnetic) I. Removing the enchantments via a Grindstone will change the stats to those of an Iron Pickaxe.
+Palladium Pickaxes come pre-enchanted with Efficiency V, Unbreaking V, and [Magnetic](Magnetic). Removing the enchantments via a Grindstone will change the stats to those of an Iron Pickaxe.
