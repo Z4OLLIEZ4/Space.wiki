@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/jJiBRo4.png)
+![Image unavailable](https://i.imgur.com/hayVeqJ.png)
 
 A Modular Workbench is a workbench machine that can be used to add features to the player's Spacesuit.
 
@@ -9,17 +9,19 @@ A Modular Workbench is a workbench machine that can be used to add features to t
 Modular Workbenches can be crafted using the following items:
 
 * 1x Crafting Table
-* 1x [Wire](Wire)
+* 1x [Conduit](Conduit)
 * 2x Redstone Torch
 * 4x [Aluminium Alloy Ingot](Aluminium-Alloy-Ingot)
+
+![Image unavailable](https://i.imgur.com/Vtzno6E.png)
 
 # Usage
 
 ## Upgrading
 
-Pressing use on a Modular Workbench will open its GUI. Pressing any active button will open a page for purchasing modules for that Spacesuit piece. Modules can only be purchased for Spacesuit pieces that are currently worn by the player.
+Pressing use on a Modular Workbench will open its GUI. It is used simply by placing a Spacesuit piece within it's relevant slot in the GUI, and any valid modules will appear within the GUI to be purchased. Modules can only be purchased on armor enchanted with [Airtight](Airtight). If the module is already purchased on this armor piece, clicking it will toggle the module between enabled/disabled at no additional cost.
 
-![Image unavailable](https://i.imgur.com/AwsbPwC.png)
+![Image unavailable](https://i.imgur.com/W51hBfr.png)
 
 # Modules
 
