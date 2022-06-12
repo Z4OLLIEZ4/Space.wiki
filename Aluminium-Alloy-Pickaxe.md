@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/g9i6o3n.png)
+![Image unavailable](https://i.imgur.com/WKctQlf.png)
 
 An Aluminium Alloy Pickaxe is a custom pickaxe. It has the base stats of, and can mine the same blocks as, an Iron Pickaxe.
 
