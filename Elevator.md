@@ -30,3 +30,6 @@ Jumping whilst on an Elevator will teleport the player to the next available Ele
 Sneaking whilst on an Elevator will teleport the player to the next available Elevator that is below the first.
 
 ![Image unavailable](https://i.imgur.com/dL8HOCw.png)
+
+# Variants
+![Image unavailable](https://i.imgur.com/3Ved9A9.png)
