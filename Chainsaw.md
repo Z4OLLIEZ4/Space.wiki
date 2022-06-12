@@ -14,4 +14,4 @@ The chainsaw can be crafted using:
 * 1x [Conduit](conduit)
 * 2x [Aluminium Alloy Ingot](aluminium-alloy-ingot)
 
-![Image unavailable](https://i.imgur.com/CQPirA0.png)
+![Image unavailable](https://i.imgur.com/nFjmxit.png)
