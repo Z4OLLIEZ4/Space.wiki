@@ -40,6 +40,7 @@
 * [Hang Glider](Hang-Glider)
 * [Photonic Barrier](Photonic-Barrier)
 * [Handheld Fan](Handheld-Fan) TODO
+* [Medkit](Medkit)
 
 ## Tools and Weapons - UPDATE IN PROGRESS
 
