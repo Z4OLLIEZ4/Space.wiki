@@ -31,7 +31,7 @@
 * [Titanium Workbench](Titanium-Workbench)
 * [Printer](Printer)
 
-## Gadgets - UPDATE IN PROGRESS
+## Gadgets
 
 * [Modular Controller](Modular-Controller)
 * [Emergency Kit](Emergency-Kit)
