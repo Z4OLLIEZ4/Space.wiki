@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/Z9XX4Za.png)
+![Image unavailable](https://i.imgur.com/RsVmUtl.png)
 
 A Blast Resistance Core is a gadget that can be used to provide immunity against all forms of explosions.
 
