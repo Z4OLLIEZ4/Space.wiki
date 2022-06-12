@@ -1,3 +1,5 @@
+![Image unavailable](https://i.imgur.com/GZpzM6j.png)
+
 A Battery is an item that can be used to store energy.
 
 # Obtaining
