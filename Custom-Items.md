@@ -42,7 +42,7 @@
 * [Handheld Fan](Handheld-Fan)
 * [Medkit](Medkit)
 
-## Tools and Weapons - UPDATE IN PROGRESS
+## Tools and Weapons
 
 * [Adamantium Sword](Adamantium-Sword)
 * [Katana](Katana)
