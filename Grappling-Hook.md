@@ -18,6 +18,4 @@ Grappling Hooks can be crafted using the following items:
 
 ## Grappling
 
-Holding a Grappling Hook and pressing use will fire the hook. When the hook lands, using the Grappling Hook again will pull the player towards the hook. The further away the player is, the faster they will be pulled towards the hook.
-
-The hook must land for the player to be pulled towards it.
+Holding a Grappling Hook and pressing use will fire the hook. Using the Grappling Hook again will pull the player towards the hook. The further away the player is, the faster they will be pulled towards the hook.
