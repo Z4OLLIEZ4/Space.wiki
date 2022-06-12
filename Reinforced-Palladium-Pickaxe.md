@@ -11,6 +11,8 @@ Reinforced Palladium Pickaxes can be crafted using the following items:
 * 2x [Aluminium Rod](Aluminium-Rod)
 * 3x [Reinforced Palladium Ingot](Reinforced-Palladium-Ingot)
 
+![Image unavailable](https://i.imgur.com/n3A1kOx.png)
+
 # Usage
 
 ## Enchantments
