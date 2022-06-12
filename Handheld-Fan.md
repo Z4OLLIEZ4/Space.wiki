@@ -1,4 +1,4 @@
-[Image unavailable]
+![Image unavailable](https://i.imgur.com/cYs9ptG.png)
 
 A Handheld Fan is a gadget that can be used to provide immunity against hot planets while charged.
 
@@ -7,8 +7,11 @@ A Handheld Fan is a gadget that can be used to provide immunity against hot plan
 ## Crafting
 
 A Handheld Fan can be crafted using the following items:
-
-* RECIPE NOT YET IMPLEMENTED
+* 3x [Titanium Ingot](Titanium-Ingot)
+* 1x [Conduit](Conduit)
+* 1x [Capacitor](Capacitor)
+* 1x [Battery](Battery)
+* 1x [Aluminium Rod](Aluminium-Rod)
 
 # Usage
 
