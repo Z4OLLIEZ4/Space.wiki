@@ -237,6 +237,15 @@ _Example:_
 respawn-world: Space
 ```
 
+### **<u>permission</u>**
+* The permission required to teleport to this world
+* This can only accept string arguments
+
+_Example:_
+```yaml
+permission: space.test
+```
+
 ### **<u>Example Configuration File</u>**
 ```yaml
 Worlds:
