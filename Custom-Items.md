@@ -19,7 +19,7 @@
 * [Geothermal Generator](Geothermal-Generator)
 * [Electron Belt Generator](Electron-Belt-Generator)
 
-## Machines and Workbenches - UPDATE IN PROGRESS
+## Machines and Workbenches
 
 * [Modular Workbench](Modular-Workbench)
 * [Rocket](Rocket)
