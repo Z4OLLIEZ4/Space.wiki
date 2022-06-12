@@ -1,4 +1,3 @@
-![Image unavailable](https://i.imgur.com/CtMhtj5.gif)
 ![Image unavailable](https://i.imgur.com/lo1XN2R.png)
 
 A Rocket is the primary mode of transportation in Space as it is portable and allows for quick and easy transport planets and [Space Stations](Space-Station). They are infinitely reusable.
@@ -13,6 +12,9 @@ When you first travel to a new planet, you'll teleport to the spawn of that plan
 4. Sit in the Rocket (Do not leave it) throughout the countdown, and then until it reaches peak altitude.
 5. You will then teleport to your destination
 6. Have fun exploring the galaxy!
+
+![Image unavailable](https://i.imgur.com/CtMhtj5.gif)
+![Image unavailable](https://i.imgur.com/K2bwgLX.png)
 
 ### Crafting
 
