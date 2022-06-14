@@ -41,6 +41,7 @@
 * [Photonic Barrier](Photonic-Barrier)
 * [Handheld Fan](Handheld-Fan)
 * [Medkit](Medkit)
+* [Handheld Teleporter](Handheld-Teleporter)
 
 ## Tools and Weapons
 
