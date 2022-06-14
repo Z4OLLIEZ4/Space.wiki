@@ -18,6 +18,7 @@ In order to craft a Handheld Teleporter, you will need the following resources:
 ### Usage
 
 * The Handheld Teleporter requires 20 units of charge per teleportation. It can be charged within the [Charging Station](Charging-Station).
+* It can store up to 400 units of charge.
 
 Upon right-clicking while holding a Handheld Teleporter, the GUI will open in which you can create, remove, teleport to, or rename a waypoint. The Handheld Teleporter stores up to 5 waypoints.
 
