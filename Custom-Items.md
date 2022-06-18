@@ -42,6 +42,8 @@
 * [Handheld Fan](Handheld-Fan)
 * [Medkit](Medkit)
 * [Handheld Teleporter](Handheld-Teleporter)
+* [Portable Workbench](Portable-Workbench)
+* [Portable Ender Chest](Portable-Ender-Chest)
 
 ## Tools and Weapons
 
