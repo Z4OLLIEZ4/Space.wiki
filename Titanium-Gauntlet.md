@@ -7,7 +7,7 @@ Titanium gauntlets are a powerful, handheld weapon. While a living entity is nea
 
 ## Crafting
 
-The chainsaw can be crafted using:
+The Titanium Gauntlet can be crafted using:
 * 1x [Surge Proof Wire](surge-proof-wire)
 * 1x [Uranium Dust](uranium-dust)
 * 1x Glass Pane
