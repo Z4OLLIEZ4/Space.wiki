@@ -16,7 +16,6 @@
 | `/space unstuck` | Helps you out if you are somehow stuck with gravity or in a block | `space.unstuck` |
 | `/space module <grant/revoke/toggle> <module>` | Adds/removes/toggles modules on the handheld armor part | `space.module` |
 | `/space reload` | Reloads the Space configuration files. | `space.reload` |
-| `/space rules` | Lists the rules for Space. | `space.rules` |
 | `/space station` | On first use, purchases a Space Station.<br>On every subsequent use, teleports the player to their Space Station. | `space.station.create` |
 | `/space station reset <player>` | Deletes your Space Station, or that of another player. | `space.station.reset` |
 | `/space station tp <player>` | Teleports the player to another player's Space Station. | `space.station.teleport` |
@@ -47,7 +46,6 @@
 | `space.regionbypass` | Bypasses region protection in [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/), [Lands](https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-nations-wars-1-16-support.53313/), and [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/). |
 | `space.reload` | Permits usage of `/space reload`. |
 | `space.enchant` | Permits usage of `/space enchant`. |
-| `space.rules` | Permits usage of `/space rules`. |
 | `space.station.create` | Permits usage of `/space station`. |
 | `space.station.delete` | Permits usage of `/station delete`. |
 | `space.station.reset` | Permits usage of `/station reset <player>`. |
