@@ -17,7 +17,7 @@
 | `/space module <grant/revoke/toggle> <module>` | Adds/removes/toggles modules on the handheld armor part | `space.module` |
 | `/space reload` | Reloads the Space configuration files. | `space.reload` |
 | `/space station` | On first use, purchases a Space Station.<br>On every subsequent use, teleports the player to their Space Station. | `space.station.create` |
-| `/space station reset <player>` | Resets your Space Station, or that of another player. | `space.station.reset` |
+| `/space station reset <player>` | Resets your Space Station, or that of another player. | `space.station.reset`, `space.station.reset.other` |
 | `/space station tp <player>` | Teleports the player to another player's Space Station. | `space.station.teleport` |
 | `/space summon <entity> [(-baby)]` | Summons a Space entity. | `space.summon` |
 | `/space version` | Displays the current version of Space. | `space.version` |
@@ -47,7 +47,7 @@
 | `space.reload` | Permits usage of `/space reload`. |
 | `space.enchant` | Permits usage of `/space enchant`. |
 | `space.station.create` | Permits usage of `/space station`. |
-| `space.station.reset` | Permits usage of `/station reset <player>`. |
+| `space.station.reset`, `space.station.reset.other` | Permits usage of `/station reset <player>`. |
 | `space.station.teleport` | Permits usage of `/station tp <player>`. |
 | `space.summon` | Permits usage of `/space summon <entity> [(-baby)]`. |
 | `space.update` | Enables a notification for whether the plugin is outdated, displayed upon joining. |
