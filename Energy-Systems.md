@@ -21,8 +21,8 @@ Most Space machines require energy to operate. Space contains an energy system f
 * [Coolant Unit](Coolant-Unit)
 * [Electrolytic Condenser](Electrolytic-Condenser)
 * [Electron Belt Generator](Electron-Belt-Generator)
-* [Block Breaker](Block Breaker)
-* [Electric Furnace](Electric Furnace)
+* [Block Breaker](Block-Breaker)
+* [Electric Furnace](Electric-Furnace)
 
 ## Machines that store power
 
