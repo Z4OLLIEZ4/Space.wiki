@@ -12,10 +12,17 @@ Most Space machines require energy to operate. Space contains an energy system f
 
 ## Machines that input power
 
-* [Oxygen Collector](Oxygen-Collector)
+* [Charging Station](Charging-Station)
+* [Wireless Charging Station](Wireless-Charging-Station)
 * [Artificial Gravity Generator](Artificial-Gravity-Generator)
 * [Oxygen Bubble Distributor](Oxygen-Bubble-Distributor)
+* [Oxygen Collector](Oxygen-Collector)
 * [Tank Refiller](Tank-Refiller)
+* [Coolant Unit](Coolant-Unit)
+* [Electrolytic Condenser](Electrolytic-Condenser)
+* [Electron Belt Generator](Electron-Belt-Generator)
+* [Block Breaker](Block Breaker)
+* [Electric Furnace](Electric Furnace)
 
 ## Machines that store power
 
