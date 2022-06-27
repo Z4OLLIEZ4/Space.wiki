@@ -18,6 +18,8 @@
 * [Electrolytic Condenser](Electrolytic-Condenser)
 * [Geothermal Generator](Geothermal-Generator)
 * [Electron Belt Generator](Electron-Belt-Generator)
+* [Block Breaker](Block-Breaker)
+* [Electric Furnace](Electric-Furnace)
 
 ## Machines and Workbenches
 
