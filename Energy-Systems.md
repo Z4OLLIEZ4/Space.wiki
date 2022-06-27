@@ -31,6 +31,7 @@ Most Space machines require energy to operate. Space contains an energy system f
 ## Other
 
 * [Conduit](Conduit)
+* [Wrench](Wrench)
 
 # Usage
 
