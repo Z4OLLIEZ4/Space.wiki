@@ -8,7 +8,7 @@ They do not work in-flight.
 
 ## Crafting
 
-A solar helmet can be crafted using the following items:
+Kinetic Leggings can be crafted using the following items:
 * 2x [Capacitor](Capacitor)
 * 2x [Conduit](Conduit)
 * 2x [Lead Nugget](Lead-Nugget)
