@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/jNIHUiL.png)
+![Image unavailable](https://i.imgur.com/vDIid4D.png)
 
 Titanium Dust is a crafting component, which can be smelted into two [Titanium Ingots](Titanium-Ingot).
 
