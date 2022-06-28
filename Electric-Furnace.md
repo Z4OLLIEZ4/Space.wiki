@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/CWb6boY.png)
 
-An Electric Furnace is an [energized machine](Energy-Systems) that can be used smelt items at the expense of energy.
+An Electric Furnace is an [energized machine](Energy-Systems) that can be used to smelt items at the expense of energy.
 
 # Obtaining
 
