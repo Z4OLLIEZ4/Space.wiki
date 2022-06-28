@@ -20,6 +20,7 @@
 * [Electron Belt Generator](Electron-Belt-Generator)
 * [Block Breaker](Block-Breaker)
 * [Electric Furnace](Electric-Furnace)
+* [Pulverizer](Pulverizer)
 
 ## Machines and Workbenches
 
