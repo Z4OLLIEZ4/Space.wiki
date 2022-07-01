@@ -20,6 +20,7 @@
 * [Electron Belt Generator](Electron-Belt-Generator)
 * [Block Breaker](Block-Breaker)
 * [Electric Furnace](Electric-Furnace)
+* [Electric Arc Furnace](Electric-Arc-Furnace)
 * [Pulverizer](Pulverizer)
 
 ## Machines and Workbenches
@@ -41,6 +42,7 @@
 * [Blast Resistance Core](Blast-Resistance-Core)
 * [Grappling Hook](Grappling-Hook)
 * [Hang Glider](Hang-Glider)
+* [Parachute](Parachute)
 * [Photonic Barrier](Photonic-Barrier)
 * [Handheld Fan](Handheld-Fan)
 * [Medkit](Medkit)
