@@ -22,6 +22,7 @@
 * [Electric Furnace](Electric-Furnace)
 * [Electric Arc Furnace](Electric-Arc-Furnace)
 * [Pulverizer](Pulverizer)
+* [Forcefield Generator](Forcefield-Generator)
 
 ## Machines and Workbenches
 
