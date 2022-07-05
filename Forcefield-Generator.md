@@ -1,4 +1,4 @@
-![Image unavailable](https://i.imgur.com/HYH9Jx8.png)
+![Image unavailable](https://i.imgur.com/wsgF76L.png)
 
 A Forcefield Generator is an [energized machine](Energy-Systems) that can be used to generate a protective sphere with a radius of 25 blocks (Configurable). This is entirely unbreakable but will disappear immediately if the power is cut.
 
@@ -15,7 +15,7 @@ A Forcefield Generator can be crafted using the following items:
 * 1x [Aluminium Alloy Block](Aluminium-Alloy-Block)
 * 1x [Advanced Circuit Board](Advanced-Circuit-Board)
 
-![Image unavailable](https://i.imgur.com/hVeg28r.png)
+![Image unavailable](https://i.imgur.com/Vd4fsDW.png)
 
 # Usage
 
