@@ -25,6 +25,9 @@
 * [Electric Arc Furnace](Electric-Arc-Furnace)
 * [Pulverizer](Pulverizer)
 * [Forcefield Generator](Forcefield-Generator)
+* [Air Conditioner](Air-Conditioner)
+* [Enchanter](Enchanter)
+* [Disenchanter](Disenchanter)
 
 ## Machines and Workbenches
 
