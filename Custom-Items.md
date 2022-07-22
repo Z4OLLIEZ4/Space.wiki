@@ -19,6 +19,7 @@
 * [Geothermal Generator](Geothermal-Generator)
 * [Electron Belt Generator](Electron-Belt-Generator)
 * [Block Breaker](Block-Breaker)
+* [Block Placer](Block-Placer)
 * [Electric Furnace](Electric-Furnace)
 * [Electric Arc Furnace](Electric-Arc-Furnace)
 * [Pulverizer](Pulverizer)
