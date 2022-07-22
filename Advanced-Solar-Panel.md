@@ -4,7 +4,7 @@ An Advanced Solar Panel is an [energy](Energy-Systems) source with a variable po
 
 ### Crafting
 
-Solar Panels can be crafted using the following items:
+Advanced Solar Panels can be crafted using the following items:
 
 * 1x [Capacitor](Capacitor)
 * 1x [Solar Panel](Solar-Panel)
