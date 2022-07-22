@@ -9,6 +9,7 @@
 * [Oxygen Collector](Oxygen-Collector)
 * [Solar Panel](Solar-Panel)
 * [Advanced Solar Panel](Advanced-Solar-Panel)
+* [Quantum Solar Panel](Quantum-Solar-Panel)
 * [Tank Refiller](Tank-Refiller)
 * [Coal Generator](Coal-Generator)
 * [Energy, Coolant and Oxygen clusters](Clusters)
