@@ -63,6 +63,7 @@
 * [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe)
 * [Radioactive Arrow](Radioactive-Arrow)
 * [Chainsaw](Chainsaw)
+* [Advanced Chainsaw](Advanced-Chainsaw)
 * [Rotary Saw](Rotary-Saw)
 * [Titanium Gauntlet](Titanium-Gauntlet)
 * [Nuclear Warhead](Nuclear-Warhead)
