@@ -28,6 +28,7 @@
 * [Air Conditioner](Air-Conditioner)
 * [Enchanter](Enchanter)
 * [Disenchanter](Disenchanter)
+* [Charge Pad](Charge-Pad)
 
 ## Machines and Workbenches
 
