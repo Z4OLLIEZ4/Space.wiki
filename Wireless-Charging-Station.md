@@ -31,4 +31,4 @@ A Wireless Charging Station can store up to 3000 units of energy.
 
 ## Charging
 
-Whilst it is supplied energy, a Charging Station will recharge any energized items that are within player's inventories nearby. The default radius is 10 blocks.
+Whilst it is supplied energy, a Wireless Charging Station will recharge any energized items that are within player's inventories nearby. The default radius is 10 blocks.
