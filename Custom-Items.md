@@ -29,6 +29,7 @@
 * [Enchanter](Enchanter)
 * [Disenchanter](Disenchanter)
 * [Charge Pad](Charge-Pad)
+* [Bio Reactor](Bio-Reactor)
 
 ## Machines and Workbenches
 
