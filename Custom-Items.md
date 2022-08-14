@@ -35,7 +35,7 @@
 
 * [Modular Workbench](Modular-Workbench)
 * [Rocket](Rocket)
-* [Rover](Rover) // TODO
+* [Rover](Rover)
 * [Suit Fabricator](Suit-Fabricator)
 * [Airlock Door](Airlock-Door)
 * [Atomiser](Atomiser)
