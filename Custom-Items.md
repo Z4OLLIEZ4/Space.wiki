@@ -35,6 +35,7 @@
 
 * [Modular Workbench](Modular-Workbench)
 * [Rocket](Rocket)
+* [Rover](Rover)
 * [Suit Fabricator](Suit-Fabricator)
 * [Airlock Door](Airlock-Door)
 * [Atomiser](Atomiser)
@@ -88,6 +89,9 @@
 * [Canvas](Canvas)
 * [Rubber](Rubber)
 * [Plastic](Plastic)
+* [Wheel](Wheel)
+* [Chair](Chair)
+* [Antenna](Antenna)
 
 ## Oxygen
 
