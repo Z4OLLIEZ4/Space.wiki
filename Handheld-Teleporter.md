@@ -9,11 +9,11 @@ In order to craft a Handheld Teleporter, you will need the following resources:
 * 2x [Energized Wire](Energized-Wire)
 * 2x [Uranium Dust](Uranium-Dust)
 * 2x [Reinforced Palladium Ingot](Reinforced-Palladium-Ingot)
-* 1x [Plastic](Plastic)
+* 1x [Antenna](Antenna)
 * 1x [Battery](Battery)
 * 1x [Advanced Circuit Board](Advanced-Circuit-Board)
 
-![Image unavailable](https://i.imgur.com/wCNbNtX.png)
+![Image unavailable](https://i.imgur.com/abzJQq0.png)
 
 ### Usage
 
