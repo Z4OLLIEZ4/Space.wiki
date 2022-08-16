@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.imgur.com/rexLlEo.png)
 
-A Chair is a crafting component.
+A Chair is a crafting component, but can also be placed and sat on by right-clicking it.
 
 # Obtaining
 
