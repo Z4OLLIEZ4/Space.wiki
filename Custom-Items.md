@@ -75,6 +75,7 @@
 * [Rotary Saw](Rotary-Saw)
 * [Titanium Gauntlet](Titanium-Gauntlet)
 * [Nuclear Warhead](Nuclear-Warhead)
+* [Laser Gun](Laser-Gun)
 
 ## Crafting Components
 
