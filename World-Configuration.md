@@ -246,6 +246,15 @@ _Example:_
 permission: space.test
 ```
 
+### **<u>rocket-mode</u>**
+* The mode which rockets should operate under. Rocket mode 0 indicates world-to-world transfers should be used, where as rocket mode 1 indicated world-to-server transfers should be used. This is only necessary if you are using bungee and would like to send the player to another server, otherwise you should be using `rocket-mode: 0`
+* This can only accept integer arguments 0 and 1
+
+_Example:_
+```yaml
+rocket-mode: 0
+```
+
 ### **<u>Example Configuration File</u>**
 ```yaml
 Worlds:
@@ -274,6 +283,7 @@ Worlds:
     acid-rain: false
     temperature: 0 # -1 = cold, 0 = normal, 1 = hot
     respawn-world: Space # The world the player will spawn in if they die in this world
+    rocket-mode: 0 # 0 for world to world transportation, 1 for server to server transportation (bungee only)
   Orbit:
     oxygen: false
     # This does not matter on the orbit world
@@ -299,6 +309,7 @@ Worlds:
     acid-rain: false
     temperature: 0 # -1 = cold, 0 = normal, 1 = hot
     respawn-world: world # The world the player will spawn in if they die in this world
+    rocket-mode: 0 # 0 for world to world transportation, 1 for server to server transportation (bungee only)
   world:
     oxygen: true
     microgravity: false
@@ -324,4 +335,5 @@ Worlds:
     acid-rain: false
     temperature: 0 # -1 = cold, 0 = normal, 1 = hot
     respawn-world: world # The world the player will spawn in if they die in this world
+    rocket-mode: 0 # 0 for world to world transportation, 1 for server to server transportation (bungee only)
 ```
