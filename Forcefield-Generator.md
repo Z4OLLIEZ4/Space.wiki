@@ -25,6 +25,6 @@ A Forcefield Generator can be activated by receiving energy from [Conduits](Cond
 
 A Forcefield Generator can store up to 1000 units of energy.
 
-A Forcefield Generator has a default range of 25 blocks.
+A Forcefield Generator has a default range of 25 blocks (Configurable), but can be altered per-machine by the player between a configurable upper and lower bound
 
 Attempting to break a forcefield will deal damage to the player and push the player away (Configurable)
