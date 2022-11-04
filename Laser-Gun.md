@@ -27,6 +27,6 @@ A Laser Gun can be crafted using the following items:
 All of the below values can be configured so that they may change on a case-by-case situation per server, however, the defaults are as stated:
 * Maximum range is 45 blocks.
 * Maximum charge is 400 units
-* Damage per hit is 15 (7.5 hearts)
+* Damage per hit is 25 (12.5 hearts)
 * 75 fire ticks are applied on "hit"
 * 30 ticks cooldown between shots
