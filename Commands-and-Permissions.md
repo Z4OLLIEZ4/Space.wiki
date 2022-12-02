@@ -60,3 +60,9 @@
 | `space.gui.trashcan` | Permits usage of `/space gui trashcan`. |
 | `space.gui.rocket` | Permits usage of `/space gui rocket`. |
 | `space.gui.atomiser` | Permits usage of `/space gui atomiser`. |
+| `space.immunity.oxygen` | Allows the player to be immune to oxygen damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
+| `space.immunity.temperature.*` | Allows the player to be immune to all temperature damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
+| `space.immunity.temperature.hot` | Allows the player to be immune to hot environment damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
+| `space.immunity.temperature.cold` | Allows the player to be immune to cold environment damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
+| `space.immunity.acidrain` | Allows the player to be immune to acid rain damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
+| `space.immunity.radiation` | Allows the player to be immune to radiation damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
