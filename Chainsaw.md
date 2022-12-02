@@ -1,6 +1,6 @@
 ![Image unavailable](https://i.giphy.com/media/FF02MNa3tMkJjyOfEX/giphy.gif)
 
-The chainsaw is a powerful tool that can be charged in the [charging station](Charging-Station). With 1 block using 1 energy, it is capable of mass breaking logs in a tree-feller like way.
+The chainsaw is a powerful tool that can be charged in the [charging station](Charging-Station). With 1 block using 1 energy, it is capable of mass breaking logs and mangrove roots in a tree-feller like way.
 
 # Obtaining
 
