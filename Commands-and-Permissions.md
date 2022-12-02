@@ -9,7 +9,7 @@
 | `/space backup` | Backs up the Space configuration files. | `space.backup` |
 | `/space charge [(all) (set)] [charge]` | Fully charges the item in the player's hand, or all items in the player's inventory. | `space.charge` |
 | `/space cheat` | Opens the Space Cheat GUI. | `space.cheat` |
-| `/space give <player> <item> (<count>)` | Gives a Space item to a player. | `space.give` |
+| `/space give <player> <item> (<count>)` | Gives a Space item to a player. Can also take "*" argument to give the item to all online players | `space.give` |
 | `/space guide` | Gives the Space Guide to the player. | `space.guide` |
 | `/space wiki` | Links to this wiki. | `space.wiki` |
 | `/space hooks` | Lists the plugins that are currently hooked into Space, and their versions. | `space.hooks` |
