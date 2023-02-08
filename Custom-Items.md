@@ -30,6 +30,7 @@
 * [Disenchanter](Disenchanter)
 * [Charge Pad](Charge-Pad)
 * [Bio Reactor](Bio-Reactor)
+* [Teleporter](Teleporter)
 
 ## Machines and Workbenches
 
@@ -58,6 +59,7 @@
 * [Handheld Teleporter](Handheld-Teleporter)
 * [Portable Workbench](Portable-Workbench)
 * [Portable Ender Chest](Portable-Ender-Chest)
+* [Teleporter Drive](Teleporter-Drive)
 
 ## Tools and Weapons
 
