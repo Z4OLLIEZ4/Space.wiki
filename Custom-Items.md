@@ -31,6 +31,7 @@
 * [Charge Pad](Charge-Pad)
 * [Bio Reactor](Bio-Reactor)
 * [Teleporter](Teleporter)
+* [Refinery](Refinery)
 
 ## Machines and Workbenches
 
@@ -60,6 +61,7 @@
 * [Portable Workbench](Portable-Workbench)
 * [Portable Ender Chest](Portable-Ender-Chest)
 * [Teleporter Drive](Teleporter-Drive)
+* [Portable Generator](Portable-Generator)
 
 ## Tools and Weapons
 
