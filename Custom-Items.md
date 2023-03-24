@@ -141,6 +141,7 @@
 * [Gold Dust](Gold-Dust)
 * [Iron Dust](Iron-Dust)
 * [Copper Dust](Copper-Dust)
+* [Fuel Bucket](Fuel-Bucket)
 
 ## Spacesuits
 
