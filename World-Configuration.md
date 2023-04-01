@@ -186,14 +186,14 @@ _Example:_
 display-in-rocket: true
 ```
 
-### **<u>cost</u>**
-* This attribute determines how much it costs in economy to teleport to the planet using a rocket
+### **<u>fuel</u>**
+* This attribute determines how much fuel is required to teleport to the planet using a rocket
 * If set to 0, this option will not matter
 * This can only accept integer arguments
 
 _Example:_
 ```yaml
-cost: 0
+fuel: 0
 ```
 
 ### **<u>safe-void</u>**
@@ -278,7 +278,7 @@ Worlds:
     jumpboost-level: 1
     zero-gravity: false
     display-in-rocket: true
-    cost: 0
+    fuel: 0
     safe-void: true
     acid-rain: false
     temperature: 0 # -1 = cold, 0 = normal, 1 = hot
@@ -330,7 +330,7 @@ Worlds:
     use-jumpboost: false
     jumpboost-level: 0
     dead-astronauts: false
-    cost: 1000
+    fuel: 1000
     safe-void: true
     acid-rain: false
     temperature: 0 # -1 = cold, 0 = normal, 1 = hot
