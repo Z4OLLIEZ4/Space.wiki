@@ -50,3 +50,5 @@ Below is a table displaying the items that can be put within a Bio Reactor, alon
 | Acacia Leaves | 30 |
 | Sea Pickle | 40 |
 | Bone Meal | 20 |
+| Melon Slice | 10 |
+| Melon Block | 90 |
