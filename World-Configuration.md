@@ -214,6 +214,15 @@ _Example:_
 acid-rain: false
 ```
 
+### **<u>acid-water</u>**
+* This attribute determines whether the world will have acid water or not
+* This can only accept the arguments `true` or `false`
+
+_Example:_
+```yaml
+acid-water: false
+```
+
 ### **<u>temperature</u>**
 * This attribute determines the temperature of the world
 * A cold world requires the argument `-1`
