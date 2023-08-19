@@ -5,7 +5,6 @@ If converting from pre-rewritten space, follow [these instructions](https://gith
 1. Firstly, make sure you have all of the required dependencies as listed on the plugin page:
 
 ```
-WorldEdit
 Vault
 ProtocolLib
 Interface4
