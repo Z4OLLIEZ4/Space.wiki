@@ -66,3 +66,4 @@
 | `space.immunity.temperature.cold` | Allows the player to be immune to cold environment damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
 | `space.immunity.acidrain` | Allows the player to be immune to acid rain damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
 | `space.immunity.radiation` | Allows the player to be immune to radiation damage effects. Only valid if `Immunity-Permissions-Enabled` is set to `true` |
+| `space.nuke` | Permits usage of [nuclear warheads](Nuclear-Warhead). |
