@@ -73,6 +73,8 @@
 * [Reinforced Aluminium Alloy Pickaxe](Reinforced-Aluminium-Alloy-Pickaxe)
 * [Palladium Pickaxe](Palladium-Pickaxe)
 * [Reinforced Palladium Pickaxe](Reinforced-Palladium-Pickaxe)
+* [Steel Pickaxe](Steel-Pickaxe)
+* [Steel Shovel](Steel-Shovel)
 * [Radioactive Arrow](Radioactive-Arrow)
 * [Chainsaw](Chainsaw)
 * [Advanced Chainsaw](Advanced-Chainsaw)
