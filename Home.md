@@ -24,6 +24,7 @@ Welcome to the official Space wiki page. Navigate to pages using the categories 
 * [Custom mobs](https://github.com/Z4OLLIEZ4/Space/wiki/Custom-Mobs)
 * [Effects of space exposure](https://github.com/Z4OLLIEZ4/Space/wiki/Effects-of-Space-Exposure)
 * [Placeholders](https://github.com/Z4OLLIEZ4/Space/wiki/Placeholders)
+* [WorldGuard](https://github.com/Z4OLLIEZ4/Space/wiki/World-Guard)
 * [World Configuration](https://github.com/Z4OLLIEZ4/Space/wiki/World-Configuration)
 
 ## API
