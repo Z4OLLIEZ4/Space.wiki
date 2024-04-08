@@ -51,4 +51,8 @@ Each valid food has its own calorific value that relates to its generic Minecraf
 | Raw Rabbit | 300 |
 | Raw Salmon | 300 |
 | Rotten Flesh | 400 |
-| Steak | 400 |
+| Steak | 800 |
+| [Baguette](Baguette) | 1500 |
+| [Tinned-Beef](Tinned-Beef) | 1600 |
+| [Spam](Spam) | 1600 |
+| [Chicken Nugget](Chicken-Nugget) | 150 |
